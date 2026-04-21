@@ -1,0 +1,28 @@
+# Contrato de entrada · Products.csv
+source: "Kaggle · chadwambles/ecommerce-transactions"
+url: "https://www.kaggle.com/datasets/chadwambles/ecommerce-transactions"
+license: "Kaggle dataset (uso educativo)"
+frequency: "dataset estático (snapshot 2024)"
+rows_expected: 100
+schema:
+  - name: ProductID
+    type: string
+    nullable: false
+    unique: true
+    pattern: "^P\\d{3}$"
+  - name: ProductName
+    type: string
+    nullable: false
+  - name: Category
+    type: category
+    nullable: false
+    allowed: ["Books", "Clothing", "Electronics", "Home Decor"]
+  - name: Price
+    type: float
+    nullable: false
+    min: 0.0
+    description: "Precio unitario de catálogo (USD)"
+validations:
+  - "ProductID único"
+  - "Price > 0"
+  - "Category ∈ {4 categorías válidas}"

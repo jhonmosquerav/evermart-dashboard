@@ -1,0 +1,20 @@
+Campo,Descripción,Tipo en Looker
+TransactionID,Identificador único de transacción,Dimensión · texto
+TransactionDate,Fecha de la venta (YYYY-MM-DD),Dimensión · fecha
+Year,Año calendario,Dimensión · número
+Month,Número de mes (1-12),Dimensión · número
+MonthName,Nombre del mes en inglés,Dimensión · texto
+Quarter,Trimestre del año (1-4),Dimensión · número
+Region,Región geográfica del cliente,Dimensión · texto
+Category,Categoría del producto,Dimensión · texto
+ProductName,Nombre comercial del producto,Dimensión · texto
+CustomerID,Identificador único del cliente,Dimensión · texto
+CustomerName,Nombre del cliente,Dimensión · texto
+RFM_Segment,Segmento RFM (Champions/Loyal/Potential/At-Risk/Lost),Dimensión · texto
+Quantity,Unidades vendidas en la transacción,Métrica · entero
+UnitPrice,Precio unitario en USD,Métrica · moneda
+Revenue,Ingreso total de la transacción en USD,Métrica · moneda
+MarginRate,Tasa de margen bruto por categoría (benchmark),Métrica · porcentaje
+GrossProfit,Margen bruto estimado en USD (Revenue × MarginRate),Métrica · moneda
+FX_Regional,Tipo de cambio regional vs USD (día de la venta),Métrica · número
+RevenueLocal,Revenue convertido a moneda local,Métrica · moneda

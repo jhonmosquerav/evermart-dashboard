@@ -1,0 +1,1001 @@
+TransactionID,TransactionDate,Year,Month,MonthName,Quarter,Region,Category,ProductName,CustomerID,CustomerName,RFM_Segment,Quantity,UnitPrice,Revenue,MarginRate,GrossProfit,FX_Regional,RevenueLocal
+T00001,2024-08-25,2024,8,August,3,Europe,Electronics,ComfortLiving Bluetooth Speaker,C0199,Andrea Jenkins,Potential,1,300.68,300.68,0.18,54.12,,
+T00112,2024-05-27,2024,5,May,2,Asia,Electronics,ComfortLiving Bluetooth Speaker,C0146,Brittany Harvey,Potential,1,300.68,300.68,0.18,54.12,1.0,300.68
+T00166,2024-04-25,2024,4,April,2,Europe,Electronics,ComfortLiving Bluetooth Speaker,C0127,Kathryn Stevens,At-Risk,1,300.68,300.68,0.18,54.12,0.9328,280.49
+T00272,2024-03-26,2024,3,March,1,South America,Electronics,ComfortLiving Bluetooth Speaker,C0087,Travis Campbell,At-Risk,2,300.68,601.36,0.18,108.24,4.9808,2995.25
+T00363,2024-03-21,2024,3,March,1,Europe,Electronics,ComfortLiving Bluetooth Speaker,C0070,Timothy Perez,Lost,3,300.68,902.04,0.18,162.37,0.9168,827.03
+T00442,2024-12-26,2024,12,December,4,South America,Electronics,ComfortLiving Bluetooth Speaker,C0188,Anna Ball,Champions,1,300.68,300.68,0.18,54.12,,
+T00490,2024-11-24,2024,11,November,4,South America,Electronics,ComfortLiving Bluetooth Speaker,C0195,Jeremy Mclaughlin,Champions,3,300.68,902.04,0.18,162.37,,
+T00536,2024-09-22,2024,9,September,3,North America,Electronics,ComfortLiving Bluetooth Speaker,C0008,David Li,Champions,1,300.68,300.68,0.18,54.12,,
+T00564,2024-12-07,2024,12,December,4,North America,Electronics,ComfortLiving Bluetooth Speaker,C0157,Miguel Wong,Potential,3,300.68,902.04,0.18,162.37,,
+T00631,2024-05-14,2024,5,May,2,South America,Electronics,ComfortLiving Bluetooth Speaker,C0130,Robert Jones,Lost,2,300.68,601.36,0.18,108.24,5.1333,3086.96
+T00727,2024-01-20,2024,1,January,1,Europe,Electronics,ComfortLiving Bluetooth Speaker,C0051,Nicholas Ellis,Champions,3,300.68,902.04,0.18,162.37,,
+T00729,2024-10-07,2024,10,October,4,Europe,Electronics,ComfortLiving Bluetooth Speaker,C0075,Misty Higgins,Champions,2,300.68,601.36,0.18,108.24,0.9106,547.59
+T00797,2024-10-04,2024,10,October,4,South America,Electronics,ComfortLiving Bluetooth Speaker,C0155,Michelle Brown,Loyal,2,300.68,601.36,0.18,108.24,5.4919,3302.61
+T00002,2024-12-16,2024,12,December,4,Asia,Clothing,HomeSense T-Shirt,C0092,Jacqueline Zamora,Potential,2,217.05,434.1,0.5,217.05,1.0,434.1
+T00063,2024-06-19,2024,6,June,2,Asia,Clothing,HomeSense T-Shirt,C0088,Carlos Murray,Potential,2,217.05,434.1,0.5,217.05,1.0,434.1
+T00093,2024-08-11,2024,8,August,3,North America,Clothing,HomeSense T-Shirt,C0109,Abigail Jones,Loyal,4,217.05,868.2,0.5,434.1,,
+T00127,2024-06-03,2024,6,June,2,Europe,Clothing,HomeSense T-Shirt,C0041,Lindsey Deleon,Champions,4,217.05,868.2,0.5,434.1,0.9223,800.78
+T00270,2024-11-07,2024,11,November,4,Asia,Clothing,HomeSense T-Shirt,C0101,Kelsey Roberts,Champions,3,217.05,651.15,0.5,325.58,1.0,651.15
+T00358,2024-04-08,2024,4,April,2,North America,Clothing,HomeSense T-Shirt,C0154,Robert Sharp,At-Risk,1,217.05,217.05,0.5,108.52,16.4514,3570.78
+T00518,2024-12-11,2024,12,December,4,Asia,Clothing,HomeSense T-Shirt,C0200,Kelly Cross,Champions,4,217.05,868.2,0.5,434.1,1.0,868.2
+T00546,2024-08-30,2024,8,August,3,North America,Clothing,HomeSense T-Shirt,C0049,Jason Yates,At-Risk,1,217.05,217.05,0.5,108.52,19.6248,4259.56
+T00982,2024-07-17,2024,7,July,3,Europe,Clothing,HomeSense T-Shirt,C0103,Jennifer Munoz,At-Risk,1,217.05,217.05,0.5,108.52,0.9146,198.51
+T00003,2024-01-25,2024,1,January,1,Asia,Electronics,ActiveWear Smartphone,C0028,Jennifer Pena,Champions,4,239.7,958.8,0.18,172.58,1.0,958.8
+T00013,2024-03-04,2024,3,March,1,North America,Electronics,ActiveWear Smartphone,C0183,Kimberly Johnson,Champions,4,239.7,958.8,0.18,172.58,17.0124,16311.49
+T00017,2024-05-09,2024,5,May,2,South America,Electronics,ActiveWear Smartphone,C0087,Travis Campbell,At-Risk,4,239.7,958.8,0.18,172.58,5.1425,4930.63
+T00046,2024-07-28,2024,7,July,3,South America,Electronics,ActiveWear Smartphone,C0190,Alexander Lowe,Loyal,4,239.7,958.8,0.18,172.58,,
+T00091,2024-04-27,2024,4,April,2,Asia,Electronics,ActiveWear Smartphone,C0200,Kelly Cross,Champions,1,239.7,239.7,0.18,43.15,1.0,239.7
+T00161,2024-07-15,2024,7,July,3,North America,Electronics,ActiveWear Smartphone,C0055,Lauren Williams,At-Risk,2,239.7,479.4,0.18,86.29,17.7905,8528.77
+T00184,2024-05-13,2024,5,May,2,South America,Electronics,ActiveWear Smartphone,C0188,Anna Ball,Champions,2,239.7,479.4,0.18,86.29,5.14,2464.12
+T00218,2024-01-17,2024,1,January,1,South America,Electronics,ActiveWear Smartphone,C0148,Matthew Rogers,At-Risk,3,239.7,719.1,0.18,129.44,4.9345,3548.4
+T00417,2024-04-20,2024,4,April,2,North America,Electronics,ActiveWear Smartphone,C0035,Brianna Richardson,Lost,3,239.7,719.1,0.18,129.44,,
+T00492,2024-08-08,2024,8,August,3,South America,Electronics,ActiveWear Smartphone,C0120,Francisco Diaz,Lost,3,239.7,719.1,0.18,129.44,5.6307,4049.04
+T00605,2023-12-31,2023,12,December,4,Europe,Electronics,ActiveWear Smartphone,C0017,Jennifer King,Champions,4,239.7,958.8,0.18,172.58,,
+T00615,2024-07-14,2024,7,July,3,Asia,Electronics,ActiveWear Smartphone,C0145,Wayne Stone,Champions,2,239.7,479.4,0.18,86.29,1.0,479.4
+T00619,2024-12-25,2024,12,December,4,Asia,Electronics,ActiveWear Smartphone,C0028,Jennifer Pena,Champions,2,239.7,479.4,0.18,86.29,1.0,479.4
+T00703,2024-02-04,2024,2,February,1,Asia,Electronics,ActiveWear Smartphone,C0092,Jacqueline Zamora,Potential,3,239.7,719.1,0.18,129.44,1.0,719.1
+T00962,2024-11-29,2024,11,November,4,South America,Electronics,ActiveWear Smartphone,C0188,Anna Ball,Champions,2,239.7,479.4,0.18,86.29,6.0936,2921.27
+T00004,2024-07-19,2024,7,July,3,South America,Books,TechPro Textbook,C0004,Kathleen Rodriguez,Champions,4,147.95,591.8,0.45,266.31,5.5375,3277.09
+T00105,2024-02-12,2024,2,February,1,South America,Books,TechPro Textbook,C0087,Travis Campbell,At-Risk,3,147.95,443.85,0.45,199.73,4.9537,2198.7
+T00136,2024-02-22,2024,2,February,1,Europe,Books,TechPro Textbook,C0010,Aaron Cox,Lost,2,147.95,295.9,0.45,133.16,0.9222,272.87
+T00237,2024-02-27,2024,2,February,1,North America,Books,TechPro Textbook,C0065,Gerald Hines,Champions,2,147.95,295.9,0.45,133.16,17.0616,5048.53
+T00239,2024-12-06,2024,12,December,4,Europe,Books,TechPro Textbook,C0132,Lisa Jackson,Lost,2,147.95,295.9,0.45,133.16,0.9451,279.65
+T00310,2024-05-18,2024,5,May,2,North America,Books,TechPro Textbook,C0068,Mark Cox,Champions,2,147.95,295.9,0.45,133.16,,
+T00470,2024-11-13,2024,11,November,4,Asia,Books,TechPro Textbook,C0123,Jason Johnston,Lost,1,147.95,147.95,0.45,66.58,1.0,147.95
+T00551,2024-02-23,2024,2,February,1,North America,Books,TechPro Textbook,C0018,Tyler Haynes,At-Risk,3,147.95,443.85,0.45,199.73,17.0841,7582.78
+T00563,2024-01-16,2024,1,January,1,Europe,Books,TechPro Textbook,C0064,Martha Montgomery,Loyal,1,147.95,147.95,0.45,66.58,0.919,135.96
+T00567,2024-09-27,2024,9,September,3,Europe,Books,TechPro Textbook,C0121,Mark Atkinson,Lost,2,147.95,295.9,0.45,133.16,0.8962,265.19
+T00620,2024-01-05,2024,1,January,1,Europe,Books,TechPro Textbook,C0041,Lindsey Deleon,Champions,4,147.95,591.8,0.45,266.31,0.9157,541.89
+T00650,2024-10-07,2024,10,October,4,Europe,Books,TechPro Textbook,C0070,Timothy Perez,Lost,4,147.95,591.8,0.45,266.31,0.9106,538.88
+T00818,2024-01-01,2024,1,January,1,Asia,Books,TechPro Textbook,C0161,Jessica Warren,At-Risk,1,147.95,147.95,0.45,66.58,1.0,147.95
+T00923,2024-07-19,2024,7,July,3,Asia,Books,TechPro Textbook,C0173,Francisco Young,At-Risk,1,147.95,147.95,0.45,66.58,1.0,147.95
+T00970,2024-11-17,2024,11,November,4,Europe,Books,TechPro Textbook,C0132,Lisa Jackson,Lost,4,147.95,591.8,0.45,266.31,,
+T00005,2024-05-25,2024,5,May,2,South America,Clothing,TechPro Running Shoes,C0150,Angela Williams,Lost,2,290.17,580.34,0.5,290.17,,
+T00037,2024-03-09,2024,3,March,1,North America,Clothing,TechPro Running Shoes,C0176,Nicole Booth,Lost,4,290.17,1160.68,0.5,580.34,,
+T00206,2024-05-05,2024,5,May,2,Europe,Clothing,TechPro Running Shoes,C0167,Brandy Welch,Lost,2,290.17,580.34,0.5,290.17,,
+T00208,2024-08-14,2024,8,August,3,South America,Clothing,TechPro Running Shoes,C0184,Tina Jacobs,At-Risk,1,290.17,290.17,0.5,145.08,5.4473,1580.64
+T00485,2024-05-13,2024,5,May,2,South America,Clothing,TechPro Running Shoes,C0184,Tina Jacobs,At-Risk,1,290.17,290.17,0.5,145.08,5.14,1491.47
+T00488,2024-10-21,2024,10,October,4,North America,Clothing,TechPro Running Shoes,C0034,Dalton Perez,Loyal,2,290.17,580.34,0.5,290.17,19.9521,11579.0
+T00497,2024-06-21,2024,6,June,2,Europe,Clothing,TechPro Running Shoes,C0053,Albert Burke,Loyal,4,290.17,1160.68,0.5,580.34,0.9356,1085.97
+T00684,2024-07-17,2024,7,July,3,South America,Clothing,TechPro Running Shoes,C0102,Michael Atkinson,At-Risk,1,290.17,290.17,0.5,145.08,5.4404,1578.64
+T00846,2024-11-10,2024,11,November,4,Asia,Clothing,TechPro Running Shoes,C0134,Theresa Gonzalez,Potential,4,290.17,1160.68,0.5,580.34,1.0,1160.68
+T00875,2024-09-26,2024,9,September,3,Europe,Clothing,TechPro Running Shoes,C0086,Stephanie Peterson,Potential,2,290.17,580.34,0.5,290.17,0.8965,520.25
+T00880,2024-11-02,2024,11,November,4,North America,Clothing,TechPro Running Shoes,C0036,Brian Aguilar DDS,Lost,3,290.17,870.51,0.5,435.26,,
+T00953,2024-03-07,2024,3,March,1,Asia,Clothing,TechPro Running Shoes,C0056,Erika Fernandez,Loyal,2,290.17,580.34,0.5,290.17,1.0,580.34
+T00006,2024-12-01,2024,12,December,4,South America,Home Decor,TechPro Rug,C0076,Emily Roberts,Potential,3,274.94,824.82,0.4,329.93,,
+T00010,2024-03-14,2024,3,March,1,North America,Home Decor,TechPro Rug,C0194,Stacy Cook,Loyal,1,274.94,274.94,0.4,109.98,16.6872,4587.98
+T00175,2024-12-18,2024,12,December,4,Asia,Home Decor,TechPro Rug,C0146,Brittany Harvey,Potential,3,274.94,824.82,0.4,329.93,1.0,824.82
+T00269,2024-02-06,2024,2,February,1,Europe,Home Decor,TechPro Rug,C0124,Lindsay Perez,At-Risk,4,274.94,1099.76,0.4,439.9,0.9308,1023.7
+T00293,2024-07-11,2024,7,July,3,Europe,Home Decor,TechPro Rug,C0053,Albert Burke,Loyal,3,274.94,824.82,0.4,329.93,0.9212,759.85
+T00568,2024-09-18,2024,9,September,3,North America,Home Decor,TechPro Rug,C0065,Gerald Hines,Champions,1,274.94,274.94,0.4,109.98,19.0939,5249.68
+T00602,2024-04-26,2024,4,April,2,North America,Home Decor,TechPro Rug,C0024,Michele Cooley,At-Risk,1,274.94,274.94,0.4,109.98,17.2365,4739.0
+T00744,2024-03-11,2024,3,March,1,South America,Home Decor,TechPro Rug,C0004,Kathleen Rodriguez,Champions,4,274.94,1099.76,0.4,439.9,4.9926,5490.66
+T00952,2024-10-06,2024,10,October,4,North America,Home Decor,TechPro Rug,C0139,Ricky Gutierrez,At-Risk,1,274.94,274.94,0.4,109.98,,
+T00968,2024-12-05,2024,12,December,4,South America,Home Decor,TechPro Rug,C0133,Gwendolyn Carter,Potential,4,274.94,1099.76,0.4,439.9,5.998,6596.36
+T00007,2024-05-06,2024,5,May,2,Asia,Home Decor,ActiveWear Cookware Set,C0173,Francisco Young,At-Risk,4,454.53,1818.12,0.4,727.25,1.0,1818.12
+T00089,2024-06-19,2024,6,June,2,South America,Home Decor,ActiveWear Cookware Set,C0076,Emily Roberts,Potential,1,454.53,454.53,0.4,181.81,5.4404,2472.83
+T00158,2024-05-30,2024,5,May,2,South America,Home Decor,ActiveWear Cookware Set,C0012,Kevin May,Champions,2,454.53,909.06,0.4,363.62,5.2038,4730.57
+T00349,2024-04-18,2024,4,April,2,South America,Home Decor,ActiveWear Cookware Set,C0184,Tina Jacobs,At-Risk,1,454.53,454.53,0.4,181.81,5.2414,2382.37
+T00455,2024-01-08,2024,1,January,1,Asia,Home Decor,ActiveWear Cookware Set,C0128,Henry Leach,Lost,1,454.53,454.53,0.4,181.81,1.0,454.53
+T00501,2024-09-04,2024,9,September,3,South America,Home Decor,ActiveWear Cookware Set,C0158,Wendy Browning,Lost,3,454.53,1363.59,0.4,545.44,5.6582,7715.46
+T00721,2024-12-08,2024,12,December,4,South America,Home Decor,ActiveWear Cookware Set,C0012,Kevin May,Champions,3,454.53,1363.59,0.4,545.44,,
+T00749,2024-06-20,2024,6,June,2,South America,Home Decor,ActiveWear Cookware Set,C0133,Gwendolyn Carter,Potential,2,454.53,909.06,0.4,363.62,5.4036,4912.2
+T00997,2024-11-01,2024,11,November,4,Europe,Home Decor,ActiveWear Cookware Set,C0164,Morgan Perez,Loyal,4,454.53,1818.12,0.4,727.25,0.9187,1670.31
+T00008,2024-10-17,2024,10,October,4,North America,Books,BookWorld Biography,C0067,Carl Gonzalez,Loyal,1,100.81,100.81,0.45,45.36,19.9834,2014.53
+T00035,2024-08-20,2024,8,August,3,Asia,Books,BookWorld Biography,C0142,Nicole Long DVM,Potential,2,100.81,201.62,0.45,90.73,1.0,201.62
+T00140,2024-03-18,2024,3,March,1,Europe,Books,BookWorld Biography,C0121,Mark Atkinson,Lost,2,100.81,201.62,0.45,90.73,0.9181,185.11
+T00187,2024-02-24,2024,2,February,1,South America,Books,BookWorld Biography,C0032,Dustin Campbell,Lost,1,100.81,100.81,0.45,45.36,,
+T00194,2024-09-28,2024,9,September,3,Europe,Books,BookWorld Biography,C0063,Wayne Ferguson,Lost,1,100.81,100.81,0.45,45.36,,
+T00228,2024-04-21,2024,4,April,2,South America,Books,BookWorld Biography,C0113,Joseph Ortiz Jr.,Champions,2,100.81,201.62,0.45,90.73,,
+T00232,2024-11-10,2024,11,November,4,Asia,Books,BookWorld Biography,C0136,Kristen Holder,Loyal,3,100.81,302.43,0.45,136.09,1.0,302.43
+T00355,2024-01-12,2024,1,January,1,Europe,Books,BookWorld Biography,C0017,Jennifer King,Champions,2,100.81,201.62,0.45,90.73,0.9139,184.26
+T00448,2024-10-22,2024,10,October,4,North America,Books,BookWorld Biography,C0194,Stacy Cook,Loyal,2,100.81,201.62,0.45,90.73,19.8873,4009.68
+T00561,2024-05-14,2024,5,May,2,Europe,Books,BookWorld Biography,C0172,Jamie Webb,Potential,1,100.81,100.81,0.45,45.36,0.9263,93.38
+T00828,2024-06-04,2024,6,June,2,North America,Books,BookWorld Biography,C0068,Mark Cox,Champions,4,100.81,403.24,0.45,181.46,17.9775,7249.25
+T00852,2024-08-24,2024,8,August,3,North America,Books,BookWorld Biography,C0125,Nicholas Taylor,Lost,3,100.81,302.43,0.45,136.09,,
+T00009,2024-04-06,2024,4,April,2,Europe,Home Decor,BookWorld Cookware Set,C0086,Stephanie Peterson,Potential,4,227.26,909.04,0.4,363.62,,
+T00155,2024-07-12,2024,7,July,3,Asia,Home Decor,BookWorld Cookware Set,C0002,Elizabeth Lutz,Lost,2,227.26,454.52,0.4,181.81,1.0,454.52
+T00644,2024-06-13,2024,6,June,2,North America,Home Decor,BookWorld Cookware Set,C0008,David Li,Champions,1,227.26,227.26,0.4,90.9,18.699,4249.53
+T00685,2024-05-11,2024,5,May,2,Europe,Home Decor,BookWorld Cookware Set,C0017,Jennifer King,Champions,2,227.26,454.52,0.4,181.81,,
+T00800,2024-08-25,2024,8,August,3,North America,Home Decor,BookWorld Cookware Set,C0122,Corey Ruiz,Champions,3,227.26,681.78,0.4,272.71,,
+T00961,2024-11-02,2024,11,November,4,North America,Home Decor,BookWorld Cookware Set,C0109,Abigail Jones,Loyal,3,227.26,681.78,0.4,272.71,,
+T00965,2024-08-23,2024,8,August,3,South America,Home Decor,BookWorld Cookware Set,C0071,Taylor Murphy,Lost,4,227.26,909.04,0.4,363.62,5.5662,5059.9
+T00011,2024-04-03,2024,4,April,2,Asia,Books,HomeSense Novel,C0162,Edwin Watson,Champions,1,374.16,374.16,0.45,168.37,1.0,374.16
+T00041,2024-02-13,2024,2,February,1,Europe,Books,HomeSense Novel,C0141,Paul Parsons,Champions,4,374.16,1496.64,0.45,673.49,0.9265,1386.68
+T00146,2024-07-24,2024,7,July,3,South America,Books,HomeSense Novel,C0155,Michelle Brown,Loyal,2,374.16,748.32,0.45,336.74,5.6009,4191.27
+T00190,2024-09-25,2024,9,September,3,North America,Books,HomeSense Novel,C0156,William Adams,Champions,2,374.16,748.32,0.45,336.74,19.4238,14535.22
+T00221,2024-02-28,2024,2,February,1,South America,Books,HomeSense Novel,C0188,Anna Ball,Champions,4,374.16,1496.64,0.45,673.49,4.9498,7408.07
+T00230,2024-12-06,2024,12,December,4,Europe,Books,HomeSense Novel,C0064,Martha Montgomery,Loyal,1,374.16,374.16,0.45,168.37,0.9451,353.61
+T00364,2024-06-16,2024,6,June,2,North America,Books,HomeSense Novel,C0183,Kimberly Johnson,Champions,2,374.16,748.32,0.45,336.74,,
+T00533,2024-07-12,2024,7,July,3,South America,Books,HomeSense Novel,C0191,Samantha Gibson DVM,Loyal,4,374.16,1496.64,0.45,673.49,5.4274,8122.86
+T00570,2024-12-25,2024,12,December,4,South America,Books,HomeSense Novel,C0147,Hunter Fuller,Loyal,1,374.16,374.16,0.45,168.37,,
+T00640,2024-09-13,2024,9,September,3,South America,Books,HomeSense Novel,C0087,Travis Campbell,At-Risk,3,374.16,1122.48,0.45,505.12,5.6084,6295.32
+T00649,2024-01-23,2024,1,January,1,Asia,Books,HomeSense Novel,C0028,Jennifer Pena,Champions,3,374.16,1122.48,0.45,505.12,1.0,1122.48
+T00664,2024-10-02,2024,10,October,4,Asia,Books,HomeSense Novel,C0138,Cynthia Clayton,Loyal,4,374.16,1496.64,0.45,673.49,1.0,1496.64
+T00692,2024-06-30,2024,6,June,2,South America,Books,HomeSense Novel,C0153,Justin Smith,At-Risk,2,374.16,748.32,0.45,336.74,,
+T00723,2024-06-12,2024,6,June,2,Asia,Books,HomeSense Novel,C0043,Sandy Short MD,Lost,2,374.16,748.32,0.45,336.74,1.0,748.32
+T00725,2024-10-03,2024,10,October,4,Europe,Books,HomeSense Novel,C0135,Toni Weaver,Lost,2,374.16,748.32,0.45,336.74,0.9059,677.89
+T00944,2024-10-08,2024,10,October,4,North America,Books,HomeSense Novel,C0122,Corey Ruiz,Champions,2,374.16,748.32,0.45,336.74,19.2479,14403.59
+T00012,2024-03-29,2024,3,March,1,South America,Electronics,ComfortLiving Smartphone,C0091,Lisa Kirk,At-Risk,4,456.28,1825.12,0.18,328.52,,
+T00034,2024-01-09,2024,1,January,1,South America,Electronics,ComfortLiving Smartphone,C0168,Karen Clements MD,Potential,4,456.28,1825.12,0.18,328.52,4.888,8921.19
+T00094,2024-07-14,2024,7,July,3,South America,Electronics,ComfortLiving Smartphone,C0012,Kevin May,Champions,4,456.28,1825.12,0.18,328.52,,
+T00231,2024-08-27,2024,8,August,3,Europe,Electronics,ComfortLiving Smartphone,C0069,Stacy Foster,Loyal,2,456.28,912.56,0.18,164.26,0.8959,817.56
+T00236,2024-02-25,2024,2,February,1,South America,Electronics,ComfortLiving Smartphone,C0184,Tina Jacobs,At-Risk,1,456.28,456.28,0.18,82.13,,
+T00261,2024-02-20,2024,2,February,1,North America,Electronics,ComfortLiving Smartphone,C0125,Nicholas Taylor,Lost,2,456.28,912.56,0.18,164.26,17.0146,15526.84
+T00343,2024-01-02,2024,1,January,1,Asia,Electronics,ComfortLiving Smartphone,C0173,Francisco Young,At-Risk,1,456.28,456.28,0.18,82.13,1.0,456.28
+T00482,2024-06-04,2024,6,June,2,Europe,Electronics,ComfortLiving Smartphone,C0066,Catherine White,Lost,4,456.28,1825.12,0.18,328.52,0.9204,1679.82
+T00589,2024-10-23,2024,10,October,4,Asia,Electronics,ComfortLiving Smartphone,C0186,Amber Alexander,Lost,1,456.28,456.28,0.18,82.13,1.0,456.28
+T00597,2024-07-01,2024,7,July,3,Europe,Electronics,ComfortLiving Smartphone,C0023,Nicholas Cain,Loyal,3,456.28,1368.84,0.18,246.39,0.9307,1273.94
+T00881,2024-08-19,2024,8,August,3,Asia,Electronics,ComfortLiving Smartphone,C0101,Kelsey Roberts,Champions,3,456.28,1368.84,0.18,246.39,1.0,1368.84
+T00014,2024-08-05,2024,8,August,3,Europe,Clothing,HomeSense T-Shirt,C0105,Ryan Hampton,At-Risk,1,155.65,155.65,0.5,77.82,0.9119,141.94
+T00392,2024-11-02,2024,11,November,4,North America,Clothing,HomeSense T-Shirt,C0072,Sarah Scott,Loyal,4,155.65,622.6,0.5,311.3,,
+T00405,2024-08-02,2024,8,August,3,Asia,Clothing,HomeSense T-Shirt,C0093,Nancy Walker,At-Risk,2,155.65,311.3,0.5,155.65,1.0,311.3
+T00452,2024-03-16,2024,3,March,1,Europe,Clothing,HomeSense T-Shirt,C0009,Joy Clark,Lost,1,155.65,155.65,0.5,77.82,,
+T00642,2024-08-06,2024,8,August,3,Asia,Clothing,HomeSense T-Shirt,C0162,Edwin Watson,Champions,4,155.65,622.6,0.5,311.3,1.0,622.6
+T00768,2024-12-17,2024,12,December,4,South America,Clothing,HomeSense T-Shirt,C0083,Christina Stark,Lost,1,155.65,155.65,0.5,77.82,6.1526,957.65
+T00015,2024-01-19,2024,1,January,1,South America,Books,SoundWave Cookbook,C0001,Lawrence Carroll,Loyal,2,57.3,114.6,0.45,51.57,4.909,562.57
+T00053,2024-09-30,2024,9,September,3,South America,Books,SoundWave Cookbook,C0039,Angela Harris,Loyal,3,57.3,171.9,0.45,77.36,5.4041,928.96
+T00203,2024-03-31,2024,3,March,1,Europe,Books,SoundWave Cookbook,C0124,Lindsay Perez,At-Risk,4,57.3,229.2,0.45,103.14,,
+T00210,2024-08-15,2024,8,August,3,South America,Books,SoundWave Cookbook,C0165,Juan Mcdaniel,Champions,2,57.3,114.6,0.45,51.57,5.4729,627.19
+T00262,2024-01-30,2024,1,January,1,Asia,Books,SoundWave Cookbook,C0143,Brian Parker,Champions,1,57.3,57.3,0.45,25.78,1.0,57.3
+T00327,2024-11-27,2024,11,November,4,South America,Books,SoundWave Cookbook,C0165,Juan Mcdaniel,Champions,2,57.3,114.6,0.45,51.57,5.8202,666.99
+T00395,2024-03-14,2024,3,March,1,North America,Books,SoundWave Cookbook,C0038,Jeffrey Perkins,Potential,3,57.3,171.9,0.45,77.36,16.6872,2868.53
+T00423,2024-11-08,2024,11,November,4,Europe,Books,SoundWave Cookbook,C0019,Brandon Rodriguez,Potential,3,57.3,171.9,0.45,77.36,0.9283,159.58
+T00581,2024-11-13,2024,11,November,4,South America,Books,SoundWave Cookbook,C0083,Christina Stark,Lost,2,57.3,114.6,0.45,51.57,5.7419,658.02
+T00634,2024-03-20,2024,3,March,1,Europe,Books,SoundWave Cookbook,C0073,Heidi Johnson,Lost,4,57.3,229.2,0.45,103.14,0.9222,211.36
+T00699,2024-04-21,2024,4,April,2,North America,Books,SoundWave Cookbook,C0156,William Adams,Champions,3,57.3,171.9,0.45,77.36,,
+T00784,2024-08-23,2024,8,August,3,North America,Books,SoundWave Cookbook,C0047,Samantha Frank,At-Risk,3,57.3,171.9,0.45,77.36,19.3607,3328.1
+T00808,2024-07-06,2024,7,July,3,South America,Books,SoundWave Cookbook,C0190,Alexander Lowe,Loyal,4,57.3,229.2,0.45,103.14,,
+T00873,2024-08-02,2024,8,August,3,Europe,Books,SoundWave Cookbook,C0086,Stephanie Peterson,Potential,4,57.3,229.2,0.45,103.14,0.9229,211.54
+T00884,2024-01-28,2024,1,January,1,South America,Books,SoundWave Cookbook,C0171,Michael Cowan,Loyal,3,57.3,171.9,0.45,77.36,,
+T00926,2024-08-16,2024,8,August,3,South America,Books,SoundWave Cookbook,C0181,Alexander Barker,Loyal,3,57.3,171.9,0.45,77.36,5.4677,939.9
+T00016,2024-07-05,2024,7,July,3,North America,Clothing,HomeSense T-Shirt,C0072,Sarah Scott,Loyal,2,48.69,97.38,0.5,48.69,18.0591,1758.6
+T00087,2024-02-16,2024,2,February,1,South America,Clothing,HomeSense T-Shirt,C0108,David Davis,At-Risk,1,48.69,48.69,0.5,24.34,4.9732,242.15
+T00098,2024-08-28,2024,8,August,3,Asia,Clothing,HomeSense T-Shirt,C0090,Charles Hamilton,At-Risk,3,48.69,146.07,0.5,73.04,1.0,146.07
+T00281,2024-09-24,2024,9,September,3,South America,Clothing,HomeSense T-Shirt,C0126,Caitlin Brown,Champions,1,48.69,48.69,0.5,24.34,5.5124,268.4
+T00750,2024-12-25,2024,12,December,4,Asia,Clothing,HomeSense T-Shirt,C0056,Erika Fernandez,Loyal,4,48.69,194.76,0.5,97.38,1.0,194.76
+T00762,2024-11-01,2024,11,November,4,Asia,Clothing,HomeSense T-Shirt,C0106,Amanda Mcguire,Loyal,4,48.69,194.76,0.5,97.38,1.0,194.76
+T00018,2024-09-21,2024,9,September,3,Europe,Electronics,ComfortLiving Smartwatch,C0166,John Rogers,Lost,3,350.13,1050.39,0.18,189.07,,
+T00068,2024-09-22,2024,9,September,3,Asia,Electronics,ComfortLiving Smartwatch,C0088,Carlos Murray,Potential,3,350.13,1050.39,0.18,189.07,1.0,1050.39
+T00243,2024-08-31,2024,8,August,3,Europe,Electronics,ComfortLiving Smartwatch,C0069,Stacy Foster,Loyal,2,350.13,700.26,0.18,126.05,,
+T00276,2024-11-27,2024,11,November,4,South America,Electronics,ComfortLiving Smartwatch,C0113,Joseph Ortiz Jr.,Champions,3,350.13,1050.39,0.18,189.07,5.8202,6113.48
+T00292,2024-12-26,2024,12,December,4,Europe,Electronics,ComfortLiving Smartwatch,C0086,Stephanie Peterson,Potential,2,350.13,700.26,0.18,126.05,,
+T00315,2024-04-03,2024,4,April,2,North America,Electronics,ComfortLiving Smartwatch,C0125,Nicholas Taylor,Lost,3,350.13,1050.39,0.18,189.07,16.58,17415.47
+T00372,2024-07-22,2024,7,July,3,South America,Electronics,ComfortLiving Smartwatch,C0192,Sarah Arias,Lost,1,350.13,350.13,0.18,63.02,5.6012,1961.15
+T00516,2024-07-29,2024,7,July,3,Europe,Electronics,ComfortLiving Smartwatch,C0074,Jonathan Russo,Lost,1,350.13,350.13,0.18,63.02,0.9245,323.68
+T00710,2024-01-13,2024,1,January,1,Asia,Electronics,ComfortLiving Smartwatch,C0162,Edwin Watson,Champions,1,350.13,350.13,0.18,63.02,1.0,350.13
+T00830,2024-01-28,2024,1,January,1,South America,Electronics,ComfortLiving Smartwatch,C0048,Matthew Park,Loyal,2,350.13,700.26,0.18,126.05,,
+T00986,2024-05-20,2024,5,May,2,North America,Electronics,ComfortLiving Smartwatch,C0122,Corey Ruiz,Champions,2,350.13,700.26,0.18,126.05,16.6021,11625.79
+T00019,2024-06-05,2024,6,June,2,South America,Books,SoundWave Mystery Book,C0006,Brittany Palmer,Lost,2,153.19,306.38,0.45,137.87,5.2666,1613.58
+T00137,2024-04-03,2024,4,April,2,Asia,Books,SoundWave Mystery Book,C0142,Nicole Long DVM,Potential,4,153.19,612.76,0.45,275.74,1.0,612.76
+T00347,2024-01-24,2024,1,January,1,North America,Books,SoundWave Mystery Book,C0139,Ricky Gutierrez,At-Risk,2,153.19,306.38,0.45,137.87,17.1973,5268.91
+T00359,2024-12-04,2024,12,December,4,South America,Books,SoundWave Mystery Book,C0048,Matthew Park,Loyal,4,153.19,612.76,0.45,275.74,6.0496,3706.95
+T00406,2024-02-18,2024,2,February,1,South America,Books,SoundWave Mystery Book,C0171,Michael Cowan,Loyal,2,153.19,306.38,0.45,137.87,,
+T00538,2024-04-26,2024,4,April,2,Europe,Books,SoundWave Mystery Book,C0119,David Armstrong,Potential,2,153.19,306.38,0.45,137.87,0.9334,285.96
+T00637,2024-09-08,2024,9,September,3,South America,Books,SoundWave Mystery Book,C0184,Tina Jacobs,At-Risk,3,153.19,459.57,0.45,206.81,,
+T00704,2024-06-21,2024,6,June,2,Asia,Books,SoundWave Mystery Book,C0186,Amber Alexander,Lost,4,153.19,612.76,0.45,275.74,1.0,612.76
+T00910,2024-05-22,2024,5,May,2,South America,Books,SoundWave Mystery Book,C0071,Taylor Murphy,Lost,1,153.19,153.19,0.45,68.94,5.1382,787.12
+T00930,2024-05-27,2024,5,May,2,Asia,Books,SoundWave Mystery Book,C0193,Douglas Torres,At-Risk,2,153.19,306.38,0.45,137.87,1.0,306.38
+T00936,2024-06-11,2024,6,June,2,South America,Books,SoundWave Mystery Book,C0148,Matthew Rogers,At-Risk,4,153.19,612.76,0.45,275.74,5.3555,3281.64
+T00993,2024-03-08,2024,3,March,1,Asia,Books,SoundWave Mystery Book,C0027,Justin Heath,Lost,2,153.19,306.38,0.45,137.87,1.0,306.38
+T00995,2024-06-04,2024,6,June,2,South America,Books,SoundWave Mystery Book,C0191,Samantha Gibson DVM,Loyal,4,153.19,612.76,0.45,275.74,5.2723,3230.65
+T00020,2024-07-16,2024,7,July,3,South America,Books,SoundWave Cookbook,C0153,Justin Smith,At-Risk,4,420.15,1680.6,0.45,756.27,5.4327,9130.2
+T00163,2024-03-13,2024,3,March,1,Asia,Books,SoundWave Cookbook,C0101,Kelsey Roberts,Champions,4,420.15,1680.6,0.45,756.27,1.0,1680.6
+T00204,2024-01-31,2024,1,January,1,Asia,Books,SoundWave Cookbook,C0161,Jessica Warren,At-Risk,2,420.15,840.3,0.45,378.14,1.0,840.3
+T00309,2024-08-28,2024,8,August,3,Europe,Books,SoundWave Cookbook,C0103,Jennifer Munoz,At-Risk,2,420.15,840.3,0.45,378.14,0.8995,755.87
+T00421,2024-01-04,2024,1,January,1,North America,Books,SoundWave Cookbook,C0047,Samantha Frank,At-Risk,1,420.15,420.15,0.45,189.07,16.993,7139.61
+T00565,2024-12-15,2024,12,December,4,North America,Books,SoundWave Cookbook,C0156,William Adams,Champions,2,420.15,840.3,0.45,378.14,,
+T00741,2024-02-22,2024,2,February,1,North America,Books,SoundWave Cookbook,C0079,Brian Murillo,Lost,2,420.15,840.3,0.45,378.14,17.0666,14341.06
+T00945,2024-05-22,2024,5,May,2,Asia,Books,SoundWave Cookbook,C0193,Douglas Torres,At-Risk,3,420.15,1260.45,0.45,567.2,1.0,1260.45
+T00021,2024-01-11,2024,1,January,1,Asia,Home Decor,TechPro Vase,C0145,Wayne Stone,Champions,2,147.22,294.44,0.4,117.78,1.0,294.44
+T00032,2024-11-07,2024,11,November,4,North America,Home Decor,TechPro Vase,C0109,Abigail Jones,Loyal,4,147.22,588.88,0.4,235.55,19.8331,11679.32
+T00251,2024-08-03,2024,8,August,3,South America,Home Decor,TechPro Vase,C0004,Kathleen Rodriguez,Champions,3,147.22,441.66,0.4,176.66,,
+T00323,2024-09-22,2024,9,September,3,South America,Home Decor,TechPro Vase,C0082,Aimee Taylor,Champions,4,147.22,588.88,0.4,235.55,,
+T00374,2024-12-27,2024,12,December,4,South America,Home Decor,TechPro Vase,C0181,Alexander Barker,Loyal,2,147.22,294.44,0.4,117.78,6.1894,1822.41
+T00432,2024-12-13,2024,12,December,4,North America,Home Decor,TechPro Vase,C0065,Gerald Hines,Champions,3,147.22,441.66,0.4,176.66,20.198,8920.65
+T00434,2024-05-09,2024,5,May,2,South America,Home Decor,TechPro Vase,C0025,Gregory Odom,Lost,4,147.22,588.88,0.4,235.55,5.1425,3028.32
+T00726,2024-12-12,2024,12,December,4,Europe,Home Decor,TechPro Vase,C0111,Roger David,Potential,1,147.22,147.22,0.4,58.89,0.9532,140.33
+T00728,2024-02-08,2024,2,February,1,North America,Home Decor,TechPro Vase,C0160,Jodi Cook,At-Risk,1,147.22,147.22,0.4,58.89,17.0828,2514.93
+T00785,2024-03-26,2024,3,March,1,Asia,Home Decor,TechPro Vase,C0159,Austin Miller,Potential,1,147.22,147.22,0.4,58.89,1.0,147.22
+T00814,2024-09-08,2024,9,September,3,Asia,Home Decor,TechPro Vase,C0093,Nancy Walker,At-Risk,1,147.22,147.22,0.4,58.89,1.0,147.22
+T00863,2024-11-08,2024,11,November,4,North America,Home Decor,TechPro Vase,C0008,David Li,Champions,1,147.22,147.22,0.4,58.89,19.9916,2943.16
+T00913,2024-02-08,2024,2,February,1,North America,Home Decor,TechPro Vase,C0117,Jeffrey Mcmahon,Lost,1,147.22,147.22,0.4,58.89,17.0828,2514.93
+T00022,2024-08-19,2024,8,August,3,Europe,Books,BookWorld Biography,C0061,Brandon Escobar,Lost,3,416.35,1249.05,0.45,562.07,0.9057,1131.29
+T00052,2024-02-25,2024,2,February,1,Asia,Books,BookWorld Biography,C0090,Charles Hamilton,At-Risk,3,416.35,1249.05,0.45,562.07,1.0,1249.05
+T00330,2024-05-15,2024,5,May,2,Asia,Books,BookWorld Biography,C0028,Jennifer Pena,Champions,3,416.35,1249.05,0.45,562.07,1.0,1249.05
+T00401,2024-11-11,2024,11,November,4,North America,Books,BookWorld Biography,C0189,Sherri Dixon,Potential,3,416.35,1249.05,0.45,562.07,20.52,25630.51
+T00435,2024-05-16,2024,5,May,2,Europe,Books,BookWorld Biography,C0037,Linda Smith,At-Risk,4,416.35,1665.4,0.45,749.43,0.9203,1532.67
+T00475,2024-09-28,2024,9,September,3,Asia,Books,BookWorld Biography,C0145,Wayne Stone,Champions,2,416.35,832.7,0.45,374.72,1.0,832.7
+T00504,2024-04-05,2024,4,April,2,Asia,Books,BookWorld Biography,C0021,Robert Blanchard,Loyal,1,416.35,416.35,0.45,187.36,1.0,416.35
+T00829,2024-12-23,2024,12,December,4,South America,Books,BookWorld Biography,C0099,Rodney Eaton,Champions,4,416.35,1665.4,0.45,749.43,6.1499,10242.04
+T00023,2024-06-18,2024,6,June,2,South America,Home Decor,HomeSense Desk Lamp,C0012,Kevin May,Champions,4,156.96,627.84,0.4,251.14,5.4386,3414.57
+T00128,2024-10-01,2024,10,October,4,Europe,Home Decor,HomeSense Desk Lamp,C0167,Brandy Welch,Lost,3,156.96,470.88,0.4,188.35,0.902,424.75
+T00361,2024-09-01,2024,9,September,3,South America,Home Decor,HomeSense Desk Lamp,C0052,Stanley Aguirre,Lost,4,156.96,627.84,0.4,251.14,,
+T00403,2024-02-21,2024,2,February,1,Europe,Home Decor,HomeSense Desk Lamp,C0114,Benjamin Anderson,At-Risk,4,156.96,627.84,0.4,251.14,0.9252,580.85
+T00422,2024-05-11,2024,5,May,2,South America,Home Decor,HomeSense Desk Lamp,C0163,Tiffany Cain,Loyal,3,156.96,470.88,0.4,188.35,,
+T00458,2024-06-25,2024,6,June,2,South America,Home Decor,HomeSense Desk Lamp,C0102,Michael Atkinson,At-Risk,1,156.96,156.96,0.4,62.78,5.4149,849.92
+T00476,2024-02-07,2024,2,February,1,Europe,Home Decor,HomeSense Desk Lamp,C0119,David Armstrong,Potential,1,156.96,156.96,0.4,62.78,0.928,145.66
+T00553,2024-12-12,2024,12,December,4,North America,Home Decor,HomeSense Desk Lamp,C0038,Jeffrey Perkins,Potential,1,156.96,156.96,0.4,62.78,20.169,3165.73
+T00655,2024-04-28,2024,4,April,2,Europe,Home Decor,HomeSense Desk Lamp,C0182,Joshua Preston,At-Risk,4,156.96,627.84,0.4,251.14,,
+T00696,2024-03-05,2024,3,March,1,North America,Home Decor,HomeSense Desk Lamp,C0065,Gerald Hines,Champions,3,156.96,470.88,0.4,188.35,16.9531,7982.88
+T00731,2024-07-15,2024,7,July,3,Asia,Home Decor,HomeSense Desk Lamp,C0200,Kelly Cross,Champions,4,156.96,627.84,0.4,251.14,1.0,627.84
+T00791,2024-01-09,2024,1,January,1,South America,Home Decor,HomeSense Desk Lamp,C0052,Stanley Aguirre,Lost,2,156.96,313.92,0.4,125.57,4.888,1534.44
+T00795,2024-12-21,2024,12,December,4,Asia,Home Decor,HomeSense Desk Lamp,C0178,Carol Williams,Potential,1,156.96,156.96,0.4,62.78,1.0,156.96
+T00834,2024-05-16,2024,5,May,2,Asia,Home Decor,HomeSense Desk Lamp,C0090,Charles Hamilton,At-Risk,3,156.96,470.88,0.4,188.35,1.0,470.88
+T00840,2024-03-28,2024,3,March,1,North America,Home Decor,HomeSense Desk Lamp,C0018,Tyler Haynes,At-Risk,3,156.96,470.88,0.4,188.35,16.5738,7804.27
+T00869,2023-12-30,2023,12,December,4,Europe,Home Decor,HomeSense Desk Lamp,C0081,Kimberly Turner,Loyal,2,156.96,313.92,0.4,125.57,,
+T00024,2024-06-13,2024,6,June,2,South America,Home Decor,ActiveWear Wall Art,C0006,Brittany Palmer,Lost,3,337.91,1013.73,0.4,405.49,5.4025,5476.68
+T00100,2024-05-08,2024,5,May,2,Europe,Home Decor,ActiveWear Wall Art,C0197,Christina Harvey,Potential,3,337.91,1013.73,0.4,405.49,0.9308,943.62
+T00202,2024-01-31,2024,1,January,1,Europe,Home Decor,ActiveWear Wall Art,C0100,Clinton Gomez,At-Risk,1,337.91,337.91,0.4,135.16,0.9228,311.81
+T00235,2024-01-31,2024,1,January,1,North America,Home Decor,ActiveWear Wall Art,C0116,James Martinez,Potential,2,337.91,675.82,0.4,270.33,17.1465,11587.95
+T00265,2024-03-19,2024,3,March,1,North America,Home Decor,ActiveWear Wall Art,C0122,Corey Ruiz,Champions,1,337.91,337.91,0.4,135.16,16.8948,5708.92
+T00346,2024-04-09,2024,4,April,2,Europe,Home Decor,ActiveWear Wall Art,C0149,Tina Wilson,At-Risk,4,337.91,1351.64,0.4,540.66,0.9202,1243.81
+T00444,2024-02-08,2024,2,February,1,Europe,Home Decor,ActiveWear Wall Art,C0127,Kathryn Stevens,At-Risk,1,337.91,337.91,0.4,135.16,0.9295,314.1
+T00752,2024-04-25,2024,4,April,2,Asia,Home Decor,ActiveWear Wall Art,C0178,Carol Williams,Potential,4,337.91,1351.64,0.4,540.66,1.0,1351.64
+T00753,2024-12-06,2024,12,December,4,Europe,Home Decor,ActiveWear Wall Art,C0075,Misty Higgins,Champions,4,337.91,1351.64,0.4,540.66,0.9451,1277.42
+T00862,2024-05-06,2024,5,May,2,Asia,Home Decor,ActiveWear Wall Art,C0106,Amanda Mcguire,Loyal,2,337.91,675.82,0.4,270.33,1.0,675.82
+T00940,2024-09-14,2024,9,September,3,North America,Home Decor,ActiveWear Wall Art,C0059,Mrs. Kimberly Wright,Loyal,4,337.91,1351.64,0.4,540.66,,
+T00958,2024-10-07,2024,10,October,4,North America,Home Decor,ActiveWear Wall Art,C0026,Sara Miller,Lost,3,337.91,1013.73,0.4,405.49,19.3253,19590.64
+T00990,2024-08-18,2024,8,August,3,South America,Home Decor,ActiveWear Wall Art,C0195,Jeremy Mclaughlin,Champions,2,337.91,675.82,0.4,270.33,,
+T00025,2024-10-11,2024,10,October,4,Asia,Books,ComfortLiving Biography,C0027,Justin Heath,Lost,4,44.12,176.48,0.45,79.42,1.0,176.48
+T00102,2024-07-20,2024,7,July,3,South America,Books,ComfortLiving Biography,C0153,Justin Smith,At-Risk,2,44.12,88.24,0.45,39.71,,
+T00242,2024-10-08,2024,10,October,4,Asia,Books,ComfortLiving Biography,C0178,Carol Williams,Potential,1,44.12,44.12,0.45,19.85,1.0,44.12
+T00381,2024-08-16,2024,8,August,3,North America,Books,ComfortLiving Biography,C0109,Abigail Jones,Loyal,4,44.12,176.48,0.45,79.42,18.6884,3298.13
+T00430,2024-05-16,2024,5,May,2,Europe,Books,ComfortLiving Biography,C0135,Toni Weaver,Lost,2,44.12,88.24,0.45,39.71,0.9203,81.21
+T00574,2024-07-23,2024,7,July,3,Europe,Books,ComfortLiving Biography,C0172,Jamie Webb,Potential,1,44.12,44.12,0.45,19.85,0.9208,40.63
+T00600,2024-01-02,2024,1,January,1,Asia,Books,ComfortLiving Biography,C0101,Kelsey Roberts,Champions,3,44.12,132.36,0.45,59.56,1.0,132.36
+T00633,2024-03-20,2024,3,March,1,South America,Books,ComfortLiving Biography,C0137,Robert Gardner,Loyal,3,44.12,132.36,0.45,59.56,5.0179,664.17
+T00686,2024-05-12,2024,5,May,2,South America,Books,ComfortLiving Biography,C0012,Kevin May,Champions,4,44.12,176.48,0.45,79.42,,
+T00826,2024-07-20,2024,7,July,3,South America,Books,ComfortLiving Biography,C0169,Jennifer Shaw,Champions,2,44.12,88.24,0.45,39.71,,
+T00914,2024-03-10,2024,3,March,1,North America,Books,ComfortLiving Biography,C0094,Emily Trevino,Lost,2,44.12,88.24,0.45,39.71,,
+T00991,2024-01-26,2024,1,January,1,Europe,Books,ComfortLiving Biography,C0111,Roger David,Potential,3,44.12,132.36,0.45,59.56,0.9199,121.76
+T00026,2024-02-01,2024,2,February,1,Asia,Home Decor,ComfortLiving Desk Lamp,C0136,Kristen Holder,Loyal,3,65.16,195.48,0.4,78.19,1.0,195.48
+T00044,2024-03-09,2024,3,March,1,North America,Home Decor,ComfortLiving Desk Lamp,C0046,Beth Cardenas,At-Risk,3,65.16,195.48,0.4,78.19,,
+T00079,2024-05-09,2024,5,May,2,South America,Home Decor,ComfortLiving Desk Lamp,C0147,Hunter Fuller,Loyal,1,65.16,65.16,0.4,26.06,5.1425,335.09
+T00169,2024-06-09,2024,6,June,2,South America,Home Decor,ComfortLiving Desk Lamp,C0152,Justin Evans,Loyal,1,65.16,65.16,0.4,26.06,,
+T00297,2024-01-18,2024,1,January,1,North America,Home Decor,ComfortLiving Desk Lamp,C0131,Scott Wilson,Potential,3,65.16,195.48,0.4,78.19,17.1825,3358.84
+T00386,2024-09-03,2024,9,September,3,North America,Home Decor,ComfortLiving Desk Lamp,C0116,James Martinez,Potential,4,65.16,260.64,0.4,104.26,19.826,5167.45
+T00590,2024-05-04,2024,5,May,2,North America,Home Decor,ComfortLiving Desk Lamp,C0157,Miguel Wong,Potential,2,65.16,130.32,0.4,52.13,,
+T00607,2024-10-04,2024,10,October,4,Asia,Home Decor,ComfortLiving Desk Lamp,C0175,Matthew Johnson,Champions,4,65.16,260.64,0.4,104.26,1.0,260.64
+T00856,2024-09-19,2024,9,September,3,Asia,Home Decor,ComfortLiving Desk Lamp,C0043,Sandy Short MD,Lost,2,65.16,130.32,0.4,52.13,1.0,130.32
+T00957,2024-02-21,2024,2,February,1,South America,Home Decor,ComfortLiving Desk Lamp,C0076,Emily Roberts,Potential,3,65.16,195.48,0.4,78.19,4.9267,963.07
+T00027,2024-03-30,2024,3,March,1,Europe,Books,SoundWave Novel,C0124,Lindsay Perez,At-Risk,2,440.7,881.4,0.45,396.63,,
+T00069,2024-01-13,2024,1,January,1,Asia,Books,SoundWave Novel,C0021,Robert Blanchard,Loyal,4,440.7,1762.8,0.45,793.26,1.0,1762.8
+T00193,2024-06-10,2024,6,June,2,Europe,Books,SoundWave Novel,C0041,Lindsey Deleon,Champions,4,440.7,1762.8,0.45,793.26,0.9297,1638.89
+T00420,2024-07-31,2024,7,July,3,Europe,Books,SoundWave Novel,C0057,Elizabeth Nguyen,Champions,4,440.7,1762.8,0.45,793.26,0.9235,1628.0
+T00493,2024-11-28,2024,11,November,4,South America,Books,SoundWave Novel,C0126,Caitlin Brown,Champions,4,440.7,1762.8,0.45,793.26,5.9658,10516.51
+T00587,2024-08-09,2024,8,August,3,South America,Books,SoundWave Novel,C0165,Juan Mcdaniel,Champions,4,440.7,1762.8,0.45,793.26,5.5397,9765.38
+T00691,2024-01-13,2024,1,January,1,South America,Books,SoundWave Novel,C0171,Michael Cowan,Loyal,3,440.7,1322.1,0.45,594.94,,
+T00813,2024-10-07,2024,10,October,4,South America,Books,SoundWave Novel,C0006,Brittany Palmer,Lost,3,440.7,1322.1,0.45,594.94,5.438,7189.58
+T00896,2024-03-26,2024,3,March,1,Asia,Books,SoundWave Novel,C0093,Nancy Walker,At-Risk,1,440.7,440.7,0.45,198.32,1.0,440.7
+T00028,2024-11-27,2024,11,November,4,Asia,Home Decor,ComfortLiving Cookware Set,C0106,Amanda Mcguire,Loyal,2,159.33,318.66,0.4,127.46,1.0,318.66
+T00047,2024-04-23,2024,4,April,2,Asia,Home Decor,ComfortLiving Cookware Set,C0136,Kristen Holder,Loyal,4,159.33,637.32,0.4,254.93,1.0,637.32
+T00107,2024-09-25,2024,9,September,3,Asia,Home Decor,ComfortLiving Cookware Set,C0175,Matthew Johnson,Champions,3,159.33,477.99,0.4,191.2,1.0,477.99
+T00197,2024-02-21,2024,2,February,1,Europe,Home Decor,ComfortLiving Cookware Set,C0075,Misty Higgins,Champions,4,159.33,637.32,0.4,254.93,0.9252,589.62
+T00352,2024-09-09,2024,9,September,3,North America,Home Decor,ComfortLiving Cookware Set,C0046,Beth Cardenas,At-Risk,2,159.33,318.66,0.4,127.46,19.9113,6344.93
+T00443,2024-05-26,2024,5,May,2,Asia,Home Decor,ComfortLiving Cookware Set,C0128,Henry Leach,Lost,2,159.33,318.66,0.4,127.46,1.0,318.66
+T00524,2024-01-17,2024,1,January,1,Europe,Home Decor,ComfortLiving Cookware Set,C0014,Deborah Wilcox,Lost,2,159.33,318.66,0.4,127.46,0.9194,292.97
+T00531,2024-07-10,2024,7,July,3,Asia,Home Decor,ComfortLiving Cookware Set,C0022,Teresa Esparza,At-Risk,1,159.33,159.33,0.4,63.73,1.0,159.33
+T00539,2024-12-13,2024,12,December,4,Asia,Home Decor,ComfortLiving Cookware Set,C0159,Austin Miller,Potential,4,159.33,637.32,0.4,254.93,1.0,637.32
+T00897,2024-04-30,2024,4,April,2,South America,Home Decor,ComfortLiving Cookware Set,C0195,Jeremy Mclaughlin,Champions,3,159.33,477.99,0.4,191.2,5.1248,2449.6
+T00029,2024-02-12,2024,2,February,1,Asia,Books,TechPro Novel,C0193,Douglas Torres,At-Risk,3,447.23,1341.69,0.45,603.76,1.0,1341.69
+T00071,2024-10-24,2024,10,October,4,North America,Books,TechPro Novel,C0059,Mrs. Kimberly Wright,Loyal,1,447.23,447.23,0.45,201.25,19.7824,8847.28
+T00118,2024-11-30,2024,11,November,4,South America,Books,TechPro Novel,C0082,Aimee Taylor,Champions,3,447.23,1341.69,0.45,603.76,,
+T00156,2024-11-08,2024,11,November,4,Europe,Books,TechPro Novel,C0081,Kimberly Turner,Loyal,1,447.23,447.23,0.45,201.25,0.9283,415.18
+T00199,2024-01-07,2024,1,January,1,North America,Books,TechPro Novel,C0160,Jodi Cook,At-Risk,1,447.23,447.23,0.45,201.25,,
+T00287,2024-12-26,2024,12,December,4,South America,Books,TechPro Novel,C0165,Juan Mcdaniel,Champions,4,447.23,1788.92,0.45,805.01,,
+T00308,2024-09-29,2024,9,September,3,North America,Books,TechPro Novel,C0139,Ricky Gutierrez,At-Risk,2,447.23,894.46,0.45,402.51,,
+T00425,2024-08-01,2024,8,August,3,North America,Books,TechPro Novel,C0008,David Li,Champions,1,447.23,447.23,0.45,201.25,18.5315,8287.84
+T00447,2024-09-30,2024,9,September,3,North America,Books,TechPro Novel,C0035,Brianna Richardson,Lost,3,447.23,1341.69,0.45,603.76,19.6356,26344.89
+T00450,2024-08-23,2024,8,August,3,South America,Books,TechPro Novel,C0104,Laura Bennett,Loyal,1,447.23,447.23,0.45,201.25,5.5662,2489.37
+T00833,2024-01-09,2024,1,January,1,South America,Books,TechPro Novel,C0187,Kayla Kelly,Loyal,3,447.23,1341.69,0.45,603.76,4.888,6558.18
+T00030,2024-08-20,2024,8,August,3,North America,Clothing,BookWorld Running Shoes,C0185,Kathleen Logan,Lost,3,389.2,1167.6,0.5,583.8,18.8055,21957.3
+T00340,2024-07-02,2024,7,July,3,North America,Clothing,BookWorld Running Shoes,C0098,Laura Gilbert,Loyal,2,389.2,778.4,0.5,389.2,18.3451,14279.83
+T00410,2024-10-30,2024,10,October,4,North America,Clothing,BookWorld Running Shoes,C0042,Heather Riley,Lost,4,389.2,1556.8,0.5,778.4,20.173,31405.33
+T00426,2024-03-20,2024,3,March,1,North America,Clothing,BookWorld Running Shoes,C0026,Sara Miller,Lost,1,389.2,389.2,0.5,194.6,16.8334,6551.56
+T00439,2024-07-01,2024,7,July,3,Europe,Clothing,BookWorld Running Shoes,C0141,Paul Parsons,Champions,4,389.2,1556.8,0.5,778.4,0.9307,1448.87
+T00618,2024-03-04,2024,3,March,1,Europe,Clothing,BookWorld Running Shoes,C0103,Jennifer Munoz,At-Risk,1,389.2,389.2,0.5,194.6,0.922,358.84
+T00652,2024-04-27,2024,4,April,2,Europe,Clothing,BookWorld Running Shoes,C0149,Tina Wilson,At-Risk,4,389.2,1556.8,0.5,778.4,,
+T00676,2024-09-04,2024,9,September,3,Europe,Clothing,BookWorld Running Shoes,C0081,Kimberly Turner,Loyal,4,389.2,1556.8,0.5,778.4,0.905,1408.87
+T00678,2024-12-24,2024,12,December,4,Asia,Clothing,BookWorld Running Shoes,C0142,Nicole Long DVM,Potential,3,389.2,1167.6,0.5,583.8,1.0,1167.6
+T00031,2024-08-31,2024,8,August,3,Asia,Clothing,ActiveWear Jeans,C0093,Nancy Walker,At-Risk,3,429.29,1287.87,0.5,643.93,1.0,1287.87
+T00106,2024-09-12,2024,9,September,3,South America,Clothing,ActiveWear Jeans,C0158,Wendy Browning,Lost,4,429.29,1717.16,0.5,858.58,5.6562,9712.6
+T00149,2024-07-13,2024,7,July,3,Asia,Clothing,ActiveWear Jeans,C0093,Nancy Walker,At-Risk,4,429.29,1717.16,0.5,858.58,1.0,1717.16
+T00240,2024-01-24,2024,1,January,1,South America,Clothing,ActiveWear Jeans,C0113,Joseph Ortiz Jr.,Champions,1,429.29,429.29,0.5,214.64,4.914,2109.53
+T00487,2024-07-21,2024,7,July,3,Asia,Clothing,ActiveWear Jeans,C0159,Austin Miller,Potential,3,429.29,1287.87,0.5,643.93,1.0,1287.87
+T00614,2024-04-28,2024,4,April,2,North America,Clothing,ActiveWear Jeans,C0042,Heather Riley,Lost,1,429.29,429.29,0.5,214.64,,
+T00694,2024-06-30,2024,6,June,2,South America,Clothing,ActiveWear Jeans,C0188,Anna Ball,Champions,4,429.29,1717.16,0.5,858.58,,
+T00709,2024-09-30,2024,9,September,3,Asia,Clothing,ActiveWear Jeans,C0175,Matthew Johnson,Champions,1,429.29,429.29,0.5,214.64,1.0,429.29
+T00754,2024-01-30,2024,1,January,1,Asia,Clothing,ActiveWear Jeans,C0143,Brian Parker,Champions,3,429.29,1287.87,0.5,643.93,1.0,1287.87
+T00894,2024-09-12,2024,9,September,3,South America,Clothing,ActiveWear Jeans,C0155,Michelle Brown,Loyal,2,429.29,858.58,0.5,429.29,5.6562,4856.3
+T00033,2024-12-17,2024,12,December,4,South America,Clothing,BookWorld Jacket,C0099,Rodney Eaton,Champions,2,372.55,745.1,0.5,372.55,6.1526,4584.3
+T00080,2024-04-09,2024,4,April,2,North America,Clothing,BookWorld Jacket,C0139,Ricky Gutierrez,At-Risk,1,372.55,372.55,0.5,186.28,16.3125,6077.22
+T00312,2024-01-27,2024,1,January,1,Asia,Clothing,BookWorld Jacket,C0092,Jacqueline Zamora,Potential,1,372.55,372.55,0.5,186.28,1.0,372.55
+T00316,2024-12-03,2024,12,December,4,Europe,Clothing,BookWorld Jacket,C0141,Paul Parsons,Champions,2,372.55,745.1,0.5,372.55,0.9513,708.81
+T00376,2024-10-21,2024,10,October,4,Asia,Clothing,BookWorld Jacket,C0092,Jacqueline Zamora,Potential,4,372.55,1490.2,0.5,745.1,1.0,1490.2
+T00407,2024-10-17,2024,10,October,4,North America,Clothing,BookWorld Jacket,C0067,Carl Gonzalez,Loyal,1,372.55,372.55,0.5,186.28,19.9834,7444.82
+T00469,2024-04-14,2024,4,April,2,South America,Clothing,BookWorld Jacket,C0083,Christina Stark,Lost,1,372.55,372.55,0.5,186.28,,
+T00517,2024-11-16,2024,11,November,4,Europe,Clothing,BookWorld Jacket,C0010,Aaron Cox,Lost,3,372.55,1117.65,0.5,558.83,,
+T00616,2024-12-07,2024,12,December,4,Asia,Clothing,BookWorld Jacket,C0101,Kelsey Roberts,Champions,2,372.55,745.1,0.5,372.55,1.0,745.1
+T00659,2024-11-03,2024,11,November,4,South America,Clothing,BookWorld Jacket,C0013,Lauren Buchanan,Loyal,3,372.55,1117.65,0.5,558.83,,
+T00690,2024-12-26,2024,12,December,4,North America,Clothing,BookWorld Jacket,C0029,Erin Manning,Potential,3,372.55,1117.65,0.5,558.83,,
+T00925,2024-04-04,2024,4,April,2,Asia,Clothing,BookWorld Jacket,C0093,Nancy Walker,At-Risk,1,372.55,372.55,0.5,186.28,1.0,372.55
+T00036,2024-01-17,2024,1,January,1,North America,Electronics,BookWorld Smartwatch,C0035,Brianna Richardson,Lost,1,114.2,114.2,0.18,20.56,17.2891,1974.42
+T00097,2024-06-08,2024,6,June,2,Asia,Electronics,BookWorld Smartwatch,C0045,Michael Williams,At-Risk,4,114.2,456.8,0.18,82.22,1.0,456.8
+T00144,2024-01-24,2024,1,January,1,Asia,Electronics,BookWorld Smartwatch,C0084,Belinda Garner,Champions,1,114.2,114.2,0.18,20.56,1.0,114.2
+T00201,2024-11-14,2024,11,November,4,South America,Electronics,BookWorld Smartwatch,C0118,Jacob Holt,Loyal,1,114.2,114.2,0.18,20.56,5.8029,662.69
+T00498,2024-10-27,2024,10,October,4,South America,Electronics,BookWorld Smartwatch,C0039,Angela Harris,Loyal,1,114.2,114.2,0.18,20.56,,
+T00544,2024-06-13,2024,6,June,2,Europe,Electronics,BookWorld Smartwatch,C0075,Misty Higgins,Champions,3,114.2,342.6,0.18,61.67,0.9273,317.69
+T00560,2024-05-09,2024,5,May,2,Europe,Electronics,BookWorld Smartwatch,C0069,Stacy Foster,Loyal,3,114.2,342.6,0.18,61.67,0.9318,319.23
+T00697,2024-10-16,2024,10,October,4,Asia,Electronics,BookWorld Smartwatch,C0084,Belinda Garner,Champions,3,114.2,342.6,0.18,61.67,1.0,342.6
+T00738,2024-03-19,2024,3,March,1,North America,Electronics,BookWorld Smartwatch,C0157,Miguel Wong,Potential,3,114.2,342.6,0.18,61.67,16.8948,5788.16
+T00803,2024-01-13,2024,1,January,1,Europe,Electronics,BookWorld Smartwatch,C0197,Christina Harvey,Potential,4,114.2,456.8,0.18,82.22,,
+T00919,2024-03-10,2024,3,March,1,South America,Electronics,BookWorld Smartwatch,C0091,Lisa Kirk,At-Risk,3,114.2,342.6,0.18,61.67,,
+T00038,2024-09-05,2024,9,September,3,Asia,Books,ActiveWear Textbook,C0084,Belinda Garner,Champions,2,157.62,315.24,0.45,141.86,1.0,315.24
+T00124,2024-02-07,2024,2,February,1,South America,Books,ActiveWear Textbook,C0076,Emily Roberts,Potential,3,157.62,472.86,0.45,212.79,4.9592,2345.01
+T00227,2024-04-25,2024,4,April,2,North America,Books,ActiveWear Textbook,C0049,Jason Yates,At-Risk,2,157.62,315.24,0.45,141.86,17.0401,5371.72
+T00365,2024-04-09,2024,4,April,2,South America,Books,ActiveWear Textbook,C0102,Michael Atkinson,At-Risk,4,157.62,630.48,0.45,283.72,5.0142,3161.35
+T00404,2024-09-17,2024,9,September,3,Asia,Books,ActiveWear Textbook,C0022,Teresa Esparza,At-Risk,2,157.62,315.24,0.45,141.86,1.0,315.24
+T00416,2024-01-13,2024,1,January,1,South America,Books,ActiveWear Textbook,C0152,Justin Evans,Loyal,1,157.62,157.62,0.45,70.93,,
+T00471,2024-01-12,2024,1,January,1,South America,Books,ActiveWear Textbook,C0102,Michael Atkinson,At-Risk,4,157.62,630.48,0.45,283.72,4.872,3071.7
+T00566,2024-07-30,2024,7,July,3,North America,Books,ActiveWear Textbook,C0139,Ricky Gutierrez,At-Risk,2,157.62,315.24,0.45,141.86,18.6188,5869.39
+T00662,2024-11-08,2024,11,November,4,South America,Books,ActiveWear Textbook,C0118,Jacob Holt,Loyal,1,157.62,157.62,0.45,70.93,5.7588,907.7
+T00667,2024-04-26,2024,4,April,2,North America,Books,ActiveWear Textbook,C0047,Samantha Frank,At-Risk,2,157.62,315.24,0.45,141.86,17.2365,5433.63
+T00681,2024-09-05,2024,9,September,3,South America,Books,ActiveWear Textbook,C0153,Justin Smith,At-Risk,4,157.62,630.48,0.45,283.72,5.6304,3549.85
+T00824,2024-05-20,2024,5,May,2,North America,Books,ActiveWear Textbook,C0156,William Adams,Champions,1,157.62,157.62,0.45,70.93,16.6021,2616.82
+T00981,2024-07-10,2024,7,July,3,South America,Books,ActiveWear Textbook,C0112,Brian Adkins,Lost,4,157.62,630.48,0.45,283.72,5.3982,3403.46
+T00039,2024-10-16,2024,10,October,4,Asia,Electronics,ActiveWear Smartwatch,C0056,Erika Fernandez,Loyal,2,437.65,875.3,0.18,157.55,1.0,875.3
+T00191,2024-11-21,2024,11,November,4,Europe,Electronics,ActiveWear Smartwatch,C0172,Jamie Webb,Potential,1,437.65,437.65,0.18,78.78,0.95,415.78
+T00328,2024-09-04,2024,9,September,3,South America,Electronics,ActiveWear Smartwatch,C0085,Richard Brown,Lost,3,437.65,1312.95,0.18,236.33,5.6582,7428.93
+T00345,2024-08-07,2024,8,August,3,Asia,Electronics,ActiveWear Smartwatch,C0140,Gregory Estrada,Lost,4,437.65,1750.6,0.18,315.11,1.0,1750.6
+T00362,2024-01-31,2024,1,January,1,South America,Electronics,ActiveWear Smartwatch,C0096,Benjamin Mcclure,Loyal,2,437.65,875.3,0.18,157.55,4.9598,4341.31
+T00542,2024-04-17,2024,4,April,2,North America,Electronics,ActiveWear Smartwatch,C0098,Laura Gilbert,Loyal,1,437.65,437.65,0.18,78.78,16.992,7436.55
+T00718,2024-02-20,2024,2,February,1,Asia,Electronics,ActiveWear Smartwatch,C0007,Paul Graves,Lost,1,437.65,437.65,0.18,78.78,1.0,437.65
+T00770,2024-09-16,2024,9,September,3,South America,Electronics,ActiveWear Smartwatch,C0181,Alexander Barker,Loyal,2,437.65,875.3,0.18,157.55,5.552,4859.67
+T00859,2024-01-11,2024,1,January,1,Asia,Electronics,ActiveWear Smartwatch,C0162,Edwin Watson,Champions,3,437.65,1312.95,0.18,236.33,1.0,1312.95
+T00902,2024-10-12,2024,10,October,4,Europe,Electronics,ActiveWear Smartwatch,C0009,Joy Clark,Lost,1,437.65,437.65,0.18,78.78,,
+T00904,2024-01-17,2024,1,January,1,South America,Electronics,ActiveWear Smartwatch,C0155,Michelle Brown,Loyal,1,437.65,437.65,0.18,78.78,4.9345,2159.58
+T00979,2024-05-08,2024,5,May,2,South America,Electronics,ActiveWear Smartwatch,C0112,Brian Adkins,Lost,3,437.65,1312.95,0.18,236.33,5.09,6682.92
+T00984,2024-05-04,2024,5,May,2,North America,Electronics,ActiveWear Smartwatch,C0156,William Adams,Champions,4,437.65,1750.6,0.18,315.11,,
+T00040,2024-06-27,2024,6,June,2,Asia,Books,ActiveWear Cookbook,C0177,Julia Kelly,Lost,4,277.86,1111.44,0.45,500.15,1.0,1111.44
+T00268,2024-05-20,2024,5,May,2,Europe,Books,ActiveWear Cookbook,C0170,Logan Harris,At-Risk,1,277.86,277.86,0.45,125.04,0.9207,255.83
+T00303,2024-10-11,2024,10,October,4,South America,Books,ActiveWear Cookbook,C0085,Richard Brown,Lost,1,277.86,277.86,0.45,125.04,5.5665,1546.71
+T00491,2024-06-07,2024,6,June,2,Asia,Books,ActiveWear Cookbook,C0136,Kristen Holder,Loyal,4,277.86,1111.44,0.45,500.15,1.0,1111.44
+T00511,2024-05-26,2024,5,May,2,Europe,Books,ActiveWear Cookbook,C0081,Kimberly Turner,Loyal,3,277.86,833.58,0.45,375.11,,
+T00604,2024-08-10,2024,8,August,3,South America,Books,ActiveWear Cookbook,C0011,Bryan Mathews,Loyal,1,277.86,277.86,0.45,125.04,,
+T00647,2024-08-03,2024,8,August,3,North America,Books,ActiveWear Cookbook,C0018,Tyler Haynes,At-Risk,4,277.86,1111.44,0.45,500.15,,
+T00810,2024-01-06,2024,1,January,1,North America,Books,ActiveWear Cookbook,C0046,Beth Cardenas,At-Risk,1,277.86,277.86,0.45,125.04,,
+T00938,2024-02-21,2024,2,February,1,South America,Books,ActiveWear Cookbook,C0087,Travis Campbell,At-Risk,3,277.86,833.58,0.45,375.11,4.9267,4106.8
+T00042,2024-12-21,2024,12,December,4,North America,Home Decor,ActiveWear Cookware Set,C0189,Sherri Dixon,Potential,2,284.62,569.24,0.4,227.7,,
+T00074,2024-03-10,2024,3,March,1,Europe,Home Decor,ActiveWear Cookware Set,C0041,Lindsey Deleon,Champions,3,284.62,853.86,0.4,341.54,,
+T00304,2024-12-12,2024,12,December,4,South America,Home Decor,ActiveWear Cookware Set,C0174,Tracy Steele,Loyal,1,284.62,284.62,0.4,113.85,5.9074,1681.36
+T00331,2024-05-05,2024,5,May,2,Asia,Home Decor,ActiveWear Cookware Set,C0005,Laura Weber,Lost,3,284.62,853.86,0.4,341.54,1.0,853.86
+T00456,2024-12-12,2024,12,December,4,South America,Home Decor,ActiveWear Cookware Set,C0004,Kathleen Rodriguez,Champions,2,284.62,569.24,0.4,227.7,5.9074,3362.73
+T00462,2024-06-03,2024,6,June,2,South America,Home Decor,ActiveWear Cookware Set,C0003,Michael Rivera,Lost,3,284.62,853.86,0.4,341.54,5.2534,4485.67
+T00573,2024-11-17,2024,11,November,4,Asia,Home Decor,ActiveWear Cookware Set,C0162,Edwin Watson,Champions,3,284.62,853.86,0.4,341.54,1.0,853.86
+T00580,2024-04-09,2024,4,April,2,Europe,Home Decor,ActiveWear Cookware Set,C0141,Paul Parsons,Champions,1,284.62,284.62,0.4,113.85,0.9202,261.91
+T00658,2024-01-16,2024,1,January,1,Asia,Home Decor,ActiveWear Cookware Set,C0021,Robert Blanchard,Loyal,1,284.62,284.62,0.4,113.85,1.0,284.62
+T00832,2024-05-07,2024,5,May,2,Europe,Home Decor,ActiveWear Cookware Set,C0064,Martha Montgomery,Loyal,3,284.62,853.86,0.4,341.54,0.9288,793.11
+T00842,2024-01-24,2024,1,January,1,North America,Home Decor,ActiveWear Cookware Set,C0055,Lauren Williams,At-Risk,4,284.62,1138.48,0.4,455.39,17.1973,19578.78
+T00864,2024-08-22,2024,8,August,3,South America,Home Decor,ActiveWear Cookware Set,C0096,Benjamin Mcclure,Loyal,4,284.62,1138.48,0.4,455.39,5.5265,6291.81
+T00043,2024-03-02,2024,3,March,1,North America,Electronics,SoundWave Headphones,C0049,Jason Yates,At-Risk,4,229.06,916.24,0.18,164.92,,
+T00141,2024-07-08,2024,7,July,3,South America,Electronics,SoundWave Headphones,C0039,Angela Harris,Loyal,3,229.06,687.18,0.18,123.69,5.4698,3758.74
+T00178,2024-01-05,2024,1,January,1,Asia,Electronics,SoundWave Headphones,C0173,Francisco Young,At-Risk,2,229.06,458.12,0.18,82.46,1.0,458.12
+T00275,2024-02-17,2024,2,February,1,North America,Electronics,SoundWave Headphones,C0018,Tyler Haynes,At-Risk,4,229.06,916.24,0.18,164.92,,
+T00326,2024-06-14,2024,6,June,2,Europe,Electronics,SoundWave Headphones,C0019,Brandon Rodriguez,Potential,3,229.06,687.18,0.18,123.69,0.9358,643.06
+T00337,2024-01-07,2024,1,January,1,Europe,Electronics,SoundWave Headphones,C0064,Martha Montgomery,Loyal,4,229.06,916.24,0.18,164.92,,
+T00453,2024-07-10,2024,7,July,3,North America,Electronics,SoundWave Headphones,C0034,Dalton Perez,Loyal,4,229.06,916.24,0.18,164.92,17.8202,16327.58
+T00739,2024-04-26,2024,4,April,2,North America,Electronics,SoundWave Headphones,C0098,Laura Gilbert,Loyal,2,229.06,458.12,0.18,82.46,17.2365,7896.39
+T00787,2024-06-04,2024,6,June,2,North America,Electronics,SoundWave Headphones,C0026,Sara Miller,Lost,4,229.06,916.24,0.18,164.92,17.9775,16471.7
+T00871,2024-03-12,2024,3,March,1,Asia,Electronics,SoundWave Headphones,C0084,Belinda Garner,Champions,4,229.06,916.24,0.18,164.92,1.0,916.24
+T00951,2024-12-27,2024,12,December,4,Europe,Electronics,SoundWave Headphones,C0197,Christina Harvey,Potential,2,229.06,458.12,0.18,82.46,0.9583,439.02
+T00045,2024-07-09,2024,7,July,3,South America,Home Decor,HomeSense Rug,C0113,Joseph Ortiz Jr.,Champions,4,41.18,164.72,0.4,65.89,5.4628,899.83
+T00123,2024-07-25,2024,7,July,3,South America,Home Decor,HomeSense Rug,C0113,Joseph Ortiz Jr.,Champions,2,41.18,82.36,0.4,32.94,5.6804,467.84
+T00164,2024-07-10,2024,7,July,3,Europe,Home Decor,HomeSense Rug,C0062,Jeffery Hartman,Lost,3,41.18,123.54,0.4,49.42,0.9238,114.13
+T00186,2024-04-02,2024,4,April,2,North America,Home Decor,HomeSense Rug,C0098,Laura Gilbert,Loyal,1,41.18,41.18,0.4,16.47,16.6053,683.81
+T00431,2024-08-15,2024,8,August,3,North America,Home Decor,HomeSense Rug,C0067,Carl Gonzalez,Loyal,3,41.18,123.54,0.4,49.42,18.843,2327.86
+T00515,2024-12-14,2024,12,December,4,South America,Home Decor,HomeSense Rug,C0190,Alexander Lowe,Loyal,1,41.18,41.18,0.4,16.47,,
+T00522,2024-03-03,2024,3,March,1,North America,Home Decor,HomeSense Rug,C0160,Jodi Cook,At-Risk,4,41.18,164.72,0.4,65.89,,
+T00592,2024-09-03,2024,9,September,3,Europe,Home Decor,HomeSense Rug,C0060,James Murphy,Lost,2,41.18,82.36,0.4,32.94,0.9062,74.64
+T00635,2024-07-25,2024,7,July,3,Europe,Home Decor,HomeSense Rug,C0166,John Rogers,Lost,4,41.18,164.72,0.4,65.89,0.9216,151.8
+T00816,2024-09-25,2024,9,September,3,Europe,Home Decor,HomeSense Rug,C0172,Jamie Webb,Potential,2,41.18,82.36,0.4,32.94,0.8933,73.58
+T00048,2024-04-23,2024,4,April,2,Asia,Clothing,HomeSense Sweater,C0043,Sandy Short MD,Lost,2,126.34,252.68,0.5,126.34,1.0,252.68
+T00115,2024-03-10,2024,3,March,1,Asia,Clothing,HomeSense Sweater,C0161,Jessica Warren,At-Risk,1,126.34,126.34,0.5,63.17,1.0,126.34
+T00283,2024-07-16,2024,7,July,3,North America,Clothing,HomeSense Sweater,C0109,Abigail Jones,Loyal,4,126.34,505.36,0.5,252.68,17.7329,8961.5
+T00301,2024-07-13,2024,7,July,3,North America,Clothing,HomeSense Sweater,C0109,Abigail Jones,Loyal,2,126.34,252.68,0.5,126.34,,
+T00740,2024-08-24,2024,8,August,3,North America,Clothing,HomeSense Sweater,C0156,William Adams,Champions,4,126.34,505.36,0.5,252.68,,
+T00820,2024-03-11,2024,3,March,1,South America,Clothing,HomeSense Sweater,C0077,Scott Sims,Lost,2,126.34,252.68,0.5,126.34,4.9926,1261.53
+T00049,2024-06-23,2024,6,June,2,South America,Electronics,TechPro Smartwatch,C0148,Matthew Rogers,At-Risk,3,430.59,1291.77,0.18,232.52,,
+T00086,2024-07-14,2024,7,July,3,South America,Electronics,TechPro Smartwatch,C0168,Karen Clements MD,Potential,3,430.59,1291.77,0.18,232.52,,
+T00090,2024-03-10,2024,3,March,1,North America,Electronics,TechPro Smartwatch,C0072,Sarah Scott,Loyal,4,430.59,1722.36,0.18,310.02,,
+T00198,2024-09-17,2024,9,September,3,South America,Electronics,TechPro Smartwatch,C0048,Matthew Park,Loyal,1,430.59,430.59,0.18,77.51,5.4974,2367.13
+T00256,2024-07-30,2024,7,July,3,South America,Electronics,TechPro Smartwatch,C0192,Sarah Arias,Lost,3,430.59,1291.77,0.18,232.52,5.6211,7261.17
+T00348,2024-03-15,2024,3,March,1,Asia,Electronics,TechPro Smartwatch,C0005,Laura Weber,Lost,2,430.59,861.18,0.18,155.01,1.0,861.18
+T00391,2024-08-02,2024,8,August,3,South America,Electronics,TechPro Smartwatch,C0096,Benjamin Mcclure,Loyal,4,430.59,1722.36,0.18,310.02,5.7748,9946.28
+T00472,2024-07-02,2024,7,July,3,North America,Electronics,TechPro Smartwatch,C0016,Emily Woods,Loyal,1,430.59,430.59,0.18,77.51,18.3451,7899.22
+T00480,2024-08-02,2024,8,August,3,South America,Electronics,TechPro Smartwatch,C0102,Michael Atkinson,At-Risk,3,430.59,1291.77,0.18,232.52,5.7748,7459.71
+T00523,2024-03-15,2024,3,March,1,Europe,Electronics,TechPro Smartwatch,C0114,Benjamin Anderson,At-Risk,3,430.59,1291.77,0.18,232.52,0.9181,1185.99
+T00555,2024-12-15,2024,12,December,4,Asia,Electronics,TechPro Smartwatch,C0088,Carlos Murray,Potential,1,430.59,430.59,0.18,77.51,1.0,430.59
+T00665,2024-11-01,2024,11,November,4,Europe,Electronics,TechPro Smartwatch,C0053,Albert Burke,Loyal,4,430.59,1722.36,0.18,310.02,0.9187,1582.33
+T00050,2024-10-07,2024,10,October,4,Europe,Clothing,ActiveWear Running Shoes,C0124,Lindsay Perez,At-Risk,1,330.05,330.05,0.5,165.02,0.9106,300.54
+T00056,2024-02-07,2024,2,February,1,South America,Clothing,ActiveWear Running Shoes,C0192,Sarah Arias,Lost,1,330.05,330.05,0.5,165.02,4.9592,1636.78
+T00167,2024-07-05,2024,7,July,3,South America,Clothing,ActiveWear Running Shoes,C0153,Justin Smith,At-Risk,3,330.05,990.15,0.5,495.08,5.4896,5435.53
+T00368,2024-05-16,2024,5,May,2,South America,Clothing,ActiveWear Running Shoes,C0190,Alexander Lowe,Loyal,4,330.05,1320.2,0.5,660.1,5.1257,6766.95
+T00579,2024-12-16,2024,12,December,4,Europe,Clothing,ActiveWear Running Shoes,C0051,Nicholas Ellis,Champions,1,330.05,330.05,0.5,165.02,0.9526,314.39
+T00683,2024-01-27,2024,1,January,1,Europe,Clothing,ActiveWear Running Shoes,C0111,Roger David,Potential,4,330.05,1320.2,0.5,660.1,,
+T00700,2024-08-15,2024,8,August,3,North America,Clothing,ActiveWear Running Shoes,C0016,Emily Woods,Loyal,1,330.05,330.05,0.5,165.02,18.843,6219.13
+T00802,2024-09-25,2024,9,September,3,North America,Clothing,ActiveWear Running Shoes,C0046,Beth Cardenas,At-Risk,3,330.05,990.15,0.5,495.08,19.4238,19232.48
+T00942,2024-06-19,2024,6,June,2,Europe,Clothing,ActiveWear Running Shoes,C0105,Ryan Hampton,At-Risk,4,330.05,1320.2,0.5,660.1,0.9303,1228.21
+T00051,2024-03-23,2024,3,March,1,Asia,Home Decor,HomeSense Wall Art,C0097,Tina Ford,Lost,1,137.54,137.54,0.4,55.02,1.0,137.54
+T00160,2024-07-29,2024,7,July,3,North America,Home Decor,HomeSense Wall Art,C0065,Gerald Hines,Champions,3,137.54,412.62,0.4,165.05,18.4358,7606.98
+T00252,2024-06-12,2024,6,June,2,North America,Home Decor,HomeSense Wall Art,C0154,Robert Sharp,At-Risk,1,137.54,137.54,0.4,55.02,18.8333,2590.33
+T00271,2024-04-29,2024,4,April,2,North America,Home Decor,HomeSense Wall Art,C0035,Brianna Richardson,Lost,3,137.54,412.62,0.4,165.05,17.0897,7051.55
+T00296,2024-07-23,2024,7,July,3,Europe,Home Decor,HomeSense Wall Art,C0179,Donald Miller,At-Risk,3,137.54,412.62,0.4,165.05,0.9208,379.94
+T00300,2024-08-16,2024,8,August,3,North America,Home Decor,HomeSense Wall Art,C0160,Jodi Cook,At-Risk,4,137.54,550.16,0.4,220.06,18.6884,10281.61
+T00414,2024-03-31,2024,3,March,1,North America,Home Decor,HomeSense Wall Art,C0194,Stacy Cook,Loyal,3,137.54,412.62,0.4,165.05,,
+T00481,2024-08-30,2024,8,August,3,South America,Home Decor,HomeSense Wall Art,C0188,Anna Ball,Champions,3,137.54,412.62,0.4,165.05,5.6061,2313.19
+T00509,2024-08-13,2024,8,August,3,South America,Home Decor,HomeSense Wall Art,C0025,Gregory Odom,Lost,1,137.54,137.54,0.4,55.02,5.4946,755.73
+T00612,2024-10-15,2024,10,October,4,Asia,Home Decor,HomeSense Wall Art,C0140,Gregory Estrada,Lost,1,137.54,137.54,0.4,55.02,1.0,137.54
+T00742,2024-03-23,2024,3,March,1,Europe,Home Decor,HomeSense Wall Art,C0124,Lindsay Perez,At-Risk,2,137.54,275.08,0.4,110.03,,
+T00761,2024-10-01,2024,10,October,4,Europe,Home Decor,HomeSense Wall Art,C0199,Andrea Jenkins,Potential,4,137.54,550.16,0.4,220.06,0.902,496.27
+T00886,2024-10-28,2024,10,October,4,South America,Home Decor,HomeSense Wall Art,C0104,Laura Bennett,Loyal,3,137.54,412.62,0.4,165.05,5.6896,2347.64
+T00895,2024-05-03,2024,5,May,2,Europe,Home Decor,HomeSense Wall Art,C0121,Mark Atkinson,Lost,3,137.54,412.62,0.4,165.05,0.9308,384.05
+T00932,2024-09-17,2024,9,September,3,South America,Home Decor,HomeSense Wall Art,C0001,Lawrence Carroll,Loyal,3,137.54,412.62,0.4,165.05,5.4974,2268.34
+T00054,2024-02-05,2024,2,February,1,South America,Home Decor,SoundWave Rug,C0085,Richard Brown,Lost,3,335.84,1007.52,0.4,403.01,4.9966,5034.17
+T00075,2024-10-27,2024,10,October,4,South America,Home Decor,SoundWave Rug,C0039,Angela Harris,Loyal,3,335.84,1007.52,0.4,403.01,,
+T00299,2024-08-27,2024,8,August,3,North America,Home Decor,SoundWave Rug,C0098,Laura Gilbert,Loyal,1,335.84,335.84,0.4,134.34,19.4293,6525.14
+T00440,2024-07-24,2024,7,July,3,Asia,Home Decor,SoundWave Rug,C0136,Kristen Holder,Loyal,3,335.84,1007.52,0.4,403.01,1.0,1007.52
+T00457,2024-07-18,2024,7,July,3,South America,Home Decor,SoundWave Rug,C0158,Wendy Browning,Lost,1,335.84,335.84,0.4,134.34,5.4987,1846.68
+T00687,2024-03-31,2024,3,March,1,Europe,Home Decor,SoundWave Rug,C0182,Joshua Preston,At-Risk,4,335.84,1343.36,0.4,537.34,,
+T00737,2024-05-19,2024,5,May,2,North America,Home Decor,SoundWave Rug,C0157,Miguel Wong,Potential,1,335.84,335.84,0.4,134.34,,
+T00763,2024-04-14,2024,4,April,2,North America,Home Decor,SoundWave Rug,C0185,Kathleen Logan,Lost,3,335.84,1007.52,0.4,403.01,,
+T00807,2024-10-23,2024,10,October,4,Europe,Home Decor,SoundWave Rug,C0086,Stephanie Peterson,Potential,1,335.84,335.84,0.4,134.34,0.9288,311.91
+T00857,2024-03-12,2024,3,March,1,Asia,Home Decor,SoundWave Rug,C0080,David Gonzalez,Lost,3,335.84,1007.52,0.4,403.01,1.0,1007.52
+T00877,2024-01-31,2024,1,January,1,South America,Home Decor,SoundWave Rug,C0137,Robert Gardner,Loyal,2,335.84,671.68,0.4,268.67,4.9598,3331.4
+T00055,2024-06-12,2024,6,June,2,Asia,Electronics,ActiveWear Headphones,C0177,Julia Kelly,Lost,2,399.34,798.68,0.18,143.76,1.0,798.68
+T00162,2024-08-26,2024,8,August,3,Asia,Electronics,ActiveWear Headphones,C0045,Michael Williams,At-Risk,3,399.34,1198.02,0.18,215.64,1.0,1198.02
+T00172,2024-07-14,2024,7,July,3,Asia,Electronics,ActiveWear Headphones,C0021,Robert Blanchard,Loyal,2,399.34,798.68,0.18,143.76,1.0,798.68
+T00529,2024-10-21,2024,10,October,4,South America,Electronics,ActiveWear Headphones,C0152,Justin Evans,Loyal,3,399.34,1198.02,0.18,215.64,5.7084,6838.78
+T00929,2024-12-24,2024,12,December,4,North America,Electronics,ActiveWear Headphones,C0068,Mark Cox,Champions,3,399.34,1198.02,0.18,215.64,20.153,24143.7
+T00994,2024-01-06,2024,1,January,1,Asia,Electronics,ActiveWear Headphones,C0040,Michael Harrell,Lost,2,399.34,798.68,0.18,143.76,1.0,798.68
+T00057,2024-07-03,2024,7,July,3,Europe,Clothing,SoundWave Jeans,C0062,Jeffery Hartman,Lost,3,303.2,909.6,0.5,454.8,0.9295,845.51
+T00062,2024-10-12,2024,10,October,4,Europe,Clothing,SoundWave Jeans,C0009,Joy Clark,Lost,1,303.2,303.2,0.5,151.6,,
+T00131,2024-06-13,2024,6,June,2,North America,Clothing,SoundWave Jeans,C0029,Erin Manning,Potential,1,303.2,303.2,0.5,151.6,18.699,5669.54
+T00188,2024-05-21,2024,5,May,2,South America,Clothing,SoundWave Jeans,C0195,Jeremy Mclaughlin,Champions,3,303.2,909.6,0.5,454.8,5.0967,4635.96
+T00282,2024-11-26,2024,11,November,4,Asia,Clothing,SoundWave Jeans,C0145,Wayne Stone,Champions,1,303.2,303.2,0.5,151.6,1.0,303.2
+T00284,2024-01-15,2024,1,January,1,Asia,Clothing,SoundWave Jeans,C0022,Teresa Esparza,At-Risk,4,303.2,1212.8,0.5,606.4,1.0,1212.8
+T00295,2024-07-22,2024,7,July,3,South America,Clothing,SoundWave Jeans,C0087,Travis Campbell,At-Risk,3,303.2,909.6,0.5,454.8,5.6012,5094.85
+T00377,2024-01-22,2024,1,January,1,Europe,Clothing,SoundWave Jeans,C0179,Donald Miller,At-Risk,1,303.2,303.2,0.5,151.6,0.9183,278.42
+T00400,2024-04-24,2024,4,April,2,Asia,Clothing,SoundWave Jeans,C0175,Matthew Johnson,Champions,2,303.2,606.4,0.5,303.2,1.0,606.4
+T00638,2024-04-27,2024,4,April,2,Europe,Clothing,SoundWave Jeans,C0100,Clinton Gomez,At-Risk,3,303.2,909.6,0.5,454.8,,
+T00674,2024-04-14,2024,4,April,2,North America,Clothing,SoundWave Jeans,C0024,Michele Cooley,At-Risk,3,303.2,909.6,0.5,454.8,,
+T00702,2024-05-20,2024,5,May,2,South America,Clothing,SoundWave Jeans,C0104,Laura Bennett,Loyal,4,303.2,1212.8,0.5,606.4,5.1183,6207.47
+T00705,2024-06-08,2024,6,June,2,Asia,Clothing,SoundWave Jeans,C0027,Justin Heath,Lost,4,303.2,1212.8,0.5,606.4,1.0,1212.8
+T00775,2024-10-05,2024,10,October,4,North America,Clothing,SoundWave Jeans,C0156,William Adams,Champions,1,303.2,303.2,0.5,151.6,,
+T00806,2024-01-04,2024,1,January,1,Europe,Clothing,SoundWave Jeans,C0062,Jeffery Hartman,Lost,2,303.2,606.4,0.5,303.2,0.913,553.64
+T00854,2024-07-14,2024,7,July,3,Europe,Clothing,SoundWave Jeans,C0017,Jennifer King,Champions,1,303.2,303.2,0.5,151.6,,
+T00882,2024-09-21,2024,9,September,3,North America,Clothing,SoundWave Jeans,C0156,William Adams,Champions,3,303.2,909.6,0.5,454.8,,
+T00906,2024-10-10,2024,10,October,4,South America,Clothing,SoundWave Jeans,C0129,Marcus Livingston,Lost,4,303.2,1212.8,0.5,606.4,5.5855,6774.09
+T00948,2024-01-20,2024,1,January,1,North America,Clothing,SoundWave Jeans,C0098,Laura Gilbert,Loyal,2,303.2,606.4,0.5,303.2,,
+T00058,2024-09-18,2024,9,September,3,Asia,Electronics,SoundWave Headphones,C0106,Amanda Mcguire,Loyal,2,196.4,392.8,0.18,70.7,1.0,392.8
+T00653,2024-07-12,2024,7,July,3,Asia,Electronics,SoundWave Headphones,C0028,Jennifer Pena,Champions,4,196.4,785.6,0.18,141.41,1.0,785.6
+T00792,2024-01-11,2024,1,January,1,Europe,Electronics,SoundWave Headphones,C0105,Ryan Hampton,At-Risk,1,196.4,196.4,0.18,35.35,0.9102,178.76
+T00815,2024-03-26,2024,3,March,1,North America,Electronics,SoundWave Headphones,C0008,David Li,Champions,2,196.4,392.8,0.18,70.7,16.6895,6555.64
+T00059,2024-06-29,2024,6,June,2,South America,Electronics,ActiveWear Headphones,C0107,Dana Cantrell,Loyal,1,379.44,379.44,0.18,68.3,,
+T00344,2024-01-17,2024,1,January,1,North America,Electronics,ActiveWear Headphones,C0047,Samantha Frank,At-Risk,3,379.44,1138.32,0.18,204.9,17.2891,19680.53
+T00484,2024-02-24,2024,2,February,1,South America,Electronics,ActiveWear Headphones,C0013,Lauren Buchanan,Loyal,2,379.44,758.88,0.18,136.6,,
+T00514,2024-11-27,2024,11,November,4,South America,Electronics,ActiveWear Headphones,C0032,Dustin Campbell,Lost,1,379.44,379.44,0.18,68.3,5.8202,2208.42
+T00693,2024-12-17,2024,12,December,4,North America,Electronics,ActiveWear Headphones,C0122,Corey Ruiz,Champions,4,379.44,1517.76,0.18,273.2,20.136,30561.62
+T00695,2024-09-11,2024,9,September,3,Asia,Electronics,ActiveWear Headphones,C0090,Charles Hamilton,At-Risk,3,379.44,1138.32,0.18,204.9,1.0,1138.32
+T00861,2024-09-26,2024,9,September,3,Europe,Electronics,ActiveWear Headphones,C0141,Paul Parsons,Champions,4,379.44,1517.76,0.18,273.2,0.8965,1360.61
+T00973,2024-07-12,2024,7,July,3,Asia,Electronics,ActiveWear Headphones,C0084,Belinda Garner,Champions,3,379.44,1138.32,0.18,204.9,1.0,1138.32
+T00060,2024-05-06,2024,5,May,2,Asia,Home Decor,SoundWave Desk Lamp,C0054,Bruce Rhodes,At-Risk,4,295.58,1182.32,0.4,472.93,1.0,1182.32
+T00152,2024-04-17,2024,4,April,2,North America,Home Decor,SoundWave Desk Lamp,C0144,Andrea Hart,Lost,4,295.58,1182.32,0.4,472.93,16.992,20089.98
+T00217,2024-02-28,2024,2,February,1,North America,Home Decor,SoundWave Desk Lamp,C0047,Samantha Frank,At-Risk,1,295.58,295.58,0.4,118.23,17.0985,5053.97
+T00223,2024-04-29,2024,4,April,2,South America,Home Decor,SoundWave Desk Lamp,C0163,Tiffany Cain,Loyal,1,295.58,295.58,0.4,118.23,5.1032,1508.4
+T00250,2024-07-14,2024,7,July,3,Asia,Home Decor,SoundWave Desk Lamp,C0045,Michael Williams,At-Risk,4,295.58,1182.32,0.4,472.93,1.0,1182.32
+T00325,2024-06-22,2024,6,June,2,South America,Home Decor,SoundWave Desk Lamp,C0152,Justin Evans,Loyal,1,295.58,295.58,0.4,118.23,,
+T00382,2024-03-01,2024,3,March,1,South America,Home Decor,SoundWave Desk Lamp,C0163,Tiffany Cain,Loyal,4,295.58,1182.32,0.4,472.93,4.9622,5866.91
+T00438,2024-07-15,2024,7,July,3,Europe,Home Decor,SoundWave Desk Lamp,C0037,Linda Smith,At-Risk,3,295.58,886.74,0.4,354.7,0.9168,813.0
+T00537,2024-12-25,2024,12,December,4,South America,Home Decor,SoundWave Desk Lamp,C0012,Kevin May,Champions,1,295.58,295.58,0.4,118.23,,
+T00743,2024-01-21,2024,1,January,1,Europe,Home Decor,SoundWave Desk Lamp,C0172,Jamie Webb,Potential,3,295.58,886.74,0.4,354.7,,
+T00796,2024-08-12,2024,8,August,3,Europe,Home Decor,SoundWave Desk Lamp,C0166,John Rogers,Lost,3,295.58,886.74,0.4,354.7,0.9153,811.66
+T00839,2024-12-03,2024,12,December,4,Europe,Home Decor,SoundWave Desk Lamp,C0089,Paul Carter,Lost,3,295.58,886.74,0.4,354.7,0.9513,843.55
+T00885,2024-09-13,2024,9,September,3,Europe,Home Decor,SoundWave Desk Lamp,C0170,Logan Harris,At-Risk,3,295.58,886.74,0.4,354.7,0.9024,800.24
+T00061,2024-01-16,2024,1,January,1,South America,Books,BookWorld Cookbook,C0126,Caitlin Brown,Champions,2,488.63,977.26,0.45,439.77,4.8873,4776.16
+T00116,2024-08-15,2024,8,August,3,Europe,Books,BookWorld Cookbook,C0127,Kathryn Stevens,At-Risk,1,488.63,488.63,0.45,219.88,0.9082,443.76
+T00319,2024-01-17,2024,1,January,1,North America,Books,BookWorld Cookbook,C0139,Ricky Gutierrez,At-Risk,1,488.63,488.63,0.45,219.88,17.2891,8447.97
+T00320,2024-04-06,2024,4,April,2,Europe,Books,BookWorld Cookbook,C0179,Donald Miller,At-Risk,3,488.63,1465.89,0.45,659.65,,
+T00465,2024-05-24,2024,5,May,2,Asia,Books,BookWorld Cookbook,C0173,Francisco Young,At-Risk,2,488.63,977.26,0.45,439.77,1.0,977.26
+T00499,2024-07-18,2024,7,July,3,North America,Books,BookWorld Cookbook,C0065,Gerald Hines,Champions,4,488.63,1954.52,0.45,879.53,17.7196,34633.31
+T00513,2024-11-11,2024,11,November,4,Europe,Books,BookWorld Cookbook,C0023,Nicholas Cain,Loyal,2,488.63,977.26,0.45,439.77,0.9389,917.53
+T00577,2024-10-19,2024,10,October,4,South America,Books,BookWorld Cookbook,C0082,Aimee Taylor,Champions,2,488.63,977.26,0.45,439.77,,
+T00821,2024-04-04,2024,4,April,2,North America,Books,BookWorld Cookbook,C0050,Ryan Davis,Potential,2,488.63,977.26,0.45,439.77,16.5569,16180.4
+T00867,2024-10-23,2024,10,October,4,South America,Books,BookWorld Cookbook,C0171,Michael Cowan,Loyal,3,488.63,1465.89,0.45,659.65,5.7196,8384.3
+T00987,2024-02-10,2024,2,February,1,North America,Books,BookWorld Cookbook,C0015,Tina Duran,Lost,1,488.63,488.63,0.45,219.88,,
+T00064,2024-09-15,2024,9,September,3,Europe,Home Decor,BookWorld Wall Art,C0037,Linda Smith,At-Risk,1,325.01,325.01,0.4,130.0,,
+T00311,2024-09-30,2024,9,September,3,South America,Home Decor,BookWorld Wall Art,C0129,Marcus Livingston,Lost,2,325.01,650.02,0.4,260.01,5.4041,3512.77
+T00397,2024-07-04,2024,7,July,3,South America,Home Decor,BookWorld Wall Art,C0187,Kayla Kelly,Loyal,1,325.01,325.01,0.4,130.0,5.4949,1785.9
+T00477,2024-10-14,2024,10,October,4,Asia,Home Decor,BookWorld Wall Art,C0162,Edwin Watson,Champions,3,325.01,975.03,0.4,390.01,1.0,975.03
+T00530,2024-05-02,2024,5,May,2,North America,Home Decor,BookWorld Wall Art,C0079,Brian Murillo,Lost,2,325.01,650.02,0.4,260.01,16.9365,11009.06
+T00651,2024-06-12,2024,6,June,2,Europe,Home Decor,BookWorld Wall Art,C0172,Jamie Webb,Potential,2,325.01,650.02,0.4,260.01,0.9289,603.83
+T00677,2024-03-05,2024,3,March,1,Europe,Home Decor,BookWorld Wall Art,C0100,Clinton Gomez,At-Risk,4,325.01,1300.04,0.4,520.02,0.9217,1198.3
+T00065,2024-02-01,2024,2,February,1,North America,Clothing,HomeSense Sweater,C0049,Jason Yates,At-Risk,1,66.32,66.32,0.5,33.16,17.218,1141.9
+T00081,2024-11-02,2024,11,November,4,South America,Clothing,HomeSense Sweater,C0077,Scott Sims,Lost,4,66.32,265.28,0.5,132.64,,
+T00092,2024-04-15,2024,4,April,2,North America,Clothing,HomeSense Sweater,C0189,Sherri Dixon,Potential,3,66.32,198.96,0.5,99.48,16.5692,3296.61
+T00103,2024-08-13,2024,8,August,3,South America,Clothing,HomeSense Sweater,C0091,Lisa Kirk,At-Risk,4,66.32,265.28,0.5,132.64,5.4946,1457.61
+T00111,2024-09-16,2024,9,September,3,South America,Clothing,HomeSense Sweater,C0082,Aimee Taylor,Champions,4,66.32,265.28,0.5,132.64,5.552,1472.83
+T00387,2024-05-18,2024,5,May,2,Asia,Clothing,HomeSense Sweater,C0173,Francisco Young,At-Risk,3,66.32,198.96,0.5,99.48,1.0,198.96
+T00486,2024-07-03,2024,7,July,3,Europe,Clothing,HomeSense Sweater,C0111,Roger David,Potential,4,66.32,265.28,0.5,132.64,0.9295,246.59
+T00512,2024-01-08,2024,1,January,1,North America,Clothing,HomeSense Sweater,C0183,Kimberly Johnson,Champions,1,66.32,66.32,0.5,33.16,16.8995,1120.77
+T00668,2024-01-21,2024,1,January,1,Europe,Clothing,HomeSense Sweater,C0053,Albert Burke,Loyal,2,66.32,132.64,0.5,66.32,,
+T00715,2024-07-05,2024,7,July,3,North America,Clothing,HomeSense Sweater,C0033,Tyler Holt,Lost,2,66.32,132.64,0.5,66.32,18.0591,2395.36
+T00898,2024-07-26,2024,7,July,3,South America,Clothing,HomeSense Sweater,C0108,David Davis,At-Risk,1,66.32,66.32,0.5,33.16,5.6326,373.55
+T00939,2024-03-29,2024,3,March,1,Europe,Clothing,HomeSense Sweater,C0010,Aaron Cox,Lost,3,66.32,198.96,0.5,99.48,,
+T00960,2024-09-10,2024,9,September,3,South America,Clothing,HomeSense Sweater,C0147,Hunter Fuller,Loyal,1,66.32,66.32,0.5,33.16,5.5779,369.93
+T00066,2024-01-21,2024,1,January,1,Europe,Home Decor,SoundWave Desk Lamp,C0041,Lindsey Deleon,Champions,4,261.2,1044.8,0.4,417.92,,
+T00415,2024-03-13,2024,3,March,1,South America,Home Decor,SoundWave Desk Lamp,C0169,Jennifer Shaw,Champions,4,261.2,1044.8,0.4,417.92,4.9827,5205.92
+T00521,2024-06-11,2024,6,June,2,South America,Home Decor,SoundWave Desk Lamp,C0148,Matthew Rogers,At-Risk,4,261.2,1044.8,0.4,417.92,5.3555,5595.43
+T00601,2024-08-15,2024,8,August,3,Asia,Home Decor,SoundWave Desk Lamp,C0161,Jessica Warren,At-Risk,1,261.2,261.2,0.4,104.48,1.0,261.2
+T00698,2024-12-26,2024,12,December,4,Europe,Home Decor,SoundWave Desk Lamp,C0119,David Armstrong,Potential,1,261.2,261.2,0.4,104.48,,
+T00712,2024-09-23,2024,9,September,3,Asia,Home Decor,SoundWave Desk Lamp,C0134,Theresa Gonzalez,Potential,3,261.2,783.6,0.4,313.44,1.0,783.6
+T00848,2024-09-25,2024,9,September,3,South America,Home Decor,SoundWave Desk Lamp,C0108,David Davis,At-Risk,2,261.2,522.4,0.4,208.96,5.4586,2851.57
+T00868,2024-09-08,2024,9,September,3,South America,Home Decor,SoundWave Desk Lamp,C0039,Angela Harris,Loyal,4,261.2,1044.8,0.4,417.92,,
+T00977,2024-01-16,2024,1,January,1,Asia,Home Decor,SoundWave Desk Lamp,C0136,Kristen Holder,Loyal,4,261.2,1044.8,0.4,417.92,1.0,1044.8
+T00998,2024-06-19,2024,6,June,2,North America,Home Decor,SoundWave Desk Lamp,C0024,Michele Cooley,At-Risk,2,261.2,522.4,0.4,208.96,18.4746,9651.13
+T00067,2024-03-31,2024,3,March,1,Europe,Electronics,SoundWave Headphones,C0017,Jennifer King,Champions,2,307.47,614.94,0.18,110.69,,
+T00085,2024-04-08,2024,4,April,2,South America,Electronics,SoundWave Headphones,C0001,Lawrence Carroll,Loyal,2,307.47,614.94,0.18,110.69,5.0638,3113.93
+T00117,2024-03-25,2024,3,March,1,Europe,Electronics,SoundWave Headphones,C0164,Morgan Perez,Loyal,2,307.47,614.94,0.18,110.69,0.9229,567.55
+T00279,2024-09-09,2024,9,September,3,North America,Electronics,SoundWave Headphones,C0059,Mrs. Kimberly Wright,Loyal,1,307.47,307.47,0.18,55.34,19.9113,6122.13
+T00350,2024-01-30,2024,1,January,1,North America,Electronics,SoundWave Headphones,C0020,Mr. Manuel Conway,Lost,3,307.47,922.41,0.18,166.03,17.2164,15880.58
+T00467,2024-03-16,2024,3,March,1,Asia,Electronics,SoundWave Headphones,C0045,Michael Williams,At-Risk,3,307.47,922.41,0.18,166.03,1.0,922.41
+T00610,2024-10-12,2024,10,October,4,Asia,Electronics,SoundWave Headphones,C0021,Robert Blanchard,Loyal,2,307.47,614.94,0.18,110.69,1.0,614.94
+T00645,2024-08-25,2024,8,August,3,Asia,Electronics,SoundWave Headphones,C0007,Paul Graves,Lost,3,307.47,922.41,0.18,166.03,1.0,922.41
+T00666,2024-06-27,2024,6,June,2,Europe,Electronics,SoundWave Headphones,C0044,Kenneth Alexander,Lost,1,307.47,307.47,0.18,55.34,0.9349,287.46
+T00724,2024-07-22,2024,7,July,3,North America,Electronics,SoundWave Headphones,C0117,Jeffrey Mcmahon,Lost,3,307.47,922.41,0.18,166.03,18.0434,16643.41
+T00735,2024-11-04,2024,11,November,4,South America,Electronics,SoundWave Headphones,C0104,Laura Bennett,Loyal,4,307.47,1229.88,0.18,221.38,5.8092,7144.62
+T00748,2024-10-13,2024,10,October,4,Europe,Electronics,SoundWave Headphones,C0119,David Armstrong,Potential,1,307.47,307.47,0.18,55.34,,
+T00764,2024-10-09,2024,10,October,4,North America,Electronics,SoundWave Headphones,C0026,Sara Miller,Lost,4,307.47,1229.88,0.18,221.38,19.3411,23787.23
+T00794,2024-05-20,2024,5,May,2,Asia,Electronics,SoundWave Headphones,C0161,Jessica Warren,At-Risk,1,307.47,307.47,0.18,55.34,1.0,307.47
+T00819,2024-10-08,2024,10,October,4,Europe,Electronics,SoundWave Headphones,C0075,Misty Higgins,Champions,2,307.47,614.94,0.18,110.69,0.9106,559.95
+T00070,2024-12-11,2024,12,December,4,Europe,Books,ActiveWear Textbook,C0051,Nicholas Ellis,Champions,4,469.77,1879.08,0.45,845.59,0.9518,1788.41
+T00180,2024-03-11,2024,3,March,1,Europe,Books,ActiveWear Textbook,C0073,Heidi Johnson,Lost,2,469.77,939.54,0.45,422.79,0.9152,859.91
+T00224,2024-07-06,2024,7,July,3,South America,Books,ActiveWear Textbook,C0171,Michael Cowan,Loyal,4,469.77,1879.08,0.45,845.59,,
+T00324,2024-08-11,2024,8,August,3,South America,Books,ActiveWear Textbook,C0104,Laura Bennett,Loyal,1,469.77,469.77,0.45,211.4,,
+T00341,2024-12-26,2024,12,December,4,South America,Books,ActiveWear Textbook,C0011,Bryan Mathews,Loyal,2,469.77,939.54,0.45,422.79,,
+T00503,2024-07-26,2024,7,July,3,South America,Books,ActiveWear Textbook,C0013,Lauren Buchanan,Loyal,4,469.77,1879.08,0.45,845.59,5.6326,10584.11
+T00558,2024-11-29,2024,11,November,4,South America,Books,ActiveWear Textbook,C0169,Jennifer Shaw,Champions,4,469.77,1879.08,0.45,845.59,6.0936,11450.36
+T00571,2024-02-01,2024,2,February,1,South America,Books,ActiveWear Textbook,C0137,Robert Gardner,Loyal,2,469.77,939.54,0.45,422.79,4.9545,4654.95
+T00682,2024-04-01,2024,4,April,2,North America,Books,ActiveWear Textbook,C0131,Scott Wilson,Potential,2,469.77,939.54,0.45,422.79,,
+T00971,2024-06-22,2024,6,June,2,Europe,Books,ActiveWear Textbook,C0023,Nicholas Cain,Loyal,1,469.77,469.77,0.45,211.4,,
+T00072,2024-05-23,2024,5,May,2,Europe,Books,TechPro Cookbook,C0167,Brandy Welch,Lost,3,416.4,1249.2,0.45,562.14,0.9213,1150.91
+T00280,2024-05-09,2024,5,May,2,Asia,Books,TechPro Cookbook,C0175,Matthew Johnson,Champions,2,416.4,832.8,0.45,374.76,1.0,832.8
+T00298,2024-11-09,2024,11,November,4,North America,Books,TechPro Cookbook,C0042,Heather Riley,Lost,1,416.4,416.4,0.45,187.38,,
+T00322,2024-02-17,2024,2,February,1,South America,Books,TechPro Cookbook,C0099,Rodney Eaton,Champions,3,416.4,1249.2,0.45,562.14,,
+T00357,2024-11-15,2024,11,November,4,South America,Books,TechPro Cookbook,C0147,Hunter Fuller,Loyal,1,416.4,416.4,0.45,187.38,5.7956,2413.29
+T00371,2024-05-15,2024,5,May,2,South America,Books,TechPro Cookbook,C0155,Michelle Brown,Loyal,4,416.4,1665.6,0.45,749.52,5.1539,8584.34
+T00548,2024-01-06,2024,1,January,1,North America,Books,TechPro Cookbook,C0185,Kathleen Logan,Lost,3,416.4,1249.2,0.45,562.14,,
+T00550,2024-04-24,2024,4,April,2,North America,Books,TechPro Cookbook,C0154,Robert Sharp,At-Risk,3,416.4,1249.2,0.45,562.14,16.9216,21138.46
+T00608,2024-06-13,2024,6,June,2,South America,Books,TechPro Cookbook,C0025,Gregory Odom,Lost,2,416.4,832.8,0.45,374.76,5.4025,4499.2
+T00657,2024-08-04,2024,8,August,3,Europe,Books,TechPro Cookbook,C0100,Clinton Gomez,At-Risk,1,416.4,416.4,0.45,187.38,,
+T00771,2024-09-10,2024,9,September,3,Asia,Books,TechPro Cookbook,C0200,Kelly Cross,Champions,4,416.4,1665.6,0.45,749.52,1.0,1665.6
+T00786,2024-08-07,2024,8,August,3,South America,Books,TechPro Cookbook,C0174,Tracy Steele,Loyal,4,416.4,1665.6,0.45,749.52,5.618,9357.34
+T00811,2024-06-03,2024,6,June,2,Europe,Books,TechPro Cookbook,C0141,Paul Parsons,Champions,4,416.4,1665.6,0.45,749.52,0.9223,1536.25
+T00844,2024-12-18,2024,12,December,4,South America,Books,TechPro Cookbook,C0118,Jacob Holt,Loyal,4,416.4,1665.6,0.45,749.52,6.1494,10242.44
+T00950,2024-02-28,2024,2,February,1,North America,Books,TechPro Cookbook,C0068,Mark Cox,Champions,4,416.4,1665.6,0.45,749.52,17.0985,28479.26
+T00073,2024-11-13,2024,11,November,4,North America,Clothing,SoundWave Jacket,C0183,Kimberly Johnson,Champions,2,354.81,709.62,0.5,354.81,20.504,14550.05
+T00101,2024-09-16,2024,9,September,3,North America,Clothing,SoundWave Jacket,C0008,David Li,Champions,4,354.81,1419.24,0.5,709.62,19.2369,27301.78
+T00351,2024-12-03,2024,12,December,4,South America,Clothing,SoundWave Jacket,C0169,Jennifer Shaw,Champions,4,354.81,1419.24,0.5,709.62,6.0712,8616.49
+T00460,2024-05-02,2024,5,May,2,South America,Clothing,SoundWave Jacket,C0099,Rodney Eaton,Champions,2,354.81,709.62,0.5,354.81,5.1435,3649.93
+T00988,2024-09-06,2024,9,September,3,South America,Clothing,SoundWave Jacket,C0165,Juan Mcdaniel,Champions,4,354.81,1419.24,0.5,709.62,5.571,7906.59
+T00076,2024-09-23,2024,9,September,3,Europe,Clothing,BookWorld Sweater,C0141,Paul Parsons,Champions,3,427.61,1282.83,0.5,641.42,0.8994,1153.73
+T00110,2024-08-13,2024,8,August,3,Asia,Clothing,BookWorld Sweater,C0084,Belinda Garner,Champions,2,427.61,855.22,0.5,427.61,1.0,855.22
+T00139,2024-04-13,2024,4,April,2,South America,Clothing,BookWorld Sweater,C0118,Jacob Holt,Loyal,1,427.61,427.61,0.5,213.8,,
+T00288,2024-01-22,2024,1,January,1,North America,Clothing,BookWorld Sweater,C0049,Jason Yates,At-Risk,1,427.61,427.61,0.5,213.8,17.0704,7299.47
+T00306,2024-06-27,2024,6,June,2,Asia,Clothing,BookWorld Sweater,C0021,Robert Blanchard,Loyal,3,427.61,1282.83,0.5,641.42,1.0,1282.83
+T00383,2024-11-22,2024,11,November,4,South America,Clothing,BookWorld Sweater,C0048,Matthew Park,Loyal,2,427.61,855.22,0.5,427.61,5.809,4967.97
+T00540,2024-05-08,2024,5,May,2,North America,Clothing,BookWorld Sweater,C0034,Dalton Perez,Loyal,2,427.61,855.22,0.5,427.61,16.9353,14483.41
+T00569,2024-10-22,2024,10,October,4,South America,Clothing,BookWorld Sweater,C0107,Dana Cantrell,Loyal,3,427.61,1282.83,0.5,641.42,5.696,7307.0
+T00585,2024-01-31,2024,1,January,1,Asia,Clothing,BookWorld Sweater,C0056,Erika Fernandez,Loyal,2,427.61,855.22,0.5,427.61,1.0,855.22
+T00888,2024-05-24,2024,5,May,2,North America,Clothing,BookWorld Sweater,C0055,Lauren Williams,At-Risk,2,427.61,855.22,0.5,427.61,16.683,14267.64
+T00892,2024-04-06,2024,4,April,2,Asia,Clothing,BookWorld Sweater,C0022,Teresa Esparza,At-Risk,4,427.61,1710.44,0.5,855.22,1.0,1710.44
+T00077,2024-06-15,2024,6,June,2,South America,Books,TechPro Novel,C0192,Sarah Arias,Lost,3,33.59,100.77,0.45,45.35,,
+T00104,2024-01-12,2024,1,January,1,South America,Books,TechPro Novel,C0174,Tracy Steele,Loyal,3,33.59,100.77,0.45,45.35,4.872,490.95
+T00216,2024-03-22,2024,3,March,1,Asia,Books,TechPro Novel,C0193,Douglas Torres,At-Risk,3,33.59,100.77,0.45,45.35,1.0,100.77
+T00353,2024-10-22,2024,10,October,4,South America,Books,TechPro Novel,C0012,Kevin May,Champions,1,33.59,33.59,0.45,15.12,5.696,191.33
+T00378,2024-08-03,2024,8,August,3,Asia,Books,TechPro Novel,C0175,Matthew Johnson,Champions,3,33.59,100.77,0.45,45.35,1.0,100.77
+T00413,2024-01-24,2024,1,January,1,Asia,Books,TechPro Novel,C0021,Robert Blanchard,Loyal,3,33.59,100.77,0.45,45.35,1.0,100.77
+T00459,2024-01-17,2024,1,January,1,Europe,Books,TechPro Novel,C0075,Misty Higgins,Champions,4,33.59,134.36,0.45,60.46,0.9194,123.53
+T00760,2024-01-03,2024,1,January,1,Asia,Books,TechPro Novel,C0090,Charles Hamilton,At-Risk,1,33.59,33.59,0.45,15.12,1.0,33.59
+T00853,2024-12-23,2024,12,December,4,North America,Books,TechPro Novel,C0098,Laura Gilbert,Loyal,4,33.59,134.36,0.45,60.46,20.213,2715.82
+T00078,2024-03-23,2024,3,March,1,South America,Electronics,HomeSense Bluetooth Speaker,C0011,Bryan Mathews,Loyal,3,220.91,662.73,0.18,119.29,,
+T00153,2024-11-05,2024,11,November,4,North America,Electronics,HomeSense Bluetooth Speaker,C0094,Emily Trevino,Lost,3,220.91,662.73,0.18,119.29,20.151,13354.67
+T00245,2024-04-28,2024,4,April,2,South America,Electronics,HomeSense Bluetooth Speaker,C0120,Francisco Diaz,Lost,4,220.91,883.64,0.18,159.06,,
+T00291,2024-01-27,2024,1,January,1,North America,Electronics,HomeSense Bluetooth Speaker,C0109,Abigail Jones,Loyal,2,220.91,441.82,0.18,79.53,,
+T00390,2024-02-04,2024,2,February,1,South America,Electronics,HomeSense Bluetooth Speaker,C0113,Joseph Ortiz Jr.,Champions,4,220.91,883.64,0.18,159.06,,
+T00773,2024-12-08,2024,12,December,4,North America,Electronics,HomeSense Bluetooth Speaker,C0068,Mark Cox,Champions,3,220.91,662.73,0.18,119.29,,
+T00883,2024-05-10,2024,5,May,2,Europe,Electronics,HomeSense Bluetooth Speaker,C0170,Logan Harris,At-Risk,4,220.91,883.64,0.18,159.06,0.9277,819.78
+T00082,2024-08-25,2024,8,August,3,Europe,Electronics,SoundWave Headphones,C0127,Kathryn Stevens,At-Risk,1,263.55,263.55,0.18,47.44,,
+T00130,2024-08-15,2024,8,August,3,South America,Electronics,SoundWave Headphones,C0191,Samantha Gibson DVM,Loyal,1,263.55,263.55,0.18,47.44,5.4729,1442.38
+T00424,2024-09-23,2024,9,September,3,Europe,Electronics,SoundWave Headphones,C0114,Benjamin Anderson,At-Risk,4,263.55,1054.2,0.18,189.76,0.8994,948.11
+T00461,2024-09-17,2024,9,September,3,North America,Electronics,SoundWave Headphones,C0072,Sarah Scott,Loyal,1,263.55,263.55,0.18,47.44,19.3276,5093.79
+T00556,2024-11-17,2024,11,November,4,North America,Electronics,SoundWave Headphones,C0050,Ryan Davis,Potential,3,263.55,790.65,0.18,142.32,,
+T00751,2024-03-11,2024,3,March,1,South America,Electronics,SoundWave Headphones,C0096,Benjamin Mcclure,Loyal,2,263.55,527.1,0.18,94.88,4.9926,2631.6
+T00954,2024-10-10,2024,10,October,4,Europe,Electronics,SoundWave Headphones,C0179,Donald Miller,At-Risk,4,263.55,1054.2,0.18,189.76,0.9148,964.33
+T00985,2024-07-30,2024,7,July,3,North America,Electronics,SoundWave Headphones,C0068,Mark Cox,Champions,2,263.55,527.1,0.18,94.88,18.6188,9813.97
+T00083,2024-04-08,2024,4,April,2,North America,Books,SoundWave Textbook,C0046,Beth Cardenas,At-Risk,4,337.22,1348.88,0.45,607.0,16.4514,22190.96
+T00195,2024-11-02,2024,11,November,4,Europe,Books,SoundWave Textbook,C0023,Nicholas Cain,Loyal,1,337.22,337.22,0.45,151.75,,
+T00225,2024-06-20,2024,6,June,2,South America,Books,SoundWave Textbook,C0126,Caitlin Brown,Champions,3,337.22,1011.66,0.45,455.25,5.4036,5466.61
+T00267,2024-06-30,2024,6,June,2,Europe,Books,SoundWave Textbook,C0037,Linda Smith,At-Risk,3,337.22,1011.66,0.45,455.25,,
+T00505,2024-07-29,2024,7,July,3,South America,Books,SoundWave Textbook,C0147,Hunter Fuller,Loyal,2,337.22,674.44,0.45,303.5,5.6545,3813.62
+T00596,2024-09-30,2024,9,September,3,Asia,Books,SoundWave Textbook,C0175,Matthew Johnson,Champions,1,337.22,337.22,0.45,151.75,1.0,337.22
+T00609,2024-03-19,2024,3,March,1,North America,Books,SoundWave Textbook,C0094,Emily Trevino,Lost,1,337.22,337.22,0.45,151.75,16.8948,5697.26
+T00623,2024-07-12,2024,7,July,3,Asia,Books,SoundWave Textbook,C0146,Brittany Harvey,Potential,3,337.22,1011.66,0.45,455.25,1.0,1011.66
+T00838,2024-07-24,2024,7,July,3,Asia,Books,SoundWave Textbook,C0101,Kelsey Roberts,Champions,1,337.22,337.22,0.45,151.75,1.0,337.22
+T00921,2024-12-01,2024,12,December,4,Europe,Books,SoundWave Textbook,C0017,Jennifer King,Champions,4,337.22,1348.88,0.45,607.0,,
+T00924,2024-04-02,2024,4,April,2,North America,Books,SoundWave Textbook,C0116,James Martinez,Potential,1,337.22,337.22,0.45,151.75,16.6053,5599.64
+T00084,2024-08-02,2024,8,August,3,Asia,Electronics,HomeSense Headphones,C0045,Michael Williams,At-Risk,4,158.93,635.72,0.18,114.43,1.0,635.72
+T00114,2024-05-28,2024,5,May,2,North America,Electronics,HomeSense Headphones,C0068,Mark Cox,Champions,1,158.93,158.93,0.18,28.61,16.6436,2645.17
+T00333,2024-12-28,2024,12,December,4,Asia,Electronics,HomeSense Headphones,C0101,Kelsey Roberts,Champions,3,158.93,476.79,0.18,85.82,1.0,476.79
+T00526,2024-01-01,2024,1,January,1,North America,Electronics,HomeSense Headphones,C0156,William Adams,Champions,4,158.93,635.72,0.18,114.43,,
+T00599,2024-08-15,2024,8,August,3,South America,Electronics,HomeSense Headphones,C0013,Lauren Buchanan,Loyal,1,158.93,158.93,0.18,28.61,5.4729,869.81
+T00801,2024-02-06,2024,2,February,1,Asia,Electronics,HomeSense Headphones,C0021,Robert Blanchard,Loyal,1,158.93,158.93,0.18,28.61,1.0,158.93
+T00893,2024-03-24,2024,3,March,1,Asia,Electronics,HomeSense Headphones,C0101,Kelsey Roberts,Champions,1,158.93,158.93,0.18,28.61,1.0,158.93
+T00989,2024-05-28,2024,5,May,2,South America,Electronics,HomeSense Headphones,C0129,Marcus Livingston,Lost,3,158.93,476.79,0.18,85.82,5.1591,2459.81
+T00088,2024-01-30,2024,1,January,1,Europe,Books,ActiveWear Biography,C0019,Brandon Rodriguez,Potential,2,169.3,338.6,0.45,152.37,0.922,312.19
+T00314,2024-09-24,2024,9,September,3,North America,Books,ActiveWear Biography,C0024,Michele Cooley,At-Risk,4,169.3,677.2,0.45,304.74,19.3793,13123.66
+T00428,2024-08-02,2024,8,August,3,South America,Books,ActiveWear Biography,C0071,Taylor Murphy,Lost,2,169.3,338.6,0.45,152.37,5.7748,1955.35
+T00433,2024-05-05,2024,5,May,2,North America,Books,ActiveWear Biography,C0036,Brian Aguilar DDS,Lost,2,169.3,338.6,0.45,152.37,,
+T00449,2024-12-12,2024,12,December,4,South America,Books,ActiveWear Biography,C0191,Samantha Gibson DVM,Loyal,1,169.3,169.3,0.45,76.18,5.9074,1000.12
+T00545,2024-06-24,2024,6,June,2,Europe,Books,ActiveWear Biography,C0105,Ryan Hampton,At-Risk,2,169.3,338.6,0.45,152.37,0.932,315.57
+T00732,2024-08-13,2024,8,August,3,Asia,Books,ActiveWear Biography,C0045,Michael Williams,At-Risk,2,169.3,338.6,0.45,152.37,1.0,338.6
+T00758,2024-05-28,2024,5,May,2,Europe,Books,ActiveWear Biography,C0017,Jennifer King,Champions,3,169.3,507.9,0.45,228.56,0.919,466.73
+T00095,2024-09-13,2024,9,September,3,North America,Home Decor,TechPro Vase,C0189,Sherri Dixon,Potential,2,304.94,609.88,0.4,243.95,19.4603,11868.45
+T00211,2024-03-29,2024,3,March,1,Asia,Home Decor,TechPro Vase,C0007,Paul Graves,Lost,4,304.94,1219.76,0.4,487.9,1.0,1219.76
+T00335,2024-04-06,2024,4,April,2,South America,Home Decor,TechPro Vase,C0118,Jacob Holt,Loyal,2,304.94,609.88,0.4,243.95,,
+T00547,2024-07-30,2024,7,July,3,North America,Home Decor,TechPro Vase,C0079,Brian Murillo,Lost,4,304.94,1219.76,0.4,487.9,18.6188,22710.47
+T00586,2024-08-31,2024,8,August,3,Europe,Home Decor,TechPro Vase,C0179,Donald Miller,At-Risk,1,304.94,304.94,0.4,121.98,,
+T00629,2024-04-06,2024,4,April,2,Europe,Home Decor,TechPro Vase,C0100,Clinton Gomez,At-Risk,1,304.94,304.94,0.4,121.98,,
+T00630,2024-10-08,2024,10,October,4,South America,Home Decor,TechPro Vase,C0031,Tina Miller,Potential,2,304.94,609.88,0.4,243.95,5.5116,3361.41
+T00899,2024-04-30,2024,4,April,2,Europe,Home Decor,TechPro Vase,C0141,Paul Parsons,Champions,1,304.94,304.94,0.4,121.98,0.933,284.51
+T00096,2024-03-23,2024,3,March,1,Asia,Electronics,ComfortLiving Laptop,C0161,Jessica Warren,At-Risk,3,26.99,80.97,0.18,14.57,1.0,80.97
+T00277,2024-10-01,2024,10,October,4,North America,Electronics,ComfortLiving Laptop,C0029,Erin Manning,Potential,4,26.99,107.96,0.18,19.43,19.7041,2127.25
+T00317,2024-06-19,2024,6,June,2,Europe,Electronics,ComfortLiving Laptop,C0111,Roger David,Potential,4,26.99,107.96,0.18,19.43,0.9303,100.44
+T00336,2024-11-16,2024,11,November,4,South America,Electronics,ComfortLiving Laptop,C0147,Hunter Fuller,Loyal,3,26.99,80.97,0.18,14.57,,
+T00388,2024-04-11,2024,4,April,2,Europe,Electronics,ComfortLiving Laptop,C0081,Kimberly Turner,Loyal,1,26.99,26.99,0.18,4.86,0.932,25.16
+T00494,2024-10-01,2024,10,October,4,North America,Electronics,ComfortLiving Laptop,C0055,Lauren Williams,At-Risk,2,26.99,53.98,0.18,9.72,19.7041,1063.63
+T00519,2024-06-02,2024,6,June,2,Asia,Electronics,ComfortLiving Laptop,C0054,Bruce Rhodes,At-Risk,2,26.99,53.98,0.18,9.72,1.0,53.98
+T00583,2024-10-04,2024,10,October,4,Europe,Electronics,ComfortLiving Laptop,C0198,Rebecca Ray,Lost,1,26.99,26.99,0.18,4.86,0.9067,24.47
+T00661,2024-05-25,2024,5,May,2,North America,Electronics,ComfortLiving Laptop,C0049,Jason Yates,At-Risk,2,26.99,53.98,0.18,9.72,,
+T00955,2024-08-29,2024,8,August,3,Europe,Electronics,ComfortLiving Laptop,C0149,Tina Wilson,At-Risk,2,26.99,53.98,0.18,9.72,0.9019,48.68
+T00099,2024-09-30,2024,9,September,3,Europe,Home Decor,ActiveWear Rug,C0103,Jennifer Munoz,At-Risk,1,121.32,121.32,0.4,48.53,0.8932,108.36
+T00134,2024-01-03,2024,1,January,1,Europe,Home Decor,ActiveWear Rug,C0051,Nicholas Ellis,Champions,2,121.32,242.64,0.4,97.06,0.9158,222.22
+T00143,2024-06-16,2024,6,June,2,South America,Home Decor,ActiveWear Rug,C0003,Michael Rivera,Lost,3,121.32,363.96,0.4,145.58,,
+T00181,2024-07-21,2024,7,July,3,South America,Home Decor,ActiveWear Rug,C0181,Alexander Barker,Loyal,4,121.32,485.28,0.4,194.11,,
+T00226,2024-10-02,2024,10,October,4,North America,Home Decor,ActiveWear Rug,C0139,Ricky Gutierrez,At-Risk,2,121.32,242.64,0.4,97.06,19.5177,4735.77
+T00273,2024-04-14,2024,4,April,2,Asia,Home Decor,ActiveWear Rug,C0134,Theresa Gonzalez,Potential,4,121.32,485.28,0.4,194.11,1.0,485.28
+T00321,2024-06-20,2024,6,June,2,Europe,Home Decor,ActiveWear Rug,C0017,Jennifer King,Champions,3,121.32,363.96,0.4,145.58,0.9329,339.55
+T00389,2024-01-20,2024,1,January,1,Europe,Home Decor,ActiveWear Rug,C0081,Kimberly Turner,Loyal,3,121.32,363.96,0.4,145.58,,
+T00478,2024-04-12,2024,4,April,2,Europe,Home Decor,ActiveWear Rug,C0124,Lindsay Perez,At-Risk,4,121.32,485.28,0.4,194.11,0.9388,455.58
+T00506,2024-09-18,2024,9,September,3,Europe,Home Decor,ActiveWear Rug,C0053,Albert Burke,Loyal,1,121.32,121.32,0.4,48.53,0.899,109.06
+T00613,2024-09-30,2024,9,September,3,Europe,Home Decor,ActiveWear Rug,C0037,Linda Smith,At-Risk,3,121.32,363.96,0.4,145.58,0.8932,325.08
+T00679,2024-09-06,2024,9,September,3,Asia,Home Decor,ActiveWear Rug,C0138,Cynthia Clayton,Loyal,4,121.32,485.28,0.4,194.11,1.0,485.28
+T00772,2024-06-16,2024,6,June,2,South America,Home Decor,ActiveWear Rug,C0104,Laura Bennett,Loyal,2,121.32,242.64,0.4,97.06,,
+T00108,2024-11-04,2024,11,November,4,Asia,Books,BookWorld Biography,C0177,Julia Kelly,Lost,1,128.53,128.53,0.45,57.84,1.0,128.53
+T00255,2024-02-27,2024,2,February,1,South America,Books,BookWorld Biography,C0107,Dana Cantrell,Loyal,4,128.53,514.12,0.45,231.35,4.9691,2554.71
+T00429,2024-12-15,2024,12,December,4,North America,Books,BookWorld Biography,C0030,Mark Brock,Potential,3,128.53,385.59,0.45,173.52,,
+T00463,2024-05-25,2024,5,May,2,Asia,Books,BookWorld Biography,C0142,Nicole Long DVM,Potential,2,128.53,257.06,0.45,115.68,1.0,257.06
+T00466,2024-10-23,2024,10,October,4,North America,Books,BookWorld Biography,C0034,Dalton Perez,Loyal,4,128.53,514.12,0.45,231.35,20.072,10319.42
+T00639,2024-03-12,2024,3,March,1,North America,Books,BookWorld Biography,C0109,Abigail Jones,Loyal,3,128.53,385.59,0.45,173.52,16.826,6487.94
+T00822,2024-05-08,2024,5,May,2,South America,Books,BookWorld Biography,C0011,Bryan Mathews,Loyal,3,128.53,385.59,0.45,173.52,5.09,1962.65
+T00850,2024-03-03,2024,3,March,1,North America,Books,BookWorld Biography,C0029,Erin Manning,Potential,2,128.53,257.06,0.45,115.68,,
+T00872,2024-06-02,2024,6,June,2,Asia,Books,BookWorld Biography,C0088,Carlos Murray,Potential,1,128.53,128.53,0.45,57.84,1.0,128.53
+T00941,2024-07-20,2024,7,July,3,Europe,Books,BookWorld Biography,C0041,Lindsey Deleon,Champions,1,128.53,128.53,0.45,57.84,,
+T00109,2024-11-20,2024,11,November,4,Asia,Clothing,HomeSense Running Shoes,C0175,Matthew Johnson,Champions,4,452.42,1809.68,0.5,904.84,1.0,1809.68
+T00145,2024-09-29,2024,9,September,3,Europe,Clothing,HomeSense Running Shoes,C0198,Rebecca Ray,Lost,2,452.42,904.84,0.5,452.42,,
+T00552,2024-12-11,2024,12,December,4,South America,Clothing,HomeSense Running Shoes,C0096,Benjamin Mcclure,Loyal,4,452.42,1809.68,0.5,904.84,6.037,10925.04
+T00628,2024-08-19,2024,8,August,3,Europe,Clothing,HomeSense Running Shoes,C0141,Paul Parsons,Champions,1,452.42,452.42,0.5,226.21,0.9057,409.77
+T00636,2024-01-28,2024,1,January,1,Asia,Clothing,HomeSense Running Shoes,C0054,Bruce Rhodes,At-Risk,3,452.42,1357.26,0.5,678.63,1.0,1357.26
+T00671,2024-08-23,2024,8,August,3,South America,Clothing,HomeSense Running Shoes,C0013,Lauren Buchanan,Loyal,1,452.42,452.42,0.5,226.21,5.5662,2518.26
+T00688,2024-05-22,2024,5,May,2,North America,Clothing,HomeSense Running Shoes,C0116,James Martinez,Potential,1,452.42,452.42,0.5,226.21,16.6572,7536.05
+T00889,2024-10-03,2024,10,October,4,Asia,Clothing,HomeSense Running Shoes,C0200,Kelly Cross,Champions,3,452.42,1357.26,0.5,678.63,1.0,1357.26
+T00972,2024-11-01,2024,11,November,4,Asia,Clothing,HomeSense Running Shoes,C0106,Amanda Mcguire,Loyal,3,452.42,1357.26,0.5,678.63,1.0,1357.26
+T00999,2024-02-24,2024,2,February,1,North America,Clothing,HomeSense Running Shoes,C0024,Michele Cooley,At-Risk,1,452.42,452.42,0.5,226.21,,
+T00113,2024-08-26,2024,8,August,3,North America,Books,ComfortLiving Biography,C0194,Stacy Cook,Loyal,1,165.3,165.3,0.45,74.39,19.1785,3170.21
+T00220,2024-06-21,2024,6,June,2,North America,Books,ComfortLiving Biography,C0157,Miguel Wong,Potential,1,165.3,165.3,0.45,74.39,18.2701,3020.05
+T00234,2024-07-07,2024,7,July,3,North America,Books,ComfortLiving Biography,C0176,Nicole Booth,Lost,4,165.3,661.2,0.45,297.54,,
+T00689,2024-05-30,2024,5,May,2,North America,Books,ComfortLiving Biography,C0024,Michele Cooley,At-Risk,2,165.3,330.6,0.45,148.77,17.02,5626.81
+T00716,2024-04-02,2024,4,April,2,North America,Books,ComfortLiving Biography,C0055,Lauren Williams,At-Risk,2,165.3,330.6,0.45,148.77,16.6053,5489.71
+T00720,2024-01-08,2024,1,January,1,South America,Books,ComfortLiving Biography,C0126,Caitlin Brown,Champions,1,165.3,165.3,0.45,74.39,4.8974,809.54
+T00917,2024-01-18,2024,1,January,1,South America,Books,ComfortLiving Biography,C0113,Joseph Ortiz Jr.,Champions,2,165.3,330.6,0.45,148.77,4.9242,1627.94
+T00937,2024-10-30,2024,10,October,4,North America,Books,ComfortLiving Biography,C0116,James Martinez,Potential,1,165.3,165.3,0.45,74.39,20.173,3334.6
+T00119,2024-03-13,2024,3,March,1,South America,Books,ComfortLiving Mystery Book,C0147,Hunter Fuller,Loyal,1,436.89,436.89,0.45,196.6,4.9827,2176.89
+T00411,2024-02-06,2024,2,February,1,Europe,Books,ComfortLiving Mystery Book,C0064,Martha Montgomery,Loyal,4,436.89,1747.56,0.45,786.4,0.9308,1626.7
+T00507,2024-05-28,2024,5,May,2,Europe,Books,ComfortLiving Mystery Book,C0019,Brandon Rodriguez,Potential,1,436.89,436.89,0.45,196.6,0.919,401.48
+T00606,2024-08-06,2024,8,August,3,Europe,Books,ComfortLiving Mystery Book,C0196,Laura Watts,Loyal,3,436.89,1310.67,0.45,589.8,0.9162,1200.8
+T00722,2024-07-31,2024,7,July,3,North America,Books,ComfortLiving Mystery Book,C0016,Emily Woods,Loyal,4,436.89,1747.56,0.45,786.4,18.7772,32814.28
+T00779,2024-08-29,2024,8,August,3,South America,Books,ComfortLiving Mystery Book,C0052,Stanley Aguirre,Lost,3,436.89,1310.67,0.45,589.8,5.5819,7316.03
+T00870,2024-05-02,2024,5,May,2,South America,Books,ComfortLiving Mystery Book,C0187,Kayla Kelly,Loyal,4,436.89,1747.56,0.45,786.4,5.1435,8988.57
+T00120,2024-02-27,2024,2,February,1,North America,Electronics,ActiveWear Smartwatch,C0156,William Adams,Champions,1,455.72,455.72,0.18,82.03,17.0616,7775.31
+T00133,2024-09-26,2024,9,September,3,North America,Electronics,ActiveWear Smartwatch,C0194,Stacy Cook,Loyal,3,455.72,1367.16,0.18,246.09,19.5697,26754.91
+T00138,2024-04-26,2024,4,April,2,Europe,Electronics,ActiveWear Smartwatch,C0051,Nicholas Ellis,Champions,4,455.72,1822.88,0.18,328.12,0.9334,1701.4
+T00168,2024-09-26,2024,9,September,3,Europe,Electronics,ActiveWear Smartwatch,C0023,Nicholas Cain,Loyal,3,455.72,1367.16,0.18,246.09,0.8965,1225.6
+T00289,2024-12-03,2024,12,December,4,Europe,Electronics,ActiveWear Smartwatch,C0141,Paul Parsons,Champions,3,455.72,1367.16,0.18,246.09,0.9513,1300.57
+T00313,2024-04-23,2024,4,April,2,South America,Electronics,ActiveWear Smartwatch,C0191,Samantha Gibson DVM,Loyal,1,455.72,455.72,0.18,82.03,5.1758,2358.72
+T00445,2024-05-07,2024,5,May,2,South America,Electronics,ActiveWear Smartwatch,C0001,Lawrence Carroll,Loyal,2,455.72,911.44,0.18,164.06,5.0742,4624.83
+T00594,2024-10-29,2024,10,October,4,North America,Electronics,ActiveWear Smartwatch,C0183,Kimberly Johnson,Champions,3,455.72,1367.16,0.18,246.09,20.022,27373.28
+T00632,2024-07-11,2024,7,July,3,North America,Electronics,ActiveWear Smartwatch,C0016,Emily Woods,Loyal,1,455.72,455.72,0.18,82.03,17.8771,8146.95
+T00670,2024-08-03,2024,8,August,3,North America,Electronics,ActiveWear Smartwatch,C0046,Beth Cardenas,At-Risk,2,455.72,911.44,0.18,164.06,,
+T00831,2024-05-19,2024,5,May,2,South America,Electronics,ActiveWear Smartwatch,C0184,Tina Jacobs,At-Risk,2,455.72,911.44,0.18,164.06,,
+T00845,2023-12-31,2023,12,December,4,North America,Electronics,ActiveWear Smartwatch,C0154,Robert Sharp,At-Risk,2,455.72,911.44,0.18,164.06,,
+T00887,2024-08-28,2024,8,August,3,Europe,Electronics,ActiveWear Smartwatch,C0066,Catherine White,Lost,3,455.72,1367.16,0.18,246.09,0.8995,1229.79
+T00121,2024-10-23,2024,10,October,4,South America,Books,SoundWave Novel,C0168,Karen Clements MD,Potential,4,404.4,1617.6,0.45,727.92,5.7196,9252.02
+T00151,2024-12-19,2024,12,December,4,North America,Books,SoundWave Novel,C0131,Scott Wilson,Potential,2,404.4,808.8,0.45,363.96,20.331,16443.71
+T00254,2024-06-30,2024,6,June,2,South America,Books,SoundWave Novel,C0174,Tracy Steele,Loyal,2,404.4,808.8,0.45,363.96,,
+T00342,2024-01-24,2024,1,January,1,Asia,Books,SoundWave Novel,C0054,Bruce Rhodes,At-Risk,3,404.4,1213.2,0.45,545.94,1.0,1213.2
+T00356,2024-12-22,2024,12,December,4,Asia,Books,SoundWave Novel,C0115,Joshua Hamilton,Potential,4,404.4,1617.6,0.45,727.92,1.0,1617.6
+T00572,2024-09-21,2024,9,September,3,South America,Books,SoundWave Novel,C0155,Michelle Brown,Loyal,2,404.4,808.8,0.45,363.96,,
+T00790,2024-08-13,2024,8,August,3,Asia,Books,SoundWave Novel,C0084,Belinda Garner,Champions,1,404.4,404.4,0.45,181.98,1.0,404.4
+T00837,2024-09-20,2024,9,September,3,North America,Books,SoundWave Novel,C0139,Ricky Gutierrez,At-Risk,2,404.4,808.8,0.45,363.96,19.3525,15652.3
+T00841,2024-07-01,2024,7,July,3,Europe,Books,SoundWave Novel,C0019,Brandon Rodriguez,Potential,1,404.4,404.4,0.45,181.98,0.9307,376.36
+T00907,2024-02-15,2024,2,February,1,North America,Books,SoundWave Novel,C0160,Jodi Cook,At-Risk,4,404.4,1617.6,0.45,727.92,17.0867,27639.45
+T00931,2024-09-04,2024,9,September,3,Europe,Books,SoundWave Novel,C0114,Benjamin Anderson,At-Risk,4,404.4,1617.6,0.45,727.92,0.905,1463.9
+T00122,2024-09-12,2024,9,September,3,Asia,Clothing,ActiveWear T-Shirt,C0084,Belinda Garner,Champions,2,30.59,61.18,0.5,30.59,1.0,61.18
+T00246,2024-12-05,2024,12,December,4,Asia,Clothing,ActiveWear T-Shirt,C0088,Carlos Murray,Potential,3,30.59,91.77,0.5,45.88,1.0,91.77
+T00329,2024-12-17,2024,12,December,4,North America,Clothing,ActiveWear T-Shirt,C0008,David Li,Champions,4,30.59,122.36,0.5,61.18,20.136,2463.84
+T00446,2024-02-25,2024,2,February,1,Europe,Clothing,ActiveWear T-Shirt,C0164,Morgan Perez,Loyal,2,30.59,61.18,0.5,30.59,,
+T00479,2024-04-27,2024,4,April,2,North America,Clothing,ActiveWear T-Shirt,C0144,Andrea Hart,Lost,4,30.59,122.36,0.5,61.18,,
+T00765,2024-01-31,2024,1,January,1,South America,Clothing,ActiveWear T-Shirt,C0025,Gregory Odom,Lost,1,30.59,30.59,0.5,15.3,4.9598,151.72
+T00799,2024-12-10,2024,12,December,4,Europe,Clothing,ActiveWear T-Shirt,C0061,Brandon Escobar,Lost,1,30.59,30.59,0.5,15.3,0.9499,29.06
+T00804,2024-12-10,2024,12,December,4,Asia,Clothing,ActiveWear T-Shirt,C0134,Theresa Gonzalez,Potential,4,30.59,122.36,0.5,61.18,1.0,122.36
+T00812,2024-02-18,2024,2,February,1,South America,Clothing,ActiveWear T-Shirt,C0003,Michael Rivera,Lost,4,30.59,122.36,0.5,61.18,,
+T00956,2024-05-28,2024,5,May,2,South America,Clothing,ActiveWear T-Shirt,C0099,Rodney Eaton,Champions,1,30.59,30.59,0.5,15.3,5.1591,157.82
+T00125,2024-01-26,2024,1,January,1,North America,Clothing,TechPro T-Shirt,C0122,Corey Ruiz,Champions,2,64.25,128.5,0.5,64.25,17.1633,2205.48
+T00189,2024-04-05,2024,4,April,2,South America,Clothing,TechPro T-Shirt,C0195,Jeremy Mclaughlin,Champions,2,64.25,128.5,0.5,64.25,5.0395,647.58
+T00200,2024-03-05,2024,3,March,1,Europe,Clothing,TechPro T-Shirt,C0057,Elizabeth Nguyen,Champions,3,64.25,192.75,0.5,96.38,0.9217,177.67
+T00366,2024-08-09,2024,8,August,3,Europe,Clothing,TechPro T-Shirt,C0075,Misty Higgins,Champions,3,64.25,192.75,0.5,96.38,0.916,176.56
+T00510,2024-03-06,2024,3,March,1,South America,Clothing,TechPro T-Shirt,C0031,Tina Miller,Potential,4,64.25,257.0,0.5,128.5,4.943,1270.35
+T00532,2024-04-11,2024,4,April,2,North America,Clothing,TechPro T-Shirt,C0030,Mark Brock,Potential,3,64.25,192.75,0.5,96.38,16.4459,3169.95
+T00755,2024-07-12,2024,7,July,3,South America,Clothing,TechPro T-Shirt,C0032,Dustin Campbell,Lost,3,64.25,192.75,0.5,96.38,5.4274,1046.13
+T00905,2024-09-22,2024,9,September,3,North America,Clothing,TechPro T-Shirt,C0034,Dalton Perez,Loyal,2,64.25,128.5,0.5,64.25,,
+T00126,2024-12-05,2024,12,December,4,Asia,Clothing,ActiveWear Jacket,C0143,Brian Parker,Champions,4,26.26,105.04,0.5,52.52,1.0,105.04
+T00207,2024-06-19,2024,6,June,2,North America,Clothing,ActiveWear Jacket,C0034,Dalton Perez,Loyal,3,26.26,78.78,0.5,39.39,18.4746,1455.43
+T00865,2024-04-28,2024,4,April,2,North America,Clothing,ActiveWear Jacket,C0094,Emily Trevino,Lost,3,26.26,78.78,0.5,39.39,,
+T00901,2024-05-12,2024,5,May,2,Europe,Clothing,ActiveWear Jacket,C0010,Aaron Cox,Lost,4,26.26,105.04,0.5,52.52,,
+T00129,2024-06-11,2024,6,June,2,Asia,Home Decor,BookWorld Rug,C0002,Elizabeth Lutz,Lost,4,95.69,382.76,0.4,153.1,1.0,382.76
+T00334,2024-02-22,2024,2,February,1,Europe,Home Decor,BookWorld Rug,C0164,Morgan Perez,Loyal,1,95.69,95.69,0.4,38.28,0.9222,88.24
+T00419,2024-07-12,2024,7,July,3,North America,Home Decor,BookWorld Rug,C0030,Mark Brock,Potential,3,95.69,287.07,0.4,114.83,17.733,5090.61
+T00641,2024-01-02,2024,1,January,1,Asia,Home Decor,BookWorld Rug,C0173,Francisco Young,At-Risk,3,95.69,287.07,0.4,114.83,1.0,287.07
+T00747,2024-12-23,2024,12,December,4,South America,Home Decor,BookWorld Rug,C0137,Robert Gardner,Loyal,1,95.69,95.69,0.4,38.28,6.1499,588.48
+T00860,2024-08-22,2024,8,August,3,North America,Home Decor,BookWorld Rug,C0008,David Li,Champions,2,95.69,191.38,0.4,76.55,19.4145,3715.55
+T00891,2024-07-24,2024,7,July,3,South America,Home Decor,BookWorld Rug,C0091,Lisa Kirk,At-Risk,4,95.69,382.76,0.4,153.1,5.6009,2143.8
+T00132,2024-09-03,2024,9,September,3,Europe,Electronics,TechPro Headphones,C0105,Ryan Hampton,At-Risk,4,433.64,1734.56,0.18,312.22,0.9062,1571.88
+T00213,2024-02-15,2024,2,February,1,South America,Electronics,TechPro Headphones,C0165,Juan Mcdaniel,Champions,3,433.64,1300.92,0.18,234.17,4.9708,6466.61
+T00222,2024-05-24,2024,5,May,2,Asia,Electronics,TechPro Headphones,C0146,Brittany Harvey,Potential,1,433.64,433.64,0.18,78.06,1.0,433.64
+T00258,2024-04-25,2024,4,April,2,North America,Electronics,TechPro Headphones,C0050,Ryan Davis,Potential,3,433.64,1300.92,0.18,234.17,17.0401,22167.81
+T00286,2024-12-09,2024,12,December,4,Europe,Electronics,TechPro Headphones,C0069,Stacy Foster,Loyal,2,433.64,867.28,0.18,156.11,0.9462,820.66
+T00436,2024-11-02,2024,11,November,4,South America,Electronics,TechPro Headphones,C0001,Lawrence Carroll,Loyal,3,433.64,1300.92,0.18,234.17,,
+T00495,2024-04-07,2024,4,April,2,Asia,Electronics,TechPro Headphones,C0027,Justin Heath,Lost,2,433.64,867.28,0.18,156.11,1.0,867.28
+T00541,2024-07-25,2024,7,July,3,South America,Electronics,TechPro Headphones,C0082,Aimee Taylor,Champions,2,433.64,867.28,0.18,156.11,5.6804,4926.5
+T00554,2024-04-13,2024,4,April,2,South America,Electronics,TechPro Headphones,C0087,Travis Campbell,At-Risk,4,433.64,1734.56,0.18,312.22,,
+T00576,2024-09-04,2024,9,September,3,Europe,Electronics,TechPro Headphones,C0100,Clinton Gomez,At-Risk,4,433.64,1734.56,0.18,312.22,0.905,1569.74
+T00593,2024-04-01,2024,4,April,2,South America,Electronics,TechPro Headphones,C0120,Francisco Diaz,Lost,2,433.64,867.28,0.18,156.11,,
+T00673,2024-09-01,2024,9,September,3,South America,Electronics,TechPro Headphones,C0102,Michael Atkinson,At-Risk,3,433.64,1300.92,0.18,234.17,,
+T00680,2024-07-18,2024,7,July,3,South America,Electronics,TechPro Headphones,C0163,Tiffany Cain,Loyal,4,433.64,1734.56,0.18,312.22,5.4987,9537.83
+T00776,2024-04-22,2024,4,April,2,North America,Electronics,TechPro Headphones,C0065,Gerald Hines,Champions,4,433.64,1734.56,0.18,312.22,17.1237,29702.09
+T00835,2024-12-16,2024,12,December,4,South America,Electronics,TechPro Headphones,C0190,Alexander Lowe,Loyal,1,433.64,433.64,0.18,78.06,6.039,2618.75
+T00935,2024-09-21,2024,9,September,3,North America,Electronics,TechPro Headphones,C0109,Abigail Jones,Loyal,1,433.64,433.64,0.18,78.06,,
+T00975,2024-06-16,2024,6,June,2,North America,Electronics,TechPro Headphones,C0116,James Martinez,Potential,2,433.64,867.28,0.18,156.11,,
+T00135,2024-04-29,2024,4,April,2,Europe,Books,BookWorld Cookbook,C0075,Misty Higgins,Champions,3,319.34,958.02,0.45,431.11,0.9328,893.68
+T00173,2024-05-09,2024,5,May,2,Europe,Books,BookWorld Cookbook,C0182,Joshua Preston,At-Risk,4,319.34,1277.36,0.45,574.81,0.9318,1190.23
+T00182,2024-05-08,2024,5,May,2,North America,Books,BookWorld Cookbook,C0122,Corey Ruiz,Champions,3,319.34,958.02,0.45,431.11,16.9353,16224.36
+T00278,2024-09-26,2024,9,September,3,South America,Books,BookWorld Cookbook,C0077,Scott Sims,Lost,1,319.34,319.34,0.45,143.7,5.4121,1728.3
+T00354,2024-05-15,2024,5,May,2,Europe,Books,BookWorld Cookbook,C0070,Timothy Perez,Lost,4,319.34,1277.36,0.45,574.81,0.9232,1179.25
+T00394,2024-03-25,2024,3,March,1,Europe,Books,BookWorld Cookbook,C0063,Wayne Ferguson,Lost,4,319.34,1277.36,0.45,574.81,0.9229,1178.91
+T00474,2024-04-01,2024,4,April,2,South America,Books,BookWorld Cookbook,C0168,Karen Clements MD,Potential,1,319.34,319.34,0.45,143.7,,
+T00534,2024-06-25,2024,6,June,2,South America,Books,BookWorld Cookbook,C0004,Kathleen Rodriguez,Champions,3,319.34,958.02,0.45,431.11,5.4149,5187.58
+T00783,2024-01-18,2024,1,January,1,Europe,Books,BookWorld Cookbook,C0057,Elizabeth Nguyen,Champions,2,319.34,638.68,0.45,287.41,0.9195,587.29
+T00142,2024-08-04,2024,8,August,3,Asia,Clothing,ActiveWear Jacket,C0028,Jennifer Pena,Champions,4,303.5,1214.0,0.5,607.0,1.0,1214.0
+T00150,2024-10-22,2024,10,October,4,Europe,Clothing,ActiveWear Jacket,C0166,John Rogers,Lost,1,303.5,303.5,0.5,151.75,0.9241,280.47
+T00171,2024-09-19,2024,9,September,3,Asia,Clothing,ActiveWear Jacket,C0028,Jennifer Pena,Champions,1,303.5,303.5,0.5,151.75,1.0,303.5
+T00247,2024-10-12,2024,10,October,4,South America,Clothing,ActiveWear Jacket,C0187,Kayla Kelly,Loyal,1,303.5,303.5,0.5,151.75,,
+T00473,2024-03-13,2024,3,March,1,Europe,Clothing,ActiveWear Jacket,C0066,Catherine White,Lost,2,303.5,607.0,0.5,303.5,0.9142,554.9
+T00489,2024-02-13,2024,2,February,1,South America,Clothing,ActiveWear Jacket,C0039,Angela Harris,Loyal,4,303.5,1214.0,0.5,607.0,4.9537,6013.79
+T00588,2024-04-16,2024,4,April,2,Asia,Clothing,ActiveWear Jacket,C0145,Wayne Stone,Champions,2,303.5,607.0,0.5,303.5,1.0,607.0
+T00714,2024-09-11,2024,9,September,3,South America,Clothing,ActiveWear Jacket,C0153,Justin Smith,At-Risk,2,303.5,607.0,0.5,303.5,5.6366,3421.42
+T00827,2024-11-10,2024,11,November,4,North America,Clothing,ActiveWear Jacket,C0016,Emily Woods,Loyal,3,303.5,910.5,0.5,455.25,,
+T00946,2024-07-22,2024,7,July,3,Asia,Clothing,ActiveWear Jacket,C0145,Wayne Stone,Champions,4,303.5,1214.0,0.5,607.0,1.0,1214.0
+T00147,2024-08-05,2024,8,August,3,North America,Books,SoundWave Mystery Book,C0117,Jeffrey Mcmahon,Lost,4,354.29,1417.16,0.45,637.72,19.7346,27967.09
+T00266,2024-02-27,2024,2,February,1,North America,Books,SoundWave Mystery Book,C0125,Nicholas Taylor,Lost,2,354.29,708.58,0.45,318.86,17.0616,12089.51
+T00669,2024-01-03,2024,1,January,1,Europe,Books,SoundWave Mystery Book,C0074,Jonathan Russo,Lost,4,354.29,1417.16,0.45,637.72,0.9158,1297.88
+T00825,2024-02-08,2024,2,February,1,Europe,Books,SoundWave Mystery Book,C0070,Timothy Perez,Lost,1,354.29,354.29,0.45,159.43,0.9295,329.33
+T00148,2024-02-28,2024,2,February,1,Asia,Clothing,ComfortLiving Sweater,C0002,Elizabeth Lutz,Lost,2,385.37,770.74,0.5,385.37,1.0,770.74
+T00192,2024-03-28,2024,3,March,1,North America,Clothing,ComfortLiving Sweater,C0079,Brian Murillo,Lost,4,385.37,1541.48,0.5,770.74,16.5738,25548.18
+T00209,2024-09-06,2024,9,September,3,North America,Clothing,ComfortLiving Sweater,C0156,William Adams,Champions,3,385.37,1156.11,0.5,578.05,19.9505,23064.97
+T00264,2024-01-12,2024,1,January,1,Europe,Clothing,ComfortLiving Sweater,C0170,Logan Harris,At-Risk,4,385.37,1541.48,0.5,770.74,0.9139,1408.77
+T00339,2024-05-03,2024,5,May,2,North America,Clothing,ComfortLiving Sweater,C0117,Jeffrey Mcmahon,Lost,4,385.37,1541.48,0.5,770.74,16.9477,26124.54
+T00375,2024-10-05,2024,10,October,4,South America,Clothing,ComfortLiving Sweater,C0082,Aimee Taylor,Champions,4,385.37,1541.48,0.5,770.74,,
+T00525,2024-10-21,2024,10,October,4,Asia,Clothing,ComfortLiving Sweater,C0178,Carol Williams,Potential,3,385.37,1156.11,0.5,578.05,1.0,1156.11
+T00535,2024-03-12,2024,3,March,1,North America,Clothing,ComfortLiving Sweater,C0059,Mrs. Kimberly Wright,Loyal,4,385.37,1541.48,0.5,770.74,16.826,25936.94
+T00595,2024-07-11,2024,7,July,3,Asia,Clothing,ComfortLiving Sweater,C0138,Cynthia Clayton,Loyal,4,385.37,1541.48,0.5,770.74,1.0,1541.48
+T00836,2024-04-25,2024,4,April,2,South America,Clothing,ComfortLiving Sweater,C0076,Emily Roberts,Potential,1,385.37,385.37,0.5,192.68,5.1353,1978.99
+T00976,2024-08-07,2024,8,August,3,North America,Clothing,ComfortLiving Sweater,C0109,Abigail Jones,Loyal,2,385.37,770.74,0.5,385.37,19.2904,14867.88
+T00154,2023-12-31,2023,12,December,4,Asia,Clothing,ActiveWear Jacket,C0040,Michael Harrell,Lost,4,396.34,1585.36,0.5,792.68,1.0,1585.36
+T00212,2024-12-03,2024,12,December,4,Europe,Clothing,ActiveWear Jacket,C0196,Laura Watts,Loyal,4,396.34,1585.36,0.5,792.68,0.9513,1508.14
+T00259,2024-01-25,2024,1,January,1,South America,Clothing,ActiveWear Jacket,C0006,Brittany Palmer,Lost,4,396.34,1585.36,0.5,792.68,4.9265,7810.28
+T00263,2024-01-28,2024,1,January,1,North America,Clothing,ActiveWear Jacket,C0030,Mark Brock,Potential,1,396.34,396.34,0.5,198.17,,
+T00627,2024-05-06,2024,5,May,2,South America,Clothing,ActiveWear Jacket,C0013,Lauren Buchanan,Loyal,4,396.34,1585.36,0.5,792.68,5.0745,8044.91
+T00788,2024-06-13,2024,6,June,2,Europe,Clothing,ActiveWear Jacket,C0114,Benjamin Anderson,At-Risk,3,396.34,1189.02,0.5,594.51,0.9273,1102.58
+T00843,2024-08-08,2024,8,August,3,South America,Clothing,ActiveWear Jacket,C0102,Michael Atkinson,At-Risk,2,396.34,792.68,0.5,396.34,5.6307,4463.34
+T00903,2024-01-29,2024,1,January,1,Europe,Clothing,ActiveWear Jacket,C0182,Joshua Preston,At-Risk,4,396.34,1585.36,0.5,792.68,0.924,1464.81
+T00911,2024-06-14,2024,6,June,2,North America,Clothing,ActiveWear Jacket,C0067,Carl Gonzalez,Loyal,3,396.34,1189.02,0.5,594.51,18.573,22083.67
+T00933,2024-02-01,2024,2,February,1,North America,Clothing,ActiveWear Jacket,C0058,Zachary Turner,Lost,1,396.34,396.34,0.5,198.17,17.218,6824.18
+T00967,2024-07-19,2024,7,July,3,Asia,Clothing,ActiveWear Jacket,C0040,Michael Harrell,Lost,4,396.34,1585.36,0.5,792.68,1.0,1585.36
+T00983,2024-04-30,2024,4,April,2,North America,Clothing,ActiveWear Jacket,C0046,Beth Cardenas,At-Risk,4,396.34,1585.36,0.5,792.68,16.971,26905.14
+T00157,2024-11-09,2024,11,November,4,South America,Clothing,ActiveWear Running Shoes,C0169,Jennifer Shaw,Champions,2,18.82,37.64,0.5,18.82,,
+T00672,2024-07-28,2024,7,July,3,South America,Clothing,ActiveWear Running Shoes,C0165,Juan Mcdaniel,Champions,4,18.82,75.28,0.5,37.64,,
+T00711,2024-06-11,2024,6,June,2,South America,Clothing,ActiveWear Running Shoes,C0165,Juan Mcdaniel,Champions,4,18.82,75.28,0.5,37.64,5.3555,403.16
+T00878,2024-09-24,2024,9,September,3,South America,Clothing,ActiveWear Running Shoes,C0165,Juan Mcdaniel,Champions,3,18.82,56.46,0.5,28.23,5.5124,311.23
+T00159,2024-10-12,2024,10,October,4,South America,Electronics,ActiveWear Smartwatch,C0163,Tiffany Cain,Loyal,4,346.3,1385.2,0.18,249.34,,
+T00248,2024-05-03,2024,5,May,2,North America,Electronics,ActiveWear Smartwatch,C0067,Carl Gonzalez,Loyal,4,346.3,1385.2,0.18,249.34,16.9477,23475.95
+T00285,2024-04-02,2024,4,April,2,North America,Electronics,ActiveWear Smartwatch,C0068,Mark Cox,Champions,3,346.3,1038.9,0.18,187.0,16.6053,17251.25
+T00402,2024-11-24,2024,11,November,4,South America,Electronics,ActiveWear Smartwatch,C0031,Tina Miller,Potential,2,346.3,692.6,0.18,124.67,,
+T00648,2024-08-24,2024,8,August,3,South America,Electronics,ActiveWear Smartwatch,C0003,Michael Rivera,Lost,4,346.3,1385.2,0.18,249.34,,
+T00706,2024-07-01,2024,7,July,3,South America,Electronics,ActiveWear Smartwatch,C0181,Alexander Barker,Loyal,3,346.3,1038.9,0.18,187.0,5.5855,5802.78
+T00717,2024-09-21,2024,9,September,3,Asia,Electronics,ActiveWear Smartwatch,C0186,Amber Alexander,Lost,2,346.3,692.6,0.18,124.67,1.0,692.6
+T00780,2024-02-14,2024,2,February,1,South America,Electronics,ActiveWear Smartwatch,C0102,Michael Atkinson,At-Risk,3,346.3,1038.9,0.18,187.0,4.9537,5146.4
+T00165,2024-03-18,2024,3,March,1,North America,Electronics,SoundWave Smartwatch,C0049,Jason Yates,At-Risk,4,16.08,64.32,0.18,11.58,16.7285,1075.98
+T00399,2024-03-28,2024,3,March,1,South America,Electronics,SoundWave Smartwatch,C0013,Lauren Buchanan,Loyal,3,16.08,48.24,0.18,8.68,4.9979,241.1
+T00454,2024-11-10,2024,11,November,4,South America,Electronics,SoundWave Smartwatch,C0174,Tracy Steele,Loyal,2,16.08,32.16,0.18,5.79,,
+T00584,2024-06-02,2024,6,June,2,South America,Electronics,SoundWave Smartwatch,C0112,Brian Adkins,Lost,1,16.08,16.08,0.18,2.89,,
+T00774,2024-01-07,2024,1,January,1,South America,Electronics,SoundWave Smartwatch,C0095,William Walker,Lost,2,16.08,32.16,0.18,5.79,,
+T00916,2024-11-10,2024,11,November,4,South America,Electronics,SoundWave Smartwatch,C0099,Rodney Eaton,Champions,4,16.08,64.32,0.18,11.58,,
+T00949,2024-02-16,2024,2,February,1,South America,Electronics,SoundWave Smartwatch,C0169,Jennifer Shaw,Champions,4,16.08,64.32,0.18,11.58,4.9732,319.88
+T00996,2024-01-31,2024,1,January,1,North America,Electronics,SoundWave Smartwatch,C0189,Sherri Dixon,Potential,1,16.08,16.08,0.18,2.89,17.1465,275.72
+T00170,2024-02-29,2024,2,February,1,North America,Home Decor,ComfortLiving Rug,C0038,Jeffrey Perkins,Potential,3,55.99,167.97,0.4,67.19,17.0856,2869.87
+T00215,2024-03-18,2024,3,March,1,North America,Home Decor,ComfortLiving Rug,C0065,Gerald Hines,Champions,3,55.99,167.97,0.4,67.19,16.7285,2809.89
+T00233,2024-02-16,2024,2,February,1,Asia,Home Decor,ComfortLiving Rug,C0162,Edwin Watson,Champions,1,55.99,55.99,0.4,22.4,1.0,55.99
+T00369,2024-12-24,2024,12,December,4,South America,Home Decor,ComfortLiving Rug,C0151,Amber Gonzalez,Lost,4,55.99,223.96,0.4,89.58,6.1937,1387.14
+T00373,2024-02-07,2024,2,February,1,Europe,Home Decor,ComfortLiving Rug,C0179,Donald Miller,At-Risk,2,55.99,111.98,0.4,44.79,0.928,103.92
+T00398,2024-03-14,2024,3,March,1,Europe,Home Decor,ComfortLiving Rug,C0069,Stacy Foster,Loyal,1,55.99,55.99,0.4,22.4,0.9153,51.25
+T00622,2024-02-22,2024,2,February,1,North America,Home Decor,ComfortLiving Rug,C0047,Samantha Frank,At-Risk,2,55.99,111.98,0.4,44.79,17.0666,1911.12
+T00874,2024-09-12,2024,9,September,3,Asia,Home Decor,ComfortLiving Rug,C0093,Nancy Walker,At-Risk,3,55.99,167.97,0.4,67.19,1.0,167.97
+T00174,2024-02-21,2024,2,February,1,South America,Electronics,ComfortLiving Headphones,C0107,Dana Cantrell,Loyal,1,159.6,159.6,0.18,28.73,4.9267,786.3
+T00179,2024-11-27,2024,11,November,4,Europe,Electronics,ComfortLiving Headphones,C0119,David Armstrong,Potential,1,159.6,159.6,0.18,28.73,0.9496,151.55
+T00451,2024-10-04,2024,10,October,4,Europe,Electronics,ComfortLiving Headphones,C0023,Nicholas Cain,Loyal,4,159.6,638.4,0.18,114.91,0.9067,578.84
+T00719,2024-04-07,2024,4,April,2,Europe,Electronics,ComfortLiving Headphones,C0057,Elizabeth Nguyen,Champions,1,159.6,159.6,0.18,28.73,,
+T00789,2024-11-04,2024,11,November,4,Asia,Electronics,ComfortLiving Headphones,C0005,Laura Weber,Lost,2,159.6,319.2,0.18,57.46,1.0,319.2
+T00858,2024-08-18,2024,8,August,3,North America,Electronics,ComfortLiving Headphones,C0194,Stacy Cook,Loyal,1,159.6,159.6,0.18,28.73,,
+T00909,2024-01-01,2024,1,January,1,Asia,Electronics,ComfortLiving Headphones,C0093,Nancy Walker,At-Risk,2,159.6,319.2,0.18,57.46,1.0,319.2
+T00969,2024-07-30,2024,7,July,3,Europe,Electronics,ComfortLiving Headphones,C0149,Tina Wilson,At-Risk,3,159.6,478.8,0.18,86.18,0.9239,442.35
+T00176,2024-10-20,2024,10,October,4,Europe,Books,TechPro Textbook,C0164,Morgan Perez,Loyal,1,497.76,497.76,0.45,223.99,,
+T00360,2024-05-29,2024,5,May,2,South America,Books,TechPro Textbook,C0108,David Davis,At-Risk,3,497.76,1493.28,0.45,671.98,5.1717,7722.8
+T00367,2024-03-27,2024,3,March,1,Asia,Books,TechPro Textbook,C0161,Jessica Warren,At-Risk,2,497.76,995.52,0.45,447.98,1.0,995.52
+T00643,2024-05-21,2024,5,May,2,South America,Books,TechPro Textbook,C0137,Robert Gardner,Loyal,3,497.76,1493.28,0.45,671.98,5.0967,7610.8
+T00782,2024-08-27,2024,8,August,3,South America,Books,TechPro Textbook,C0188,Anna Ball,Champions,3,497.76,1493.28,0.45,671.98,5.4816,8185.56
+T00805,2024-02-05,2024,2,February,1,North America,Books,TechPro Textbook,C0038,Jeffrey Perkins,Potential,3,497.76,1493.28,0.45,671.98,17.1953,25677.4
+T00809,2024-12-09,2024,12,December,4,Asia,Books,TechPro Textbook,C0078,Julia Palmer,Lost,2,497.76,995.52,0.45,447.98,1.0,995.52
+T00866,2024-12-10,2024,12,December,4,North America,Books,TechPro Textbook,C0065,Gerald Hines,Champions,3,497.76,1493.28,0.45,671.98,20.167,30114.98
+T00876,2024-10-22,2024,10,October,4,Europe,Books,TechPro Textbook,C0044,Kenneth Alexander,Lost,2,497.76,995.52,0.45,447.98,0.9241,919.99
+T00928,2024-09-06,2024,9,September,3,South America,Books,TechPro Textbook,C0082,Aimee Taylor,Champions,4,497.76,1991.04,0.45,895.97,5.571,11092.08
+T00177,2024-06-14,2024,6,June,2,South America,Clothing,TechPro T-Shirt,C0099,Rodney Eaton,Champions,3,429.31,1287.93,0.5,643.96,5.3641,6908.59
+T00183,2024-08-24,2024,8,August,3,North America,Clothing,TechPro T-Shirt,C0030,Mark Brock,Potential,3,429.31,1287.93,0.5,643.96,,
+T00437,2024-09-11,2024,9,September,3,Asia,Clothing,TechPro T-Shirt,C0143,Brian Parker,Champions,4,429.31,1717.24,0.5,858.62,1.0,1717.24
+T00468,2024-02-23,2024,2,February,1,Europe,Clothing,TechPro T-Shirt,C0061,Brandon Escobar,Lost,2,429.31,858.62,0.5,429.31,0.923,792.52
+T00483,2024-05-08,2024,5,May,2,North America,Clothing,TechPro T-Shirt,C0194,Stacy Cook,Loyal,3,429.31,1287.93,0.5,643.96,16.9353,21811.48
+T00767,2024-02-29,2024,2,February,1,Asia,Clothing,TechPro T-Shirt,C0045,Michael Williams,At-Risk,3,429.31,1287.93,0.5,643.96,1.0,1287.93
+T00855,2024-08-16,2024,8,August,3,South America,Clothing,TechPro T-Shirt,C0107,Dana Cantrell,Loyal,3,429.31,1287.93,0.5,643.96,5.4677,7042.01
+T00879,2024-01-20,2024,1,January,1,Europe,Clothing,TechPro T-Shirt,C0074,Jonathan Russo,Lost,3,429.31,1287.93,0.5,643.96,,
+T00185,2024-03-07,2024,3,March,1,South America,Home Decor,HomeSense Desk Lamp,C0108,David Davis,At-Risk,4,235.58,942.32,0.4,376.93,4.9413,4656.29
+T00229,2024-06-29,2024,6,June,2,North America,Home Decor,HomeSense Desk Lamp,C0038,Jeffrey Perkins,Potential,3,235.58,706.74,0.4,282.7,,
+T00305,2024-01-18,2024,1,January,1,Europe,Home Decor,HomeSense Desk Lamp,C0127,Kathryn Stevens,At-Risk,4,235.58,942.32,0.4,376.93,0.9195,866.5
+T00332,2024-02-04,2024,2,February,1,Asia,Home Decor,HomeSense Desk Lamp,C0145,Wayne Stone,Champions,4,235.58,942.32,0.4,376.93,1.0,942.32
+T00393,2024-05-28,2024,5,May,2,South America,Home Decor,HomeSense Desk Lamp,C0147,Hunter Fuller,Loyal,3,235.58,706.74,0.4,282.7,5.1591,3646.14
+T00520,2024-04-20,2024,4,April,2,South America,Home Decor,HomeSense Desk Lamp,C0052,Stanley Aguirre,Lost,1,235.58,235.58,0.4,94.23,,
+T00527,2024-01-02,2024,1,January,1,Asia,Home Decor,HomeSense Desk Lamp,C0110,Elizabeth Wells,Lost,4,235.58,942.32,0.4,376.93,1.0,942.32
+T00582,2024-08-05,2024,8,August,3,Asia,Home Decor,HomeSense Desk Lamp,C0177,Julia Kelly,Lost,2,235.58,471.16,0.4,188.46,1.0,471.16
+T00736,2024-03-05,2024,3,March,1,South America,Home Decor,HomeSense Desk Lamp,C0195,Jeremy Mclaughlin,Champions,4,235.58,942.32,0.4,376.93,4.951,4665.43
+T00756,2024-02-15,2024,2,February,1,Asia,Home Decor,HomeSense Desk Lamp,C0028,Jennifer Pena,Champions,3,235.58,706.74,0.4,282.7,1.0,706.74
+T00851,2024-02-13,2024,2,February,1,North America,Home Decor,HomeSense Desk Lamp,C0059,Mrs. Kimberly Wright,Loyal,3,235.58,706.74,0.4,282.7,17.0733,12066.38
+T00915,2024-07-26,2024,7,July,3,South America,Home Decor,HomeSense Desk Lamp,C0163,Tiffany Cain,Loyal,3,235.58,706.74,0.4,282.7,5.6326,3980.78
+T00196,2024-07-11,2024,7,July,3,South America,Home Decor,HomeSense Cookware Set,C0104,Laura Bennett,Loyal,2,447.34,894.68,0.4,357.87,5.4161,4845.68
+T00370,2024-07-17,2024,7,July,3,Asia,Home Decor,HomeSense Cookware Set,C0143,Brian Parker,Champions,3,447.34,1342.02,0.4,536.81,1.0,1342.02
+T00508,2024-12-18,2024,12,December,4,Europe,Home Decor,HomeSense Cookware Set,C0057,Elizabeth Nguyen,Champions,3,447.34,1342.02,0.4,536.81,0.9527,1278.6
+T00707,2024-05-27,2024,5,May,2,Europe,Home Decor,HomeSense Cookware Set,C0170,Logan Harris,At-Risk,3,447.34,1342.02,0.4,536.81,0.9222,1237.68
+T00708,2024-02-12,2024,2,February,1,South America,Home Decor,HomeSense Cookware Set,C0187,Kayla Kelly,Loyal,2,447.34,894.68,0.4,357.87,4.9537,4431.98
+T00730,2024-01-22,2024,1,January,1,North America,Home Decor,HomeSense Cookware Set,C0008,David Li,Champions,2,447.34,894.68,0.4,357.87,17.0704,15272.55
+T00733,2024-02-06,2024,2,February,1,North America,Home Decor,HomeSense Cookware Set,C0059,Mrs. Kimberly Wright,Loyal,1,447.34,447.34,0.4,178.94,17.053,7628.49
+T00912,2024-10-02,2024,10,October,4,South America,Home Decor,HomeSense Cookware Set,C0148,Matthew Rogers,At-Risk,4,447.34,1789.36,0.4,715.74,5.416,9691.17
+T00918,2024-08-20,2024,8,August,3,Europe,Home Decor,HomeSense Cookware Set,C0103,Jennifer Munoz,At-Risk,2,447.34,894.68,0.4,357.87,0.9022,807.18
+T00966,2024-03-04,2024,3,March,1,North America,Home Decor,HomeSense Cookware Set,C0154,Robert Sharp,At-Risk,2,447.34,894.68,0.4,357.87,17.0124,15220.65
+T00974,2024-12-18,2024,12,December,4,Asia,Home Decor,HomeSense Cookware Set,C0143,Brian Parker,Champions,3,447.34,1342.02,0.4,536.81,1.0,1342.02
+T00205,2024-04-09,2024,4,April,2,South America,Home Decor,ActiveWear Rug,C0152,Justin Evans,Loyal,4,417.37,1669.48,0.4,667.79,5.0142,8371.11
+T00274,2024-08-28,2024,8,August,3,Europe,Home Decor,ActiveWear Rug,C0196,Laura Watts,Loyal,1,417.37,417.37,0.4,166.95,0.8995,375.43
+T00294,2024-08-23,2024,8,August,3,Asia,Home Decor,ActiveWear Rug,C0123,Jason Johnston,Lost,3,417.37,1252.11,0.4,500.84,1.0,1252.11
+T00409,2024-12-18,2024,12,December,4,Asia,Home Decor,ActiveWear Rug,C0138,Cynthia Clayton,Loyal,4,417.37,1669.48,0.4,667.79,1.0,1669.48
+T00427,2024-02-05,2024,2,February,1,South America,Home Decor,ActiveWear Rug,C0113,Joseph Ortiz Jr.,Champions,4,417.37,1669.48,0.4,667.79,4.9966,8341.72
+T00575,2024-12-15,2024,12,December,4,Europe,Home Decor,ActiveWear Rug,C0196,Laura Watts,Loyal,4,417.37,1669.48,0.4,667.79,,
+T00617,2024-01-14,2024,1,January,1,South America,Home Decor,ActiveWear Rug,C0048,Matthew Park,Loyal,3,417.37,1252.11,0.4,500.84,,
+T00626,2024-08-17,2024,8,August,3,Europe,Home Decor,ActiveWear Rug,C0199,Andrea Jenkins,Potential,2,417.37,834.74,0.4,333.9,,
+T00656,2024-09-13,2024,9,September,3,North America,Home Decor,ActiveWear Rug,C0065,Gerald Hines,Champions,1,417.37,417.37,0.4,166.95,19.4603,8122.15
+T00713,2024-01-22,2024,1,January,1,Europe,Home Decor,ActiveWear Rug,C0135,Toni Weaver,Lost,2,417.37,834.74,0.4,333.9,0.9183,766.52
+T00745,2024-06-22,2024,6,June,2,Asia,Home Decor,ActiveWear Rug,C0090,Charles Hamilton,At-Risk,2,417.37,834.74,0.4,333.9,1.0,834.74
+T00746,2024-07-19,2024,7,July,3,South America,Home Decor,ActiveWear Rug,C0104,Laura Bennett,Loyal,4,417.37,1669.48,0.4,667.79,5.5375,9244.75
+T00766,2024-02-02,2024,2,February,1,Asia,Home Decor,ActiveWear Rug,C0138,Cynthia Clayton,Loyal,1,417.37,417.37,0.4,166.95,1.0,417.37
+T00823,2024-09-30,2024,9,September,3,South America,Home Decor,ActiveWear Rug,C0095,William Walker,Lost,3,417.37,1252.11,0.4,500.84,5.4041,6766.53
+T00908,2024-02-12,2024,2,February,1,Europe,Home Decor,ActiveWear Rug,C0089,Paul Carter,Lost,4,417.37,1669.48,0.4,667.79,0.9282,1549.69
+T00964,2024-08-05,2024,8,August,3,North America,Home Decor,ActiveWear Rug,C0047,Samantha Frank,At-Risk,1,417.37,417.37,0.4,166.95,19.7346,8236.63
+T00214,2024-02-18,2024,2,February,1,Asia,Books,SoundWave Cookbook,C0056,Erika Fernandez,Loyal,2,338.66,677.32,0.45,304.79,1.0,677.32
+T00249,2024-12-10,2024,12,December,4,Europe,Books,SoundWave Cookbook,C0075,Misty Higgins,Champions,3,338.66,1015.98,0.45,457.19,0.9499,965.12
+T00528,2024-08-28,2024,8,August,3,Europe,Books,SoundWave Cookbook,C0053,Albert Burke,Loyal,4,338.66,1354.64,0.45,609.59,0.8995,1218.53
+T00817,2024-10-02,2024,10,October,4,South America,Books,SoundWave Cookbook,C0108,David Davis,At-Risk,2,338.66,677.32,0.45,304.79,5.416,3668.37
+T00847,2024-10-24,2024,10,October,4,South America,Books,SoundWave Cookbook,C0004,Kathleen Rodriguez,Champions,1,338.66,338.66,0.45,152.4,5.6927,1927.89
+T00219,2024-08-22,2024,8,August,3,Europe,Electronics,BookWorld Bluetooth Speaker,C0019,Brandon Rodriguez,Potential,1,146.85,146.85,0.18,26.43,0.8981,131.88
+T00385,2024-03-16,2024,3,March,1,North America,Electronics,BookWorld Bluetooth Speaker,C0072,Sarah Scott,Loyal,2,146.85,293.7,0.18,52.87,,
+T00611,2024-12-16,2024,12,December,4,Asia,Electronics,BookWorld Bluetooth Speaker,C0084,Belinda Garner,Champions,2,146.85,293.7,0.18,52.87,1.0,293.7
+T00660,2024-09-23,2024,9,September,3,Europe,Electronics,BookWorld Bluetooth Speaker,C0057,Elizabeth Nguyen,Champions,3,146.85,440.55,0.18,79.3,0.8994,396.21
+T00701,2024-07-27,2024,7,July,3,Asia,Electronics,BookWorld Bluetooth Speaker,C0175,Matthew Johnson,Champions,2,146.85,293.7,0.18,52.87,1.0,293.7
+T00757,2024-09-03,2024,9,September,3,Asia,Electronics,BookWorld Bluetooth Speaker,C0022,Teresa Esparza,At-Risk,2,146.85,293.7,0.18,52.87,1.0,293.7
+T00781,2024-05-06,2024,5,May,2,Europe,Electronics,BookWorld Bluetooth Speaker,C0182,Joshua Preston,At-Risk,1,146.85,146.85,0.18,26.43,0.928,136.28
+T00934,2024-09-19,2024,9,September,3,North America,Electronics,BookWorld Bluetooth Speaker,C0154,Robert Sharp,At-Risk,2,146.85,293.7,0.18,52.87,19.1744,5631.52
+T00963,2024-10-26,2024,10,October,4,Europe,Electronics,BookWorld Bluetooth Speaker,C0199,Andrea Jenkins,Potential,2,146.85,293.7,0.18,52.87,,
+T01000,2024-02-28,2024,2,February,1,South America,Electronics,BookWorld Bluetooth Speaker,C0004,Kathleen Rodriguez,Champions,2,146.85,293.7,0.18,52.87,4.9498,1453.76
+T00238,2024-08-11,2024,8,August,3,South America,Home Decor,HomeSense Rug,C0031,Tina Miller,Potential,2,222.95,445.9,0.4,178.36,,
+T00257,2024-08-10,2024,8,August,3,Europe,Home Decor,HomeSense Rug,C0051,Nicholas Ellis,Champions,1,222.95,222.95,0.4,89.18,,
+T00260,2024-03-23,2024,3,March,1,North America,Home Decor,HomeSense Rug,C0059,Mrs. Kimberly Wright,Loyal,4,222.95,891.8,0.4,356.72,,
+T00384,2024-02-04,2024,2,February,1,Europe,Home Decor,HomeSense Rug,C0073,Heidi Johnson,Lost,4,222.95,891.8,0.4,356.72,,
+T00646,2024-01-23,2024,1,January,1,North America,Home Decor,HomeSense Rug,C0036,Brian Aguilar DDS,Lost,3,222.95,668.85,0.4,267.54,17.2506,11538.06
+T00793,2024-10-07,2024,10,October,4,Asia,Home Decor,HomeSense Rug,C0054,Bruce Rhodes,At-Risk,3,222.95,668.85,0.4,267.54,1.0,668.85
+T00798,2024-09-21,2024,9,September,3,North America,Home Decor,HomeSense Rug,C0015,Tina Duran,Lost,3,222.95,668.85,0.4,267.54,,
+T00241,2024-07-08,2024,7,July,3,North America,Clothing,TechPro T-Shirt,C0109,Abigail Jones,Loyal,3,127.36,382.08,0.5,191.04,18.0341,6890.47
+T00441,2024-02-03,2024,2,February,1,South America,Clothing,TechPro T-Shirt,C0133,Gwendolyn Carter,Potential,4,127.36,509.44,0.5,254.72,,
+T00559,2024-04-28,2024,4,April,2,Asia,Clothing,TechPro T-Shirt,C0134,Theresa Gonzalez,Potential,1,127.36,127.36,0.5,63.68,1.0,127.36
+T00591,2024-07-05,2024,7,July,3,Asia,Clothing,TechPro T-Shirt,C0161,Jessica Warren,At-Risk,3,127.36,382.08,0.5,191.04,1.0,382.08
+T00675,2024-12-03,2024,12,December,4,Asia,Clothing,TechPro T-Shirt,C0002,Elizabeth Lutz,Lost,2,127.36,254.72,0.5,127.36,1.0,254.72
+T00777,2024-01-14,2024,1,January,1,North America,Clothing,TechPro T-Shirt,C0049,Jason Yates,At-Risk,2,127.36,254.72,0.5,127.36,,
+T00890,2024-02-02,2024,2,February,1,North America,Clothing,TechPro T-Shirt,C0176,Nicole Booth,Lost,4,127.36,509.44,0.5,254.72,17.0522,8687.07
+T00980,2024-03-30,2024,3,March,1,South America,Clothing,TechPro T-Shirt,C0147,Hunter Fuller,Loyal,1,127.36,127.36,0.5,63.68,,
+T00244,2024-01-04,2024,1,January,1,South America,Electronics,SoundWave Laptop,C0158,Wendy Browning,Lost,1,299.93,299.93,0.18,53.99,4.9083,1472.15
+T00302,2024-07-23,2024,7,July,3,Europe,Electronics,SoundWave Laptop,C0051,Nicholas Ellis,Champions,1,299.93,299.93,0.18,53.99,0.9208,276.18
+T00412,2024-11-08,2024,11,November,4,South America,Electronics,SoundWave Laptop,C0126,Caitlin Brown,Champions,2,299.93,599.86,0.18,107.97,5.7588,3454.47
+T00543,2024-09-20,2024,9,September,3,Europe,Electronics,SoundWave Laptop,C0127,Kathryn Stevens,At-Risk,3,299.93,899.79,0.18,161.96,0.8956,805.83
+T00654,2024-07-07,2024,7,July,3,Asia,Electronics,SoundWave Laptop,C0054,Bruce Rhodes,At-Risk,4,299.93,1199.72,0.18,215.95,1.0,1199.72
+T00849,2024-01-31,2024,1,January,1,Asia,Electronics,SoundWave Laptop,C0115,Joshua Hamilton,Potential,2,299.93,599.86,0.18,107.97,1.0,599.86
+T00978,2024-12-15,2024,12,December,4,Europe,Electronics,SoundWave Laptop,C0041,Lindsey Deleon,Champions,3,299.93,899.79,0.18,161.96,,
+T00253,2024-11-11,2024,11,November,4,South America,Electronics,SoundWave Bluetooth Speaker,C0155,Michelle Brown,Loyal,4,64.38,257.52,0.18,46.35,5.8095,1496.06
+T00290,2024-01-29,2024,1,January,1,Asia,Electronics,SoundWave Bluetooth Speaker,C0162,Edwin Watson,Champions,4,64.38,257.52,0.18,46.35,1.0,257.52
+T00338,2024-05-28,2024,5,May,2,South America,Electronics,SoundWave Bluetooth Speaker,C0091,Lisa Kirk,At-Risk,2,64.38,128.76,0.18,23.18,5.1591,664.29
+T00557,2024-03-11,2024,3,March,1,North America,Electronics,SoundWave Bluetooth Speaker,C0008,David Li,Champions,2,64.38,128.76,0.18,23.18,16.8029,2163.54
+T00562,2024-07-06,2024,7,July,3,Europe,Electronics,SoundWave Bluetooth Speaker,C0121,Mark Atkinson,Lost,1,64.38,64.38,0.18,11.59,,
+T00578,2024-03-30,2024,3,March,1,Asia,Electronics,SoundWave Bluetooth Speaker,C0143,Brian Parker,Champions,3,64.38,193.14,0.18,34.77,1.0,193.14
+T00927,2024-04-22,2024,4,April,2,South America,Electronics,SoundWave Bluetooth Speaker,C0091,Lisa Kirk,At-Risk,3,64.38,193.14,0.18,34.77,5.2132,1006.88
+T00307,2024-05-30,2024,5,May,2,Europe,Clothing,SoundWave T-Shirt,C0044,Kenneth Alexander,Lost,4,481.78,1927.12,0.5,963.56,0.9246,1781.89
+T00502,2024-04-12,2024,4,April,2,South America,Clothing,SoundWave T-Shirt,C0181,Alexander Barker,Loyal,1,481.78,481.78,0.5,240.89,5.111,2462.38
+T00598,2024-05-24,2024,5,May,2,Europe,Clothing,SoundWave T-Shirt,C0149,Tina Wilson,At-Risk,2,481.78,963.56,0.5,481.78,0.9225,888.89
+T00621,2024-04-19,2024,4,April,2,South America,Clothing,SoundWave T-Shirt,C0099,Rodney Eaton,Champions,2,481.78,963.56,0.5,481.78,5.2722,5080.08
+T00625,2024-07-02,2024,7,July,3,Europe,Clothing,SoundWave T-Shirt,C0124,Lindsay Perez,At-Risk,2,481.78,963.56,0.5,481.78,0.932,898.09
+T00663,2024-04-23,2024,4,April,2,Asia,Clothing,SoundWave T-Shirt,C0054,Bruce Rhodes,At-Risk,3,481.78,1445.34,0.5,722.67,1.0,1445.34
+T00734,2024-09-29,2024,9,September,3,Europe,Clothing,SoundWave T-Shirt,C0132,Lisa Jackson,Lost,2,481.78,963.56,0.5,481.78,,
+T00947,2024-08-11,2024,8,August,3,Asia,Clothing,SoundWave T-Shirt,C0022,Teresa Esparza,At-Risk,2,481.78,963.56,0.5,481.78,1.0,963.56
+T00318,2024-01-09,2024,1,January,1,North America,Clothing,BookWorld Sweater,C0098,Laura Gilbert,Loyal,1,366.07,366.07,0.5,183.04,16.866,6174.14
+T00380,2024-01-04,2024,1,January,1,Europe,Clothing,BookWorld Sweater,C0135,Toni Weaver,Lost,4,366.07,1464.28,0.5,732.14,0.913,1336.87
+T00464,2024-05-16,2024,5,May,2,South America,Clothing,BookWorld Sweater,C0188,Anna Ball,Champions,2,366.07,732.14,0.5,366.07,5.1257,3752.73
+T00500,2024-06-17,2024,6,June,2,Asia,Clothing,BookWorld Sweater,C0145,Wayne Stone,Champions,3,366.07,1098.21,0.5,549.1,1.0,1098.21
+T00603,2024-05-15,2024,5,May,2,South America,Clothing,BookWorld Sweater,C0108,David Davis,At-Risk,3,366.07,1098.21,0.5,549.1,5.1539,5660.06
+T00769,2024-02-06,2024,2,February,1,South America,Clothing,BookWorld Sweater,C0011,Bryan Mathews,Loyal,4,366.07,1464.28,0.5,732.14,4.9688,7275.71
+T00900,2024-09-01,2024,9,September,3,Asia,Clothing,BookWorld Sweater,C0173,Francisco Young,At-Risk,4,366.07,1464.28,0.5,732.14,1.0,1464.28
+T00943,2024-01-01,2024,1,January,1,South America,Clothing,BookWorld Sweater,C0133,Gwendolyn Carter,Potential,1,366.07,366.07,0.5,183.04,,
+T00379,2024-12-23,2024,12,December,4,South America,Electronics,ActiveWear Smartwatch,C0004,Kathleen Rodriguez,Champions,4,265.51,1062.04,0.18,191.17,6.1499,6531.44
+T00418,2024-01-03,2024,1,January,1,South America,Electronics,ActiveWear Smartwatch,C0184,Tina Jacobs,At-Risk,2,265.51,531.02,0.18,95.58,4.9326,2619.31
+T00549,2024-09-16,2024,9,September,3,Asia,Electronics,ActiveWear Smartwatch,C0093,Nancy Walker,At-Risk,2,265.51,531.02,0.18,95.58,1.0,531.02
+T00624,2024-08-03,2024,8,August,3,Europe,Electronics,ActiveWear Smartwatch,C0105,Ryan Hampton,At-Risk,4,265.51,1062.04,0.18,191.17,,
+T00778,2024-07-18,2024,7,July,3,Asia,Electronics,ActiveWear Smartwatch,C0175,Matthew Johnson,Champions,4,265.51,1062.04,0.18,191.17,1.0,1062.04
+T00920,2024-04-26,2024,4,April,2,Asia,Electronics,ActiveWear Smartwatch,C0090,Charles Hamilton,At-Risk,1,265.51,265.51,0.18,47.79,1.0,265.51
+T00396,2024-04-14,2024,4,April,2,North America,Electronics,SoundWave Smartwatch,C0067,Carl Gonzalez,Loyal,2,459.86,919.72,0.18,165.55,,
+T00408,2024-08-15,2024,8,August,3,Asia,Electronics,SoundWave Smartwatch,C0054,Bruce Rhodes,At-Risk,2,459.86,919.72,0.18,165.55,1.0,919.72
+T00496,2024-10-24,2024,10,October,4,South America,Electronics,SoundWave Smartwatch,C0118,Jacob Holt,Loyal,1,459.86,459.86,0.18,82.77,5.6927,2617.85
+T00759,2024-06-04,2024,6,June,2,North America,Electronics,SoundWave Smartwatch,C0059,Mrs. Kimberly Wright,Loyal,3,459.86,1379.58,0.18,248.32,17.9775,24801.4
+T00922,2024-04-05,2024,4,April,2,North America,Electronics,SoundWave Smartwatch,C0018,Tyler Haynes,At-Risk,4,459.86,1839.44,0.18,331.1,16.521,30389.39
+T00959,2024-09-29,2024,9,September,3,Asia,Electronics,SoundWave Smartwatch,C0115,Joshua Hamilton,Potential,2,459.86,919.72,0.18,165.55,1.0,919.72
+T00992,2024-04-21,2024,4,April,2,North America,Electronics,SoundWave Smartwatch,C0024,Michele Cooley,At-Risk,1,459.86,459.86,0.18,82.77,,

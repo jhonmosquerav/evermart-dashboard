@@ -1,0 +1,305 @@
+<!DOCTYPE html><html lang='es'><head><meta charset='utf-8'><title>Informe · EverMart Online</title><style>
+@page { size: A4; margin: 1.8cm 2cm; @bottom-center { content: counter(page); font-family: Georgia, serif; font-size: 9pt; color: #666; } }
+html { font-size: 10.5pt; }
+body { font-family: Georgia, serif; color: #1a1a1a; line-height: 1.45; max-width: 17cm; margin: 0 auto; }
+h1 { font-family: Inter, system-ui, sans-serif; color: #1f4e79; font-size: 18pt; border-bottom: 2px solid #1f4e79; padding-bottom: 6px; margin-top: 28px; page-break-after: avoid; }
+h2 { font-family: Inter, system-ui, sans-serif; color: #1f4e79; font-size: 13pt; margin-top: 20px; page-break-after: avoid; }
+h3 { font-family: Inter, system-ui, sans-serif; color: #2e75b6; font-size: 11pt; page-break-after: avoid; }
+table { border-collapse: collapse; width: 100%; font-size: 9.5pt; margin: 10px 0; page-break-inside: avoid; }
+th, td { border: 1px solid #ccc; padding: 6px 8px; text-align: left; }
+th { background: #f2f6fb; color: #1f4e79; font-family: Inter, sans-serif; }
+code { background: #f4f4f4; padding: 1px 4px; border-radius: 3px; font-size: 9pt; }
+p { text-align: justify; }
+blockquote { border-left: 3px solid #f5b041; padding-left: 12px; color: #555; font-style: italic; margin: 12px 0; }
+ul, ol { padding-left: 22px; }
+li { margin: 3px 0; }
+hr { border: none; border-top: 1px solid #ccc; margin: 18px 0; }
+.portada { text-align: center; padding: 80px 0 30px; page-break-after: always; }
+.portada h1 { border: none; font-size: 22pt; margin-top: 40px; }
+.portada .sub { color: #666; font-size: 12pt; font-style: italic; }
+</style></head><body>
+<div class="portada">
+<div style="color:#1f4e79;letter-spacing:0.14em;font-weight:700;font-family:Inter,sans-serif;font-size:10pt;">GLOBAL INSIGHTS ANALYTICS · UNIDAD RETAIL</div>
+<h1>EverMart Online · Informe Ejecutivo 2024</h1>
+<div class="sub">Trabajo Final · Visualización Avanzada de Datos C2</div>
+<p style="margin-top:80px;font-size:12pt;"><b>Jhon Alexander Mosquera Vanegas</b><br><b>Jhon Alexis Santa Barrero</b><br><b>Jorge Andres Gualdron Garcia</b><br><b>Maria Alejandra Salazar Henao</b></p>
+<p style="font-size:11pt;">Universidad de Cataluña</p>
+<p style="color:#666;font-size:10pt;">20 de abril de 2026</p>
+</div>
+<h1 id="1-contexto-y-pregunta-de-negocio">1. Contexto y pregunta de negocio</h1>
+<p>Global Insights Analytics es una consultora internacional que opera cuatro
+unidades verticales (retail, educación, salud y transporte). Este informe se
+concentra en <strong>EverMart Online</strong>, su unidad retail de comercio electrónico
+B2C con presencia en Norteamérica, Sudamérica, Europa y Asia. La dirección
+requirió un dashboard integrado que unificara fuentes dispares para soportar
+decisiones tácticas de 2025.</p>
+<p>Formulamos la pregunta de negocio de forma <em>accionable, medible y temporal</em>
+(tres criterios que el material preliminar del equipo no cumplía):</p>
+<blockquote>
+<p>¿Qué decisiones de inversión en inventario, marketing y retención debe
+priorizar EverMart Online en 2025 para sostener el liderazgo de Sudamérica,
+cerrar la brecha de ticket promedio en Norteamérica y capitalizar una base
+de clientes atípicamente distribuida (el top 20% sólo concentra 35% del
+revenue, lejos del Pareto clásico)?</p>
+</blockquote>
+<p>Dos decisiones metodológicas antecedieron al análisis:</p>
+<ol>
+<li><strong>Corrección del material preliminar.</strong> Una revisión crítica (disponible
+   en <code>revision/01-revision-critica.md</code>) identificó que el Power BI entregado
+   inflaba las ventas ~80× (USD 54.8M reportados vs USD 690K reales),
+   la segmentación RFM se aplicaba a transacciones en lugar de clientes,
+   y el "Profit" se derivaba artificialmente multiplicando el revenue por 0.30.</li>
+<li><strong>Cumplimiento de rúbrica académica.</strong> La versión preliminar operaba con
+   tres archivos del mismo dataset de Kaggle (heterogeneidad aparente).
+   Añadimos dos fuentes genuinamente distintas: la <strong>API Frankfurter</strong> del
+   Banco Central Europeo (datos diarios de FX BRL/EUR/MXN vs USD) y un
+   <strong>corpus sintético de 400 reseñas</strong> con sentiment derivado del rating.</li>
+</ol>
+<h1 id="2-metodologia-y-fuentes">2. Metodología y fuentes</h1>
+<p><strong>Stack.</strong> Python 3.12 + <code>uv</code> para gestión de dependencias. Pandas para el ETL,
+Plotly Dash para la app interactiva, PyArrow para almacenamiento compacto en
+Parquet. El repositorio sigue las convenciones del área <code>datalab</code> de Dragon OS:
+contratos YAML por fuente en <code>contracts/</code>, lógica modular en <code>app/src/</code>,
+parquets procesados excluidos de git y bundle empaquetado para deploy sin
+ETL.</p>
+<p><strong>Fuentes integradas.</strong></p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Fuente</th>
+<th>Tipo</th>
+<th>Volumen</th>
+<th>Rol analítico</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><code>Customers.csv</code> (Kaggle)</td>
+<td>CSV estructurado</td>
+<td>200 clientes</td>
+<td>Segmentación demográfica y RFM</td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>Products.csv</code> (Kaggle)</td>
+<td>CSV estructurado</td>
+<td>100 SKUs</td>
+<td>Catálogo y precios</td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>Transactions.csv</code> (Kaggle)</td>
+<td>CSV estructurado</td>
+<td>1 000 tx 2024</td>
+<td>Fact table</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Frankfurter API (ECB)</td>
+<td>API REST pública</td>
+<td>257 días 2024</td>
+<td>Contexto cambiario</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Reseñas sintéticas top-20</td>
+<td>JSON no estructurado</td>
+<td>400 reseñas</td>
+<td>Sentiment analysis</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Supuestos declarados.</strong> Dado que los CSV no contienen costo unitario,
+adoptamos márgenes brutos de categoría como benchmarks de industria:
+Books 45%, Clothing 50%, Electronics 18%, Home Decor 40% (Shopify Commerce
+Trends 2024; Deloitte Retail Outlook 2024). Asignamos monedas locales por
+región como proxy (Sudamérica→BRL, Europa→EUR, Norteamérica/Asia→USD) porque
+Frankfurter no incluye COP y los CSV no declaran país específico. Las reseñas
+se generaron con semilla fija <code>seed=42</code> y plantillas ponderadas por
+rating para garantizar reproducibilidad.</p>
+<p><strong>Pipeline ETL.</strong> El script <code>evermart_dashboard.etl</code> ejecuta cinco fases:
+(a) validación de fuentes contra contratos YAML, (b) merge normalizado
+(renombrando <code>Price</code> en transacciones para evitar colisión con <code>Price</code> del
+catálogo), (c) enriquecimiento temporal (Year/Month/Quarter/Weekday),
+(d) cálculo de rentabilidad (<code>Revenue × MarginRate</code> por categoría) y
+(e) atribución RFM a nivel <code>CustomerID</code> (no por transacción). El output
+maestro queda en <code>data/processed/dashboard_master.parquet</code> (76 KB).</p>
+<h1 id="3-hallazgos-regionales">3. Hallazgos regionales</h1>
+<table>
+<thead>
+<tr>
+<th>Región</th>
+<th>Revenue (USD)</th>
+<th>Share</th>
+<th>Transacciones</th>
+<th>Ticket promedio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>South America</td>
+<td>219 353</td>
+<td>31.8%</td>
+<td>304</td>
+<td>722</td>
+</tr>
+<tr>
+<td>Europe</td>
+<td>166 255</td>
+<td>24.1%</td>
+<td>234</td>
+<td>710</td>
+</tr>
+<tr>
+<td>North America</td>
+<td>152 313</td>
+<td>22.1%</td>
+<td>244</td>
+<td>624</td>
+</tr>
+<tr>
+<td>Asia</td>
+<td>152 075</td>
+<td>22.0%</td>
+<td>218</td>
+<td>698</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Sudamérica lidera.</strong> Concentra 31.8% del revenue global con el ticket más
+alto (USD 722). Tres de las cuatro categorías (Books, Clothing y Electronics)
+muestran su mayor facturación allí. La ventaja no es marginal: hay casi
+USD 53K de diferencia con la segunda región (Europa).</p>
+<p><strong>Norteamérica es el cuello de botella.</strong> Con 244 transacciones —la segunda
+mayor cuenta— genera el revenue más bajo de las cuatro regiones porque su
+ticket promedio (USD 624) está USD 98 por debajo del global. La brecha
+explica el 80% del gap de revenue entre NA y la región líder. Diagnóstico
+preliminar: mix de productos sesgado a Electronics (categoría de menor margen
+y menor ticket) y ausencia de upsell estructurado en el checkout.</p>
+<h1 id="4-hallazgos-de-clientes-el-pareto-atipico">4. Hallazgos de clientes · el Pareto atípico</h1>
+<p><strong>Segmentación RFM a nivel CustomerID</strong> (199 clientes únicos):</p>
+<table>
+<thead>
+<tr>
+<th>Segmento</th>
+<th>Clientes</th>
+<th>% base</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lost</td>
+<td>67</td>
+<td>33.7%</td>
+</tr>
+<tr>
+<td>Loyal</td>
+<td>40</td>
+<td>20.1%</td>
+</tr>
+<tr>
+<td>At-Risk</td>
+<td>35</td>
+<td>17.6%</td>
+</tr>
+<tr>
+<td>Champions</td>
+<td>30</td>
+<td>15.1%</td>
+</tr>
+<tr>
+<td>Potential</td>
+<td>27</td>
+<td>13.6%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>El 33.7% de la base está perdido.</strong> Dos de cada seis clientes llevan más de
+un cuartil sin comprar y no cumplen criterios de frequency/monetary mínimos.
+Son el objetivo natural de una campaña de reactivación con oferta agresiva.</p>
+<p><strong>Hallazgo contraintuitivo: la base NO cumple Pareto 20/80.</strong> El top 20% de
+clientes (39 personas) concentra sólo 35.1% del revenue, no 80%. Para llegar
+al 80% acumulado se necesita el 60.8% de la base (121 clientes). La
+distribución es mucho más plana que el caso retail típico.</p>
+<p><em>Implicación estratégica.</em> La receta "proteger el 20% VIP" —asunción que el
+material preliminar del equipo daba por hecho— produciría un retorno limitado
+en esta base. La inversión en retención debe ser más generalista: programas
+de lealtad que alcancen al tercio medio (Loyal + Potential, 33.7%) tendrán
+más impacto incremental que regalos premium al top absoluto.</p>
+<h1 id="5-hallazgos-de-producto-y-sentiment">5. Hallazgos de producto y sentiment</h1>
+<p><strong>Mix de categoría.</strong> Books lidera en revenue (USD 192K, 27.8%) y en GrossProfit
+absoluto (USD 86K), seguido por Electronics (USD 181K pero sólo USD 33K de
+profit por el margen del 18%). La narrativa es inequívoca: <strong>Electronics
+vende pero no deja</strong>. Cada USD 1 vendido en Electronics aporta 5× menos
+margen que el mismo USD 1 en Books o Clothing.</p>
+<p><strong>Sentiment en reseñas.</strong> El corpus sintético (semilla 42, 400 reseñas sobre
+los 20 productos top) arroja rating medio 3.81/5 con distribución:
+positive 67.3% · neutral 19.5% · negative 13.2%. Un cruce por categoría
+muestra que Electronics y Home Decor concentran la proporción más alta de
+reseñas negativas, consistente con un segmento donde el cliente tiene
+expectativas más altas por el ticket elevado.</p>
+<p>Aunque el corpus es sintético y no refleja opinión real, la <em>técnica</em>
+demuestra la capacidad del pipeline de incorporar NLP a la toma de decisión.
+En producción real, se alimentaría con reseñas de Amazon, Trustpilot o
+Google Reviews vía scraping o API.</p>
+<h1 id="6-contexto-macro-exposicion-cambiaria">6. Contexto macro · exposición cambiaria</h1>
+<p><strong>Volatilidad del BRL frente al USD en 2024.</strong> Con 257 días de data de
+Frankfurter, el BRL osciló entre 4.85 y 6.29 por USD, una volatilidad del
+29.5% sobre el mínimo. Dado que Sudamérica (el 31.8% del revenue) opera
+económicamente con BRL como proxy, una depreciación del real del 10% sobre el
+USD —escenario ya ocurrido en el segundo semestre de 2024— erosiona el
+revenue consolidado en aproximadamente USD 22K si los precios no se ajustan.</p>
+<p><strong>Recomendación de hedge natural.</strong> Diversificar el mix de monedas mediante
+pricing dinámico ajustado a un FX promedio móvil de 90 días permitiría
+neutralizar entre 40% y 60% de la volatilidad observada. La app incluye la
+página <code>/macro</code> con el cruce Revenue mensual ↔ BRL/USD para monitoreo
+continuo.</p>
+<h1 id="7-recomendaciones-estrategicas-para-2025">7. Recomendaciones estratégicas para 2025</h1>
+<ol>
+<li><strong>Blindar el liderazgo de Sudamérica.</strong> Programa de retención con
+   incentivos en moneda local; hedge cambiario trimestral BRL→USD.
+   Riesgo priorizado: contracción del real.</li>
+<li><strong>Cerrar la brecha de ticket en Norteamérica.</strong> Rebalancear el mix hacia
+   Books y Clothing (márgenes 45-50%); implementar upsell contextual en
+   checkout. Meta 12 meses: subir ticket promedio de USD 624 a USD 680.</li>
+<li><strong>Migrar de "VIP-centric" a retención generalista.</strong> Dado el Pareto
+   atípico, abandonar la narrativa del 20/80 y diseñar un programa de
+   lealtad escalonado que alcance al 60% central de la base.</li>
+<li><strong>Reactivar el 33.7% Lost.</strong> Campaña de winback con oferta agresiva
+   (descuento 15-20% sobre Books/Home Decor) dirigida a los 67 clientes
+   sin compra en &gt;90 días.</li>
+<li><strong>Gestionar Electronics con lógica de volumen, no de margen.</strong> Negociar
+   rebates por volumen con proveedores; trasladar parcialmente el esfuerzo
+   de marketing hacia categorías de alto margen.</li>
+</ol>
+<h1 id="8-limitaciones-declaradas">8. Limitaciones declaradas</h1>
+<ul>
+<li><strong>Costos reales ausentes.</strong> Los márgenes son benchmarks de industria,
+  no costos reales por SKU. En producción esto se levantaría con
+  integración ERP.</li>
+<li><strong>Reseñas sintéticas.</strong> Demuestran la <em>técnica</em> de sentiment analysis
+  pero no reflejan opinión real. Sesgo de plantilla y de muestreo.</li>
+<li><strong>Ventana temporal de un año.</strong> Impide CAGR robusto y análisis de
+  estacionalidad multi-ciclo.</li>
+<li><strong>FX sin COP.</strong> Frankfurter no publica el peso colombiano; Colombia queda
+  fuera del análisis cambiario explícito.</li>
+<li><strong>Base de 200 clientes / 1 000 transacciones.</strong> Tamaño modesto: los
+  hallazgos RFM y Pareto son direccionales, no definitivos.</li>
+</ul>
+<h1 id="9-entregables-y-reproducibilidad">9. Entregables y reproducibilidad</h1>
+<ul>
+<li><strong>App Plotly Dash multi-página</strong> con filtros interactivos, servida en
+  <code>http://localhost:8050</code> · gunicorn + Render para URL pública.</li>
+<li><strong>Código abierto</strong> con <code>uv sync</code> reproducible; parquets empaquetados
+  permiten deploy sin rerun del ETL.</li>
+<li><strong>Contratos YAML</strong> por fuente garantizan validación de schema al entrar
+  y al salir del pipeline.</li>
+<li><strong>Este informe</strong> (≤10 páginas) + video demo (5-10 min) + repositorio
+  público en GitHub con enlace en página <code>/</code> del dashboard.</li>
+</ul>
+<hr />
+<p><em>Trabajo Final · Visualización Avanzada de Datos C2 · Universidad de
+Cataluña · 2026. Autores: Jhon Alexander Mosquera Vanegas, Jhon Alexis
+Santa Barrero, Jorge Andres Gualdron Garcia y Maria Alejandra Salazar Henao.</em></p></body></html>

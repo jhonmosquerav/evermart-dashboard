@@ -1,0 +1,43 @@
+# Contrato de entrada · Transactions.csv
+source: "Kaggle · chadwambles/ecommerce-transactions"
+url: "https://www.kaggle.com/datasets/chadwambles/ecommerce-transactions"
+license: "Kaggle dataset (uso educativo)"
+frequency: "dataset estático (snapshot 2024)"
+rows_expected: 1000
+schema:
+  - name: TransactionID
+    type: string
+    nullable: false
+    unique: true
+    pattern: "^T\\d{5}$"
+  - name: CustomerID
+    type: string
+    nullable: false
+    foreign_key: "customers.CustomerID"
+  - name: ProductID
+    type: string
+    nullable: false
+    foreign_key: "products.ProductID"
+  - name: TransactionDate
+    type: datetime
+    nullable: false
+    min: "2024-01-01"
+    max: "2024-12-31"
+  - name: Quantity
+    type: int
+    nullable: false
+    min: 1
+    max: 10
+  - name: TotalValue
+    type: float
+    nullable: false
+    min: 0.0
+  - name: Price
+    type: float
+    nullable: false
+    min: 0.0
+    description: "Precio unitario de la transacción"
+validations:
+  - "TransactionID único"
+  - "Sin huérfanos (todos los ProductID y CustomerID existen en sus tablas)"
+  - "TotalValue ≈ Quantity × Price (tolerancia 0.01)"

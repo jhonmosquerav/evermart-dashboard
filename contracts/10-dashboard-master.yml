@@ -1,0 +1,74 @@
+# Contrato de SALIDA · dashboard_master.parquet
+# Dataset integrado consumido por la app Plotly Dash
+path: "data/processed/dashboard_master.parquet"
+format: "Apache Parquet (compresión snappy)"
+generated_by: "src/evermart_dashboard/etl.py :: run()"
+fuentes_integradas:
+  - "01-customers.yml (Kaggle)"
+  - "02-products.yml (Kaggle)"
+  - "03-transactions.yml (Kaggle)"
+  - "04-fx-frankfurter.yml (Frankfurter API)"
+  - "05-reviews-synthetic.yml (sintético)"
+
+# Dimensiones esperadas
+rows_expected: 1000  # 1 fila por transacción
+columns_expected: 25
+
+schema:
+  # ===== Identificadores =====
+  - {name: TransactionID, type: string, nullable: false}
+  - {name: CustomerID, type: string, nullable: false}
+  - {name: ProductID, type: string, nullable: false}
+
+  # ===== Dimensiones de cliente =====
+  - {name: CustomerName, type: string, nullable: false}
+  - {name: Region, type: category, nullable: false}
+  - {name: SignupDate, type: date, nullable: false}
+  - {name: CustomerTenureDays, type: int, nullable: false, description: "Días entre signup y transacción"}
+
+  # ===== Dimensiones de producto =====
+  - {name: ProductName, type: string, nullable: false}
+  - {name: Category, type: category, nullable: false}
+  - {name: UnitPrice, type: float, nullable: false, description: "Precio unitario consistente (single source, no Price_x/_y)"}
+
+  # ===== Métricas de transacción =====
+  - {name: TransactionDate, type: datetime, nullable: false}
+  - {name: Year, type: int, nullable: false}
+  - {name: Month, type: int, nullable: false}
+  - {name: MonthName, type: string, nullable: false}
+  - {name: Quarter, type: int, nullable: false}
+  - {name: DayOfWeek, type: string, nullable: false}
+  - {name: Quantity, type: int, nullable: false}
+  - {name: Revenue, type: float, nullable: false, description: "TotalValue (renombrado para claridad)"}
+
+  # ===== Rentabilidad (márgenes por categoría) =====
+  - {name: MarginRate, type: float, nullable: false, description: "Margen por categoría (benchmark retail)"}
+  - {name: GrossProfit, type: float, nullable: false, description: "Revenue × MarginRate"}
+
+  # ===== Segmentación cliente (RFM correcto a nivel CustomerID) =====
+  - {name: RFM_R, type: int, nullable: false, description: "Recency score 1-5"}
+  - {name: RFM_F, type: int, nullable: false, description: "Frequency score 1-5"}
+  - {name: RFM_M, type: int, nullable: false, description: "Monetary score 1-5"}
+  - {name: RFM_Segment, type: category, allowed: [Champions, Loyal, Potential, At-Risk, Lost], nullable: false}
+
+  # ===== Contexto FX (join por fecha) =====
+  - {name: FX_COP_USD, type: float, nullable: true, description: "Pesos COP por USD ese día"}
+  - {name: RevenueLocal, type: float, nullable: true, description: "Revenue convertido a moneda regional"}
+
+assumptions:
+  - key: MarginRate
+    value: "Asumido por categoría con benchmark retail 2024"
+    source: "Shopify Commerce Trends 2024 + Deloitte Retail Outlook 2024"
+    rates:
+      Books: 0.45
+      Clothing: 0.50
+      Electronics: 0.18
+      Home Decor: 0.40
+    limitation: "Simplificación · en producción se requiere costo unitario por SKU"
+
+validations:
+  - "Cada TransactionID aparece 1 sola vez"
+  - "Sin columnas Price_x / Price_y (fueron colapsadas en UnitPrice único)"
+  - "Revenue total sum = sum(TotalValue) de Transactions.csv (≈ $689,995)"
+  - "RFM_Segment es único por CustomerID (no por transacción)"
+  - "GrossProfit = Revenue × MarginRate (tolerancia 0.01)"

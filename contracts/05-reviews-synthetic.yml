@@ -1,0 +1,54 @@
+# Contrato de entrada · Reseñas sintéticas de productos top 20
+source: "Generación controlada vía script · inspirada en patrones reales de reseñas Amazon/MercadoLibre"
+license: "Uso educativo · datos sintéticos generados para el trabajo"
+frequency: "snapshot único generado el 2026-04-20"
+rows_expected: 400  # 20 productos × ~20 reseñas
+heterogeneidad: "dato no estructurado (texto libre) · formato JSON anidado"
+schema:
+  - name: review_id
+    type: string
+    nullable: false
+    unique: true
+    pattern: "^R\\d{5}$"
+  - name: product_id
+    type: string
+    nullable: false
+    foreign_key: "products.ProductID"
+  - name: customer_id
+    type: string
+    nullable: true
+    foreign_key: "customers.CustomerID"
+  - name: rating
+    type: int
+    nullable: false
+    min: 1
+    max: 5
+  - name: review_text
+    type: string
+    nullable: false
+    description: "Texto libre de la reseña (no estructurado)"
+  - name: review_date
+    type: date
+    nullable: false
+  - name: sentiment
+    type: category
+    allowed: ["positive", "neutral", "negative"]
+    description: "Pre-calculado con heurística sobre rating + keywords"
+  - name: verified_purchase
+    type: boolean
+    default: true
+validations:
+  - "review_id único"
+  - "product_id ∈ top 20 productos por revenue"
+  - "rating ∈ [1,5]"
+  - "Cobertura: cada producto tiene ≥ 10 reseñas"
+uso:
+  - "Análisis de sentimiento por producto y categoría en página 4"
+  - "Correlación sentiment ↔ revenue"
+  - "Detección de productos con alta venta pero baja satisfacción (riesgo)"
+metodologia_generacion:
+  - "Se muestrean 20 productos top por TotalValue"
+  - "Por producto: 20 reseñas con distribución de rating ponderada por category_bias"
+  - "Textos: plantillas parametrizadas por rating + nombre de producto + atributo aleatorio"
+  - "Sentiment derivado: rating ≥ 4 → positive · rating = 3 → neutral · rating ≤ 2 → negative"
+  - "Seed fijo (42) para reproducibilidad"

@@ -1,0 +1,51 @@
+[project]
+name = "evermart-dashboard"
+version = "0.1.0"
+description = "App Plotly Dash · Global Insights Analytics (caso EverMart Online) · Trabajo final Visualización Avanzada de Datos C2"
+readme = "README.md"
+authors = [
+    { name = "Jhon Alexander Mosquera Vanegas", email = "mosquera.abg@gmail.com" },
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dash>=2.18.0",
+    "dash-bootstrap-components>=1.6.0",
+    "plotly>=5.24.0",
+    "pandas>=2.2.0",
+    "pyarrow>=17.0.0",
+    "numpy>=1.26.0",
+    "requests>=2.32.0",
+    "pyyaml>=6.0.0",
+    "python-dateutil>=2.9.0",
+    "gunicorn>=23.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff>=0.6.0",
+    "pytest>=8.0.0",
+    "ipykernel>=6.29.0",
+]
+
+[project.scripts]
+evermart-etl = "evermart_dashboard.etl:main"
+evermart-app = "evermart_dashboard.app:main"
+evermart-fx = "evermart_dashboard.sources.fx:main"
+evermart-reviews = "evermart_dashboard.sources.reviews:main"
+
+[build-system]
+requires = ["uv_build>=0.11.7,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "N"]
+ignore = ["E501"]
+
+[dependency-groups]
+dev = [
+    "markdown>=3.10.2",
+]

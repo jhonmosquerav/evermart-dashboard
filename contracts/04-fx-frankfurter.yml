@@ -1,0 +1,39 @@
+# Contrato de entrada · FX histórico desde Frankfurter API
+source: "Frankfurter API (European Central Bank)"
+url: "https://api.frankfurter.dev/v1/2024-01-01..2024-12-31?base=USD&symbols=COP,BRL,MXN,EUR"
+license: "Open data (ECB · dominio público)"
+frequency: "diario · días hábiles ECB"
+rows_expected: ~260  # días hábiles en 2024
+heterogeneidad: "API pública · datos tiempo-real/históricos · estructurado JSON"
+schema:
+  - name: date
+    type: date
+    nullable: false
+    format: "YYYY-MM-DD"
+  - name: base
+    type: string
+    allowed: ["USD"]
+  - name: COP
+    type: float
+    nullable: true
+    description: "Peso colombiano por USD"
+  - name: BRL
+    type: float
+    nullable: true
+    description: "Real brasileño por USD (proxy South America)"
+  - name: MXN
+    type: float
+    nullable: true
+    description: "Peso mexicano por USD (proxy North America / LATAM)"
+  - name: EUR
+    type: float
+    nullable: true
+    description: "Euro por USD (proxy Europe)"
+validations:
+  - "date ∈ [2024-01-01, 2024-12-31]"
+  - "Cobertura ≥ 240 días (días hábiles 2024)"
+  - "Todos los tipos de cambio > 0"
+uso:
+  - "Contexto macro regional en página 5 de la app"
+  - "Conversión de ventas USD → moneda local por región"
+  - "Correlación ventas mensuales ↔ volatilidad FX"

@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: evermart-dashboard
+    runtime: python
+    plan: free
+    region: oregon
+    rootDir: app
+    buildCommand: pip install uv && uv sync --frozen
+    startCommand: uv run gunicorn --bind 0.0.0.0:$PORT --workers 2 --timeout 120 evermart_dashboard.app:server
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: DASH_DEBUG
+        value: "false"
+    autoDeploy: true
+    healthCheckPath: /

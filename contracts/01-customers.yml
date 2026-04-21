@@ -1,0 +1,31 @@
+# Contrato de entrada · Customers.csv
+source: "Kaggle · chadwambles/ecommerce-transactions"
+url: "https://www.kaggle.com/datasets/chadwambles/ecommerce-transactions"
+license: "Kaggle dataset (uso educativo)"
+frequency: "dataset estático (snapshot 2024)"
+rows_expected: 200
+schema:
+  - name: CustomerID
+    type: string
+    nullable: false
+    unique: true
+    pattern: "^C\\d{4}$"
+    description: "Identificador único de cliente"
+  - name: CustomerName
+    type: string
+    nullable: false
+    description: "Nombre completo del cliente"
+  - name: Region
+    type: category
+    nullable: false
+    allowed: ["North America", "South America", "Europe", "Asia"]
+  - name: SignupDate
+    type: date
+    nullable: false
+    format: "YYYY-MM-DD"
+    min: "2022-01-01"
+    max: "2024-12-31"
+validations:
+  - "CustomerID único"
+  - "Sin nulos en ningún campo"
+  - "Region ∈ {4 regiones válidas}"
