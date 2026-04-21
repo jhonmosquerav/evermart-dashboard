@@ -88,24 +88,7 @@ def _ticket_comparison(df):
         line_dash="dot",
         line_color=theme.DANGER,
     )
-    # Anotación flotante en coordenadas de paper (fuera del área de las barras)
-    # evita la sobreposición con la etiqueta de Asia cuando está cerca del promedio.
-    # Anotación flotante dentro del plot area, esquina superior derecha.
-    # Evita la sobreposición con la etiqueta de Asia (que cae sobre la línea
-    # cuando el ticket regional se acerca al promedio global).
-    fig.add_annotation(
-        xref="paper", yref="paper",
-        x=0.99, y=0.96,
-        xanchor="right", yanchor="top",
-        text=f"<span style='color:{theme.DANGER}'>┈┈</span> Promedio global: ${overall:,.0f}",
-        showarrow=False,
-        font={"size": 11, "color": theme.MUTED},
-        bgcolor="rgba(255,255,255,0.9)",
-        bordercolor="rgba(0,0,0,0.08)",
-        borderwidth=1,
-        borderpad=4,
-    )
-    y_max = agg["Revenue"].max() * 1.18  # headroom: etiquetas de barra no quedan pegadas al tope
+    y_max = agg["Revenue"].max() * 1.12  # headroom: etiquetas de barra no quedan pegadas al tope
     fig.update_layout(
         **theme.PLOTLY_LAYOUT_BASE,
         title="Ticket promedio por región (gap vs promedio global)",
