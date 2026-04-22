@@ -15,9 +15,17 @@ dash.register_page(__name__, path="/productos", name="Productos", order=4)
 
 
 def _top_products_bar(df):
+    # Agrupar por ProductName (no por ID): dos SKUs con igual nombre colapsan
+    # en el eje Y categórico de Plotly y muestran barra sumada con texto de una
+    # sola fila → inconsistencia visual. Sumamos antes para evitar el glitch.
     agg = (
-        df.groupby(["ProductID", "ProductName", "Category"], observed=True)
-        .agg(Revenue=("Revenue", "sum"), N_tx=("TransactionID", "count"), Profit=("GrossProfit", "sum"))
+        df.groupby("ProductName", observed=True)
+        .agg(
+            Revenue=("Revenue", "sum"),
+            N_tx=("TransactionID", "count"),
+            Profit=("GrossProfit", "sum"),
+            Category=("Category", lambda s: s.mode().iat[0] if not s.mode().empty else s.iat[0]),
+        )
         .reset_index()
         .sort_values("Revenue", ascending=True)
         .tail(20)
